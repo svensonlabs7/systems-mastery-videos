@@ -1,0 +1,2336 @@
+{
+ "title": "Mastering Systems",
+ "chapters": [
+  {
+   "id": "front-door",
+   "title": "The front door",
+   "blurb": "Who gets in, how fast, and which copy answers.",
+   "videos": [
+    "001",
+    "003",
+    "004",
+    "005",
+    "044"
+   ]
+  },
+  {
+   "id": "fast-answers",
+   "title": "Fast answers",
+   "blurb": "Keep answers close, keep them fresh, and measure speed the way users feel it.",
+   "videos": [
+    "002",
+    "048",
+    "049",
+    "050",
+    "091",
+    "092",
+    "093",
+    "094"
+   ]
+  },
+  {
+   "id": "when-calls-fail",
+   "title": "When calls fail",
+   "blurb": "Find the other side, give up in time, try again safely.",
+   "videos": [
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "095"
+   ]
+  },
+  {
+   "id": "background-work",
+   "title": "Background work",
+   "blurb": "Queues, events and jobs that run when nobody is watching.",
+   "videos": [
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "101"
+   ]
+  },
+  {
+   "id": "live-connections",
+   "title": "Live connections",
+   "blurb": "Pushing news to the browser, and the wires underneath.",
+   "videos": [
+    "022",
+    "023",
+    "024",
+    "097",
+    "098",
+    "099",
+    "100"
+   ]
+  },
+  {
+   "id": "databases",
+   "title": "Databases",
+   "blurb": "Find rows fast, ask fewer questions, and split the data when it outgrows one machine.",
+   "videos": [
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032"
+   ]
+  },
+  {
+   "id": "one-truth",
+   "title": "Agreeing on one truth",
+   "blurb": "Many copies, many requests, one right answer.",
+   "videos": [
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "096"
+   ]
+  },
+  {
+   "id": "running-app",
+   "title": "Inside a running app",
+   "blurb": "Memory, threads, and what happens when an app wakes up.",
+   "videos": [
+    "041",
+    "042",
+    "043",
+    "089",
+    "090"
+   ]
+  },
+  {
+   "id": "growing",
+   "title": "Growing",
+   "blurb": "More machines, bigger machines, more regions, and the bill.",
+   "videos": [
+    "045",
+    "046",
+    "047",
+    "086",
+    "088"
+   ]
+  },
+  {
+   "id": "shipping",
+   "title": "Shipping safely",
+   "blurb": "From a change on a laptop to every user, with a way back.",
+   "videos": [
+    "006",
+    "007",
+    "008",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057"
+   ]
+  },
+  {
+   "id": "infra-as-code",
+   "title": "Infrastructure as code",
+   "blurb": "Servers and builds described in files, so they can be rebuilt.",
+   "videos": [
+    "104",
+    "105",
+    "106",
+    "107"
+   ]
+  },
+  {
+   "id": "changing",
+   "title": "Changing without breaking",
+   "blurb": "New data shapes and versions while old code is still running.",
+   "videos": [
+    "081",
+    "082",
+    "102",
+    "103",
+    "108"
+   ]
+  },
+  {
+   "id": "seeing-inside",
+   "title": "Seeing inside",
+   "blurb": "Monitoring, logs, traces, and promises you can measure.",
+   "videos": [
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066"
+   ]
+  },
+  {
+   "id": "keys-and-locks",
+   "title": "Keys, logins and encryption",
+   "blurb": "Security basics, part one: who holds which key, and what a thief can read.",
+   "videos": [
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073"
+   ]
+  },
+  {
+   "id": "attacks",
+   "title": "Common attacks",
+   "blurb": "Security basics, part two: how strangers get in, and the habit that stops each one.",
+   "videos": [
+    "074",
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "080"
+   ]
+  },
+  {
+   "id": "bad-days",
+   "title": "When things go wrong",
+   "blurb": "Backups, failover, drills, and learning from the outage.",
+   "videos": [
+    "083",
+    "084",
+    "085",
+    "087",
+    "109",
+    "110",
+    "111"
+   ]
+  },
+  {
+   "id": "factory",
+   "title": "Bonus: The Factory, explained",
+   "blurb": "The four stages of the autonomous software factory these topics were learned from.",
+   "videos": [
+    "f01",
+    "f02",
+    "f03",
+    "f04"
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "001",
+   "title": "Rate Limiting",
+   "story": "A runaway script runs up a $4,800 AI bill overnight; a token bucket at the door.",
+   "takeaway": "Every caller gets a speed limit.",
+   "seconds": 56.1,
+   "file": "001-rate-limiting/001-rate-limiting.mp4",
+   "poster": "posters/001.webp",
+   "transcript": [
+    "It's seven a.m., and your app's AI bill says four thousand, eight hundred dollars.",
+    "Overnight, one runaway script hit your app ten thousand times a minute. And every request cost you money.",
+    "The fix is called rate limiting: a speed limit for each caller.",
+    "Picture a bucket of five tokens at your door. Each request spends one. And a new token drips in every second.",
+    "Now, replay last night. The script drains the bucket in a blink, and every extra request hears: too many, try again in a second.",
+    "Your real users still get in, because every caller has their own bucket. And last night's bill? Twenty-eight dollars.",
+    "Put a speed limit on anything public or paid: log-ins, sign-ups, and every AI call.",
+    "Rate limiting. Every caller gets a speed limit."
+   ]
+  },
+  {
+   "id": "002",
+   "title": "Caching",
+   "story": "A slow recipe page; the answer kept on a sticky note, fresh for a minute.",
+   "takeaway": "Keep a copy, decide when it goes stale.",
+   "seconds": 59.5,
+   "file": "002-caching/002-caching.mp4",
+   "poster": "posters/002.webp",
+   "transcript": [
+    "Your recipe app's most popular page takes three seconds to load. And every visitor waits.",
+    "Each visit asks the database the very same question, and the database answers every one of them, slowly.",
+    "The fix is called caching: keep a copy of the answer close by.",
+    "The first visitor still waits while your app asks the database. Then it writes the answer on a note, fresh for one minute. Everyone after that just reads the note.",
+    "When the minute is up, one request refreshes the note, while everyone else keeps reading the old copy.",
+    "The page now loads in a twentieth of a second, and the database answers once a minute, not thousands of times.",
+    "Cache what many people ask for and what changes slowly: popular pages, product lists, repeated AI answers. Never one person's private data.",
+    "Caching. Keep a copy, and decide when it goes stale."
+   ]
+  },
+  {
+   "id": "003",
+   "title": "Load Balancing",
+   "story": "Launch day: taking turns feeds the copy stuck on a huge job; least-busy and health checks.",
+   "takeaway": "Send work to whoever is free.",
+   "seconds": 57.5,
+   "file": "003-load-balancing/003-load-balancing.mp4",
+   "poster": "posters/003.webp",
+   "transcript": [
+    "Launch day. Your app is busy, so you run three copies of it. But customers still say it's slow.",
+    "At the front, requests are handed out in turns: one, two, three. Copy one is stuck on a huge job, and it keeps getting its turn anyway.",
+    "The fix is smarter load balancing: send each request to the copy that's least busy.",
+    "The balancer counts the open work on each copy, and picks the shortest line, so one slow job holds nobody up.",
+    "It also checks each copy's health every few seconds. When copy two stops answering, it stops sending work there.",
+    "In our test, the slowest waits got four times shorter.",
+    "You only need this once you run more than one copy. Until then, one copy and a limit at the door is enough.",
+    "Load balancing. Send work to whoever is free, and only to healthy copies."
+   ]
+  },
+  {
+   "id": "004",
+   "title": "Reverse Proxies",
+   "story": "A stranger writes \"from the office\" on their own note; the desk writes who really knocked, and the back door is locked.",
+   "takeaway": "Trust the desk, not the note.",
+   "seconds": 57.7,
+   "file": "004-reverse-proxies/004-reverse-proxies.mp4",
+   "poster": "posters/004.webp",
+   "transcript": [
+    "Your app has an admin page that only opens for your office. This morning, a stranger opened it from home.",
+    "Every request reaches your app through a front desk, with a note saying who sent it. The stranger simply wrote \"the office\" on their own note, and the desk passed it along.",
+    "That desk is a reverse proxy: one front door that every request walks through first.",
+    "A good one never trusts the visitor's note. It crosses it out, and writes down who really knocked.",
+    "And your app locks its back door, so nobody can skip the desk.",
+    "In our test, the same forged note went from let in, to turned away.",
+    "Use one when every request needs the same rules: one lock, one limit, one secure door. One small app on a private line doesn't need another desk.",
+    "Reverse proxies. One front door. Trust the desk, not the visitor's note."
+   ]
+  },
+  {
+   "id": "005",
+   "title": "API Gateways",
+   "story": "The newest part forgot the login check; one gate with one checklist in front of every part.",
+   "takeaway": "One gate, one checklist.",
+   "seconds": 61.0,
+   "file": "005-api-gateways/005-api-gateways.mp4",
+   "poster": "posters/005.webp",
+   "transcript": [
+    "Your app grew into three parts: payments, profiles, and photos. Last night, someone downloaded every photo without logging in.",
+    "Each part checks its visitors on its own: who are you, what did you send, how often. The newest part forgot the first check. One gap was all it took.",
+    "The fix is an API gateway: one gate in front of every part, with one checklist.",
+    "Every request is checked once, and only then sent on to the right part. The parts can't be reached any other way, so a new part gets every check on day one.",
+    "The gate knows who you are. Each part still decides what you may touch.",
+    "In our test, a bad request was stopped at the gate, before the app did anything.",
+    "Use one once several parts need the same checks. One small app whose framework already checks? That framework is your gateway.",
+    "API gateways. One gate, one checklist, for every part of your app."
+   ]
+  },
+  {
+   "id": "006",
+   "title": "CI/CD",
+   "story": "Two changes pass alone and break the app together; a belt tests each on today's app and ships by script.",
+   "takeaway": "Test what will land.",
+   "seconds": 65.8,
+   "file": "006-ci-cd/006-ci-cd.mp4",
+   "poster": "posters/006.webp",
+   "transcript": [
+    "Two changes to your app. Both passed every test. You merged them both, and the app broke.",
+    "Each change was tested on its own copy of yesterday's app. One renamed a step. The other still used the old name. Nobody tested them together.",
+    "The fix is continuous integration, done right: test exactly what will land, before it lands.",
+    "Each change rides through the tests on top of today's app, with the other change already in. And the tests use the same pinned versions as your live app, so green means the same thing everywhere.",
+    "Then continuous delivery: every green change ships the same way, by script, not by memory.",
+    "In our test, the broken pair was caught before merge, and the app stayed green.",
+    "Every shared app needs a test run on each change, required before merge. Merge queues and staged rollouts can wait until many changes land each day.",
+    "CI and CD. Test what will land, then ship it the same way every time."
+   ]
+  },
+  {
+   "id": "007",
+   "title": "Docker",
+   "story": "Works on the laptop, crashes on the server; one sealed, layered box runs the same everywhere.",
+   "takeaway": "Same box, everywhere.",
+   "seconds": 62.1,
+   "file": "007-docker/007-docker.mp4",
+   "poster": "posters/007.webp",
+   "transcript": [
+    "Your app runs perfectly on your laptop. On the server, it crashes on the very first page.",
+    "The server had a different version of one ingredient your app depends on. Your app never ran on its own. It ran with whatever each machine happened to have.",
+    "The fix is a container, built with Docker: a sealed box with your app and every exact ingredient inside.",
+    "The same box runs on your laptop, in the tests, and on the server. It's built in layers, and unchanged layers are reused, so put the slow ingredients first and your code last.",
+    "One rule: a box forgets everything when it's replaced, so keep your data outside it.",
+    "In our test, a small code change rebuilt in a tenth of a second, instead of two point three.",
+    "Use it once your app runs on more than one machine. A tiny script that only ever runs in one place doesn't need a box.",
+    "Docker. One sealed box, the same everywhere."
+   ]
+  },
+  {
+   "id": "008",
+   "title": "Kubernetes",
+   "story": "Three copies started once all crash by Monday; a manager counts against \"want: 3\" and keeps it true.",
+   "takeaway": "Write what you want.",
+   "seconds": 60.1,
+   "file": "008-kubernetes/008-kubernetes.mp4",
+   "poster": "posters/008.webp",
+   "transcript": [
+    "On Friday, you started three copies of your app. By Monday, all three had crashed, one by one, and nobody noticed.",
+    "You started them once. Nothing was watching to start them again. So every crash was permanent, until a customer told you.",
+    "Kubernetes fixes this with one idea: you write down what you want, and a manager keeps making it true.",
+    "You write: three copies. The manager counts, again and again. When one crashes, it sees two, not three, and starts a new one.",
+    "Change the note to five, and it starts two more. No one adds them by hand.",
+    "In our test, with random crashes, the manager held three running. The one-time start fell to zero.",
+    "It earns its keep with many apps across many machines. For one app on one server, a simple restart setting does the same job.",
+    "Kubernetes. Write down what you want, and let a loop keep it true."
+   ]
+  },
+  {
+   "id": "009",
+   "title": "Service Discovery",
+   "story": "A typed-in address dies overnight; a phone book by name, and copies that stop checking in are erased.",
+   "takeaway": "Look up by name.",
+   "seconds": 56.7,
+   "file": "009-service-discovery/009-service-discovery.mp4",
+   "poster": "posters/009.webp",
+   "transcript": [
+    "Your app calls its payment service at an address you typed in once. Overnight, that service restarted on a new address. Every checkout failed.",
+    "Copies come and go, and each new one gets a new address. An address you typed in can't keep up.",
+    "The fix is service discovery: a phone book that every copy writes itself into when it starts.",
+    "Your app looks up payments by name, and gets whoever is listed right now. Each copy also checks in every few seconds. Stop checking in, and you're erased.",
+    "In our test, without that rule, a crashed copy stayed listed forever. With it, failed calls fell from ten to three.",
+    "Use it once copies scale up and down, or move around. Two services on fixed addresses? A plain config file is simpler.",
+    "Service discovery. Look up by name, and erase whoever stops checking in."
+   ]
+  },
+  {
+   "id": "010",
+   "title": "Circuit Breakers",
+   "story": "A hung weather service freezes the app; a switch opens after five failures, then lets one test call through.",
+   "takeaway": "Stop calling, check later.",
+   "seconds": 57.5,
+   "file": "010-circuit-breakers/010-circuit-breakers.mp4",
+   "poster": "posters/010.webp",
+   "transcript": [
+    "Your app shows a weather widget from another company's service. That service hung, and your whole app froze with it.",
+    "Every page waited two full seconds on the weather call, then failed. Waiting visitors piled up until nothing else could load.",
+    "The fix is a circuit breaker: a switch that stops calling a service that keeps failing.",
+    "After five failures in a row, it flips open. Calls fail instantly, and the page just says weather unavailable. After a pause, it lets one test call through. If that works, it closes again.",
+    "In our test, during the outage, it cut the waiting thirty times.",
+    "Use one when many visitors share a service that can fail for minutes, and you have a fallback to show. One job at a time? A timeout and a retry are enough.",
+    "Circuit breakers. When a service keeps failing, stop calling, and check back later."
+   ]
+  },
+  {
+   "id": "011",
+   "title": "Timeouts",
+   "story": "One call never answers and six hours of orders wait; a timer on every call, and stop the work too.",
+   "takeaway": "Every call gets a timer.",
+   "seconds": 55.5,
+   "file": "011-timeouts/011-timeouts.mp4",
+   "poster": "posters/011.webp",
+   "transcript": [
+    "Your app sends each order to a print shop's service, one at a time. One morning, the line of orders had not moved in six hours.",
+    "One call never got an answer, and your app waited for it. Forever. Every order behind it waited too.",
+    "The fix is a timeout: a timer on every call that leaves your app.",
+    "When the timer runs out, stop waiting, report what timed out, and move on to the next order. Then stop the work itself, not just the waiting. A job you stopped watching can keep running, and keep costing.",
+    "In our test, the hung call ended at one second, instead of never.",
+    "Put one on every call to another machine or program. It costs one setting. Make it generous: too short, and normal slow work fails.",
+    "Timeouts. Every call gets a timer, and when it rings, stop the work."
+   ]
+  },
+  {
+   "id": "012",
+   "title": "Retries",
+   "story": "One save in five lost to blips; up to three tries for blips only, in one layer (or 27 calls).",
+   "takeaway": "Blips, yes. Refusals, no.",
+   "seconds": 61.8,
+   "file": "012-retries/012-retries.mp4",
+   "poster": "posters/012.webp",
+   "transcript": [
+    "Your app saves orders to a database that hiccups now and then. One order in five was lost, just because of a brief blip.",
+    "The app tried once. If that one try hit a blip, the order failed.",
+    "The fix is a retry: when a call fails for a moment, try it again.",
+    "Up to three tries, and only for blips: a busy server, a dropped connection. A refusal, like bad input, fails the same way every time. Never retry it.",
+    "And retry in one place only. Three layers, each trying three times, hit a dead database twenty-seven times.",
+    "In our test, three tries lifted saved orders from eighty percent to over ninety-nine.",
+    "Use it for calls across a network that are safe to run twice. A charge or an email that must not happen twice? Make it safe to repeat first.",
+    "Retries. Try again for blips, never for refusals, and only a few times."
+   ]
+  },
+  {
+   "id": "013",
+   "title": "Exponential Backoff",
+   "story": "Fifty clients retry in waves; doubling waits plus a random extra spread them under the line.",
+   "takeaway": "Wait longer, not together.",
+   "seconds": 64.4,
+   "file": "013-exponential-backoff/013-exponential-backoff.mp4",
+   "poster": "posters/013.webp",
+   "transcript": [
+    "Your payment provider went down for a minute, and fifty copies of your app retried. When it came back up, it fell over again. And again.",
+    "Every copy retried at the same instant, and each wave knocked it back down. Waiting longer didn't help: they all waited the same amount, and arrived together.",
+    "The fix is exponential backoff, with jitter: wait twice as long after each failure, up to a limit, plus a random extra.",
+    "The doubling gives the service room to recover. The randomness spreads everyone out, so they stop arriving in waves.",
+    "And if the service says, come back in sixty seconds, do exactly that.",
+    "In our test, fifty clients without jitter never finished. With it, all fifty finished in a third of a second.",
+    "Use it whenever many clients might retry the same service at once. One caller with one quick retry? A short fixed wait is fine.",
+    "Exponential backoff. Wait longer each time, and never all at once."
+   ]
+  },
+  {
+   "id": "014",
+   "title": "Idempotency",
+   "story": "A lost reply and a second tap charge twice; a ticket per payment, and a repeat gets the first result.",
+   "takeaway": "One ticket, one charge.",
+   "seconds": 61.2,
+   "file": "014-idempotency/014-idempotency.mp4",
+   "poster": "posters/014.webp",
+   "transcript": [
+    "A customer tapped Pay in your app, and the spinner kept spinning. So they tapped again, and were charged twice.",
+    "The first charge went through. Only the reply got lost on the way back. The second tap looked like a brand new payment, so the bank charged again.",
+    "The fix is idempotency: making the same request safe to send twice.",
+    "Each payment gets a unique ticket before it's sent, and the bank writes it down with the result. When the same ticket arrives again, the bank just returns the first result. No second charge.",
+    "A new purchase gets a new ticket. Never reuse one for something different.",
+    "In our test, five copies of one request arrived at once, and exactly one was carried out.",
+    "Use it for anything that charges, sends, or creates, and might be retried. Reading data is already safe to repeat.",
+    "Idempotency. One ticket, one charge, however many tries."
+   ]
+  },
+  {
+   "id": "015",
+   "title": "Message Queues",
+   "story": "Uploads jam the page and a restart loses the waiting work; a ticket rail on disk, taken down only when done.",
+   "takeaway": "Pin it, then cook it.",
+   "seconds": 66.2,
+   "file": "015-message-queues/015-message-queues.mp4",
+   "poster": "posters/015.webp",
+   "transcript": [
+    "Your app resizes every photo people upload, while they wait. On launch day, uploads timed out, and a restart lost every photo still waiting.",
+    "The page did the slow work itself, so a burst jammed it. And the waiting work lived only in memory.",
+    "The fix is a message queue: like a kitchen's ticket rail. The front pins orders, and the cook takes them when ready.",
+    "The upload page pins a ticket and answers right away. A burst just makes the rail longer. The rail is kept on disk, and a ticket comes down only when the work is done. If the cook crashes, it's still there.",
+    "So a ticket can be cooked twice. Make the work safe to repeat.",
+    "In our test, a restart left two jobs never started. Put back on the rail, both finished.",
+    "Use one when work is slow, or arrives in bursts. A few jobs in one program? A list saved to disk is already a queue.",
+    "Message queues. Pin the ticket, answer fast, and take it down only when it's done."
+   ]
+  },
+  {
+   "id": "016",
+   "title": "Pub/Sub",
+   "story": "A restarting helper misses loudspeaker announcements; a board that keeps them and a bookmark per helper.",
+   "takeaway": "Announce once, keep the board.",
+   "seconds": 65.7,
+   "file": "016-pub-sub/016-pub-sub.mp4",
+   "poster": "posters/016.webp",
+   "transcript": [
+    "When an order ships, your app announces it, and three helpers react: email, invoices, and the warehouse. The invoice helper restarted for a few seconds, and two orders never got an invoice.",
+    "The announcement was like a loudspeaker: whoever wasn't listening at that moment missed it. Nothing was written down, so nothing could be caught up.",
+    "This is publish and subscribe: announce once, and every subscriber gets its own copy.",
+    "For anything that matters, post the announcements on a board that keeps them, in order. Each helper keeps a bookmark. Back from a restart, it reads on from where it stopped.",
+    "It may read one twice on the way back, so its work must be safe to repeat.",
+    "In our test, the helper that missed two of four by loudspeaker caught up on every one from the board.",
+    "Use it when several parts react to the same events. One reader in no hurry? Just check the current state now and then.",
+    "Pub sub. Announce once, keep it on the board, and let everyone read at their own pace."
+   ]
+  },
+  {
+   "id": "017",
+   "title": "Event-Driven Architecture",
+   "story": "A domino chain stops silently at a lost listener; a conductor fails loudly, and the outbox saves event and change together.",
+   "takeaway": "Dominoes, or a conductor.",
+   "seconds": 66.7,
+   "file": "017-event-driven-architecture/017-event-driven-architecture.mp4",
+   "poster": "posters/017.webp",
+   "transcript": [
+    "When someone signs up, your app builds a profile, sends a welcome, and adds them to the newsletter. One day, the welcome emails stopped. Nothing reported an error.",
+    "Each step listened for the one before it, like dominoes, and one listener was lost in an update. The chain stopped halfway, and no single piece knew the whole flow.",
+    "This is event-driven design: parts announce what happened, and others react, without calling each other.",
+    "It shines when many separate parts react to the same facts. But for one flow you own, a conductor calling each step in order shows the whole flow, and fails loudly.",
+    "When you do use events, save each one together with its change, so a crash can't split them.",
+    "In our test, the dominoes stopped silently. The conductor named the missing step at once.",
+    "Use events when many separate parts react to the same things. One pipeline you own? Use a conductor.",
+    "Event-driven design. Dominoes for many listeners, a conductor for one flow."
+   ]
+  },
+  {
+   "id": "018",
+   "title": "Distributed Transactions",
+   "story": "A crash between two saves loses $100; a coordinator's vote can lock everyone; one database, one save.",
+   "takeaway": "Keep it together.",
+   "seconds": 64.2,
+   "file": "018-distributed-transactions/018-distributed-transactions.mp4",
+   "poster": "posters/018.webp",
+   "transcript": [
+    "A customer moved a hundred dollars from savings to checking in your app. Savings went down. Checking never went up. A hundred dollars vanished.",
+    "The two accounts lived in two separate databases, saved one after the other. And the app crashed between the two saves.",
+    "Keeping them in step is a distributed transaction. The classic way is a vote: everyone gets ready, then a coordinator says commit.",
+    "But if the coordinator dies after get ready, everyone waits, locked, until someone decides. The simpler fix: keep data that must change together in one database, where one save covers both.",
+    "In our test, two separate saves lost a hundred dollars in a crash. One save across both kept every dollar.",
+    "If two things must always change together, put them in one place. Across separate services, use a chain of steps that each have an undo. That's next.",
+    "Distributed transactions. Keep what changes together, together."
+   ]
+  },
+  {
+   "id": "019",
+   "title": "Saga Pattern",
+   "story": "A declined card leaves a flight and hotel held; an undo per step, run backwards, a saga log, and \"pending\".",
+   "takeaway": "Every step gets an undo.",
+   "seconds": 62.2,
+   "file": "019-saga-pattern/019-saga-pattern.mp4",
+   "poster": "posters/019.webp",
+   "transcript": [
+    "Your travel app books a trip in three steps: the flight, the hotel, then the card. The card was declined, and the customer was left holding a flight and a hotel room.",
+    "Each step saved on its own, with no way to take it back.",
+    "The fix is a saga: a chain of steps where every step comes with its own undo.",
+    "If a later step fails, run the undos backwards: release the hotel, then cancel the flight. Write each finished step in a log, so after a crash, you still know what to undo.",
+    "And mark the trip pending until the end, so nobody sends a confirmation too early.",
+    "In our test, a crash after two steps orphaned two bookings without the log. With it, nothing was left behind.",
+    "Use one when a task spans services that can't share one save. All your data in one database? Just use one save.",
+    "Sagas. Every step gets an undo, and a log remembers how far you got."
+   ]
+  },
+  {
+   "id": "020",
+   "title": "Dead Letter Queues",
+   "story": "One broken order blocks the line forever; three strikes, set aside, alert, and send it back after the fix.",
+   "takeaway": "Three strikes, set it aside.",
+   "seconds": 54.4,
+   "file": "020-dead-letter-queues/020-dead-letter-queues.mp4",
+   "poster": "posters/020.webp",
+   "transcript": [
+    "On Saturday morning, your order queue stopped moving. One broken order failed, went back to the front of the line, and failed again. Forever.",
+    "Every order behind it waited, while the worker spent two hundred tries on one that could never work.",
+    "The fix is a dead letter queue: after three failed tries, an order is set aside, and the line keeps moving.",
+    "Setting it aside sends an alert, so a person sees it right away. Once the bug is fixed, send it back through, and it goes through normally.",
+    "In our test, without it, two of nineteen good orders got through. With it, all nineteen did.",
+    "Use it for any background work that retries on its own. Where order matters, like edits that build on each other, stop and wait instead.",
+    "Dead letter queues. Three strikes, set it aside, and tell someone."
+   ]
+  },
+  {
+   "id": "021",
+   "title": "Cron Jobs",
+   "story": "A 12-minute job every 5 minutes piles up three deep and loses points; a lock, UTC, and a missing-run alert.",
+   "takeaway": "One run at a time.",
+   "seconds": 61.4,
+   "file": "021-cron-jobs/021-cron-jobs.mp4",
+   "poster": "posters/021.webp",
+   "transcript": [
+    "Every five minutes, your app runs a job that adds up loyalty points. One busy day, customers lost points, and the totals stopped making sense.",
+    "The job took twelve minutes, so the next copy started before the last one finished. Three copies at once wrote over each other's work.",
+    "These are cron jobs: work your app runs on a schedule, instead of when someone asks.",
+    "Give the job a lock. If the last run is still going, skip this one. Schedule in UTC, so daylight saving can't skip or double a run. And alert when a job didn't run, not only when it failed.",
+    "In our test, without the lock, five of eight updates were lost. With it, none.",
+    "Use a schedule for work with no natural trigger: cleanups, reports, renewals. If an event already marks the moment, do the work then instead.",
+    "Cron jobs. One run at a time, in UTC, and know when one didn't happen."
+   ]
+  },
+  {
+   "id": "022",
+   "title": "WebSockets",
+   "story": "A stranger's site reads private chat over an open line; check the origin, and hang up on silence.",
+   "takeaway": "Check who's calling.",
+   "seconds": 61.9,
+   "file": "022-websockets/022-websockets.mp4",
+   "poster": "posters/022.webp",
+   "transcript": [
+    "Your app has a live chat, and messages arrive instantly. Then a stranger's website quietly read your users' private messages.",
+    "The chat runs over a WebSocket: an open line that stays connected, both ways. Any website can open one to your server, the browser brings your user's login along, and your server never asked who was calling.",
+    "WebSockets are made for live, two-way apps: chat, games, editing together.",
+    "When a line opens, check its origin, the website that's calling. Only your own gets through. And send a small ping every few seconds. No answer? Hang up, so dead lines don't pile up.",
+    "In our test, the stranger's page read a private message, until the origin check refused it.",
+    "Use them when both sides talk often, and fast. If only the server sends updates, server-sent events are simpler.",
+    "WebSockets. Check who's calling, and hang up on silence."
+   ]
+  },
+  {
+   "id": "023",
+   "title": "Long Polling",
+   "story": "\"Driver arrived\" shows 15 s late; hold the question open until there's news, without tying up workers.",
+   "takeaway": "Ask once, wait for news.",
+   "seconds": 65.5,
+   "file": "023-long-polling/023-long-polling.mp4",
+   "poster": "posters/023.webp",
+   "transcript": [
+    "Your app tells customers when their driver has arrived. They saw it up to fifteen seconds late, because the app only asked every fifteen seconds.",
+    "Ask often, and you waste requests. Ask rarely, and the news arrives late.",
+    "Long polling fixes this: the app asks once, and the server holds the question open until there's news.",
+    "The moment something changes, the answer goes back, and the app asks again right away. Answer nothing yet after about thirty seconds, before a proxy gives up. And say what you saw last, so nothing slips between questions.",
+    "Just don't make a worker sit and wait, or forty waiting customers freeze every other page.",
+    "In our test, news arrived in about one millisecond instead of three hundred seventy-five, with fewer requests.",
+    "Use it when updates are rare, but should arrive fast. A few users who can wait a little? Plain polling is simpler.",
+    "Long polling. Ask once, and let the server answer when there's news."
+   ]
+  },
+  {
+   "id": "024",
+   "title": "Server-Sent Events",
+   "story": "A blip drops a goal from the live stream; number every update and resume from the last one seen.",
+   "takeaway": "Number every update.",
+   "seconds": 57.4,
+   "file": "024-server-sent-events/024-server-sent-events.mp4",
+   "poster": "posters/024.webp",
+   "transcript": [
+    "Your app streams live match updates to fans. After a short network blip, their screens were missing a goal.",
+    "The stream dropped for a moment. The app reconnected, but whatever was sent while it was gone was lost.",
+    "This is server-sent events: one open line where the server keeps sending updates, one way.",
+    "Give every update a number. When the line drops, the browser reconnects and says the last number it saw. The server resends everything after that. And a quiet keep-alive every fifteen seconds stops proxies cutting an idle line.",
+    "In our test, through three drops, the plain stream missed two updates. With numbers, it missed none.",
+    "Use it when only the server talks: live logs, progress, notifications. Both sides talking? Use WebSockets.",
+    "Server-sent events. Number every update, and pick up where you left off."
+   ]
+  },
+  {
+   "id": "025",
+   "title": "Database Indexing",
+   "story": "A lookup reads a million rows; a sorted index halves its way to the row in about twenty steps.",
+   "takeaway": "Search the index.",
+   "seconds": 61.6,
+   "file": "025-database-indexing/025-database-indexing.mp4",
+   "poster": "posters/025.webp",
+   "transcript": [
+    "Your app looks up an order by its number. With a thousand orders, it was instant. At a million orders, every lookup paused, and the database was running flat out.",
+    "To find one order, the database read every single row, top to bottom.",
+    "The fix is an index: a sorted list of order numbers, each pointing to its row, like the index at the back of a book.",
+    "Because it's sorted, the database halves the list again and again, and lands on the right row in about twenty steps, not a million. Index what you search by. But every save updates every index, so skip the ones nobody uses.",
+    "In our test, one lookup in a million rows went from nineteen milliseconds to two hundredths of one.",
+    "Add one when a frequent search gets slow, and check that the database actually uses it. A few thousand rows? Reading them all is fine.",
+    "Indexes. Search a sorted list, not every row."
+   ]
+  },
+  {
+   "id": "026",
+   "title": "Query Optimization",
+   "story": "Page 50,000 reads and throws away a million orders; read the plan, and jump with a bookmark.",
+   "takeaway": "Read the plan, do less.",
+   "seconds": 65.9,
+   "file": "026-query-optimization/026-query-optimization.mp4",
+   "poster": "posters/026.webp",
+   "transcript": [
+    "Your app shows order history, twenty orders a page. Page one is instant. Page fifty thousand crawls, and gets slower every month.",
+    "To show page fifty thousand, the database reads a million orders and throws them away, just to skip to yours. And when new orders arrive, pages shift, so some repeat and some vanish.",
+    "This is query optimization: making each request do less work. Start with the plan, the database's own description of how it will fetch your data.",
+    "Here, the fix is a bookmark: give me twenty orders older than the last one I saw. The database jumps straight there through the index, however deep the page.",
+    "In our test, page fifty thousand went from four milliseconds to one hundredth of one, as fast as page one.",
+    "Optimize queries that run often, or that someone waits for, and measure first. A small query that runs once a night? Leave it.",
+    "Query optimization. Read the plan, and make the database do less."
+   ]
+  },
+  {
+   "id": "027",
+   "title": "N+1 Queries",
+   "story": "A dashboard makes 101 trips to the database; fetch every order's items in one ask.",
+   "takeaway": "One trip, not 101.",
+   "seconds": 63.7,
+   "file": "027-n-plus-one-queries/027-n-plus-one-queries.mp4",
+   "poster": "posters/027.webp",
+   "transcript": [
+    "Your app's dashboard lists a hundred recent orders, each with its items. On your laptop it was instant. In production, it crawled.",
+    "The code asked for the list of orders: one trip to the database. Then, for each order, one more trip for its items. A hundred and one trips, each paying the full travel time.",
+    "This is the N plus one problem: one query for the list, plus one for every item in it.",
+    "The fix is to fetch in bulk: ask once for the items of all hundred orders together. Two trips instead of a hundred and one. And count queries in your tests, so it can't sneak back.",
+    "In our test, the page went from a hundred and one queries and a hundred and fifty milliseconds, to two queries and four.",
+    "Watch for it in any loop that fetches over a network, from a database or an outside service. Three or four items? A few small lookups are fine.",
+    "N plus one. One trip with a list, not a trip per item."
+   ]
+  },
+  {
+   "id": "028",
+   "title": "Connection Pooling",
+   "story": "Every page pays a fresh handshake; a small pool lends connections back and forth, and leaks drain it.",
+   "takeaway": "Borrow, use, give back.",
+   "seconds": 63.9,
+   "file": "028-connection-pooling/028-connection-pooling.mp4",
+   "poster": "posters/028.webp",
+   "transcript": [
+    "Every page in your app talks to the database. And every time, it opened a brand new connection, and the page paid for it.",
+    "Opening one takes several round trips: say hello, agree on encryption, log in. Then it's thrown away.",
+    "The fix is a connection pool: a few connections opened once, and lent to each request in turn.",
+    "A request borrows one, uses it, and gives it back. No handshake. Keep the pool small. More connections than the database can serve only makes everyone slower.",
+    "And always give it back. In our test, five that were never returned left the next request waiting, then failing.",
+    "Pooled, a request took twenty-three milliseconds instead of eighty-six.",
+    "Use one for repeated calls to the same server: a database, an outside API. Most libraries pool for you, if you reuse one client instead of making a new one each time.",
+    "Connection pooling. Borrow, use, give back."
+   ]
+  },
+  {
+   "id": "029",
+   "title": "Read Replicas",
+   "story": "A like count runs backwards across lagging copies; one copy per visitor, fresh reads from the main one.",
+   "takeaway": "Share the reading.",
+   "seconds": 61.5,
+   "file": "029-read-replicas/029-read-replicas.mp4",
+   "poster": "posters/029.webp",
+   "transcript": [
+    "Your app got popular, so you added two copies of the database to share the reading. Then people watched their like count go up, then down, then up again.",
+    "Each copy lags a little behind the main database, each by a different amount. Refresh, land on the other copy, and you see an older moment.",
+    "These are read replicas: read-only copies that share the reading, while every write still goes to the main one.",
+    "Keep each visitor on the same copy, so time never runs backwards for them. And send reads that must be fresh, like your own new post, to the main database.",
+    "In our test, bouncing between copies sent time backwards twenty times in forty reads. Sticking to one: zero.",
+    "Add replicas when reading is the bottleneck, and slightly old data is fine. Fix slow queries and add caching first. They're cheaper.",
+    "Read replicas. Share the reading, and keep each reader on one copy."
+   ]
+  },
+  {
+   "id": "030",
+   "title": "Sharding",
+   "story": "Split by date, every new order hits one machine; a hashed key spreads them, and a ring keeps growth cheap.",
+   "takeaway": "Split by a key that spreads.",
+   "seconds": 66.7,
+   "file": "030-sharding/030-sharding.mp4",
+   "poster": "posters/030.webp",
+   "transcript": [
+    "Your orders outgrew one database, so you split them across four machines. But one machine was still on fire, while the other three sat idle.",
+    "You split by date. Every new order has today's date, so every new order landed on the same machine.",
+    "This is sharding: splitting data across machines by a key, so each one holds and handles only its share.",
+    "Choose the key carefully. Mix it through a hash, and new orders spread evenly across all four. And put the key in your searches, or every search has to ask every machine.",
+    "Plan for growth: with simple division, a fifth machine moves eighty percent of the data. A hash ring moves only twenty.",
+    "In our test, ten thousand new orders all hit one machine when split by date. Hashed, each got about a quarter.",
+    "Shard only when one database truly can't keep up, after bigger machines, replicas and caching. It's a one-way door, and most apps never need it.",
+    "Sharding. Split by a key that spreads the load."
+   ]
+  },
+  {
+   "id": "031",
+   "title": "Partitioning",
+   "story": "One ever-growing table scans the year for \"this month\"; a drawer per month, retired whole, and no size cap.",
+   "takeaway": "One drawer per month.",
+   "seconds": 67.4,
+   "file": "031-partitioning/031-partitioning.mp4",
+   "poster": "posters/031.webp",
+   "transcript": [
+    "Your app logs every order event, in one table that only grows. Now, show this month crawls, and clearing out last year takes forever.",
+    "Every question searches the whole year, and every cleanup deletes rows one by one.",
+    "The fix is partitioning: the same table, split into drawers by month, inside the same database.",
+    "Ask about this month, and the database opens only this month's drawer. Retire old data by removing a whole drawer at once. And make next month's drawer before you need it.",
+    "Don't just cap the size instead. A full log that stops writing keeps the old entries and drops the new ones, right when you're busiest.",
+    "In our test, counting one month took under a millisecond instead of thirty-six, and clearing one took one instead of forty-six.",
+    "Partition when a table outgrows your server's memory, and your questions follow time. Smaller than that? One table and an index are fine.",
+    "Partitioning. One drawer per month, and throw out whole drawers."
+   ]
+  },
+  {
+   "id": "032",
+   "title": "Replication",
+   "story": "Failover loses orders already told \"saved\"; wait for the copy when it matters; a copy is not a backup.",
+   "takeaway": "When is saved really saved?",
+   "seconds": 62.8,
+   "file": "032-replication/032-replication.mp4",
+   "poster": "posters/032.webp",
+   "transcript": [
+    "Your database keeps a live copy on a second machine, just in case. The main one died. You switched to the copy, and the last few orders were gone.",
+    "The main one said saved at once, and copied each change a moment later. Anything inside that moment was lost.",
+    "This is replication: keeping copies of your data on more than one machine.",
+    "For data you can't lose, wait for the copy to confirm before saying saved. And right after someone saves, read from the main one, so they always see their own change.",
+    "One more thing: a copy is not a backup. A mistaken delete is copied instantly too.",
+    "In our test, the quick way lost fourteen of fifty confirmed orders. Waiting lost none.",
+    "Replicate when losing one machine must not lose data, or take you offline. Decide per kind of data: payments wait for the copy, page views don't.",
+    "Replication. Know when saved really means saved."
+   ]
+  },
+  {
+   "id": "033",
+   "title": "Leader Election",
+   "story": "Three copies each send the newsletter; one elected leader, random waits so the vote can't split.",
+   "takeaway": "One at a time.",
+   "seconds": 60.1,
+   "file": "033-leader-election/033-leader-election.mp4",
+   "poster": "posters/033.webp",
+   "transcript": [
+    "You run three copies of your app, and each one sends the daily newsletter. So every customer got it three times.",
+    "Some jobs must be done by exactly one copy at a time.",
+    "The fix is leader election: the copies agree on one leader to do that work. If it goes quiet, the others pick a new one.",
+    "If they all ask for votes at the same moment, the votes split, again and again. So each waits a random moment first, and one asks before the others. And a leader checks it's still the leader right before it acts, so an old one that wakes up late can't double the work.",
+    "In our test, with identical waits, no leader was chosen in a thousand tries. With random waits, every time.",
+    "Use it when you run several copies, and exactly one must do a job. Only one copy? It's already the leader.",
+    "Leader election. One leader at a time, and a fair, quick handover."
+   ]
+  },
+  {
+   "id": "034",
+   "title": "CAP Theorem",
+   "story": "A broken link sells the last ticket twice; per action, refuse on the smaller side or answer marked stale.",
+   "takeaway": "Correct, or answering?",
+   "seconds": 63.7,
+   "file": "034-cap-theorem/034-cap-theorem.mp4",
+   "poster": "posters/034.webp",
+   "transcript": [
+    "Your app runs in two cities, each with its own copy of the data. The link between them broke for a minute, and both cities sold the last concert ticket, to two different people.",
+    "Neither side could see the other, so each said yes. When the link came back, one sale was silently erased.",
+    "This is the CAP theorem: when copies can't talk, each request must either refuse, to stay correct, or answer, and risk disagreeing.",
+    "Choose per action. Selling the last ticket? The side that can't reach the majority refuses. Correct beats fast. Showing the event page? Answer from the local copy, marked possibly out of date.",
+    "In our test, answering on both sides erased a confirmed order. Refusing on the smaller side lost nothing.",
+    "This matters whenever your data lives on more than one machine. And while the link is up, you get both.",
+    "CAP. When the link breaks, choose correct or answering, one action at a time."
+   ]
+  },
+  {
+   "id": "035",
+   "title": "Eventual Consistency",
+   "story": "Two regions' five votes sync to five; add tallies instead of replacing totals, and read enough copies.",
+   "takeaway": "Agree in the end.",
+   "seconds": 64.0,
+   "file": "035-eventual-consistency/035-eventual-consistency.mp4",
+   "poster": "posters/035.webp",
+   "transcript": [
+    "Your app counts votes for a contest, in two regions at once. Each region counted five votes. When they synced, the total said five, not ten.",
+    "Each region sent its total, and the newest total simply replaced the other. They agreed, and they were both wrong.",
+    "This is eventual consistency: copies may disagree for a moment, but settle on the same answer once updates stop.",
+    "Settling isn't enough. Merge so nothing is lost: each region keeps its own tally, and the total is the sum. And right after a write, a read from one copy may miss it. Ask enough copies that one is sure to have it.",
+    "In our test, replacing totals kept five of ten votes. Adding tallies kept all ten.",
+    "It's fine for likes, feeds and view counts, where a moment's delay doesn't matter. Usernames and balances? Check against one source of truth.",
+    "Eventual consistency. Copies agree in the end, so make sure the end is right."
+   ]
+  },
+  {
+   "id": "036",
+   "title": "Optimistic Locking",
+   "story": "Bob's save erases Alice's paragraph; \"only if still version 1\" refuses it, and he adds on top.",
+   "takeaway": "Save only if unchanged.",
+   "seconds": 62.4,
+   "file": "036-optimistic-locking/036-optimistic-locking.mp4",
+   "poster": "posters/036.webp",
+   "transcript": [
+    "Two teammates open the same product page in your app's editor. Alice adds a paragraph and saves. Bob saves a minute later, and Alice's paragraph is gone.",
+    "Bob's copy was from before Alice's change, and his save simply overwrote the page.",
+    "The fix is optimistic locking: anyone can edit freely, and conflicts are checked only at the moment of saving.",
+    "The page carries a version number. A save says: only if it's still version one. Alice's save makes it version two, so Bob's is refused. He reloads, and adds his edit on top.",
+    "In our test, without the check, Bob erased Alice's paragraph. With it, his save was refused, and nothing was lost.",
+    "Use it when edits rarely collide: documents, settings, profiles. If many people fight over one record all day, take turns with a lock instead.",
+    "Optimistic locking. Save only if nothing changed since you looked."
+   ]
+  },
+  {
+   "id": "037",
+   "title": "Pessimistic Locking",
+   "story": "A lock over every seat, held through the card charge, makes one line; lock one seat briefly, with a timeout.",
+   "takeaway": "Lock little, briefly.",
+   "seconds": 62.6,
+   "file": "037-pessimistic-locking/037-pessimistic-locking.mp4",
+   "poster": "posters/037.webp",
+   "transcript": [
+    "Your app sells concert seats. To stop two people buying the same seat, checkout locks the seats while it works. On sale day, the whole site waited in a single line.",
+    "The lock covered every seat, not just one, and it was held through the slowest step: charging the card.",
+    "This is pessimistic locking: take a lock before touching shared data, so nobody else can change it until you let go.",
+    "Lock only the one seat, only long enough to mark it reserved. Charge the card after letting go. And never wait forever. Give up after a short timeout, and offer the next free seat.",
+    "In our test, with a timeout, the second checkout gave up after half a second, instead of hanging behind a two-second hold.",
+    "Use it when collisions are common, or redoing the work is expensive. Rare collisions? Check at save time instead, with optimistic locking.",
+    "Pessimistic locking. Lock little, briefly, and never wait forever."
+   ]
+  },
+  {
+   "id": "038",
+   "title": "Distributed Locks",
+   "story": "A frozen server's expired lock lets a stale report win; numbered grants let storage refuse it.",
+   "takeaway": "Number every lock.",
+   "seconds": 64.5,
+   "file": "038-distributed-locks/038-distributed-locks.mp4",
+   "poster": "posters/038.webp",
+   "transcript": [
+    "Two servers take turns writing your app's daily report, using a shared lock that expires after ten seconds. One morning, the report showed yesterday's numbers.",
+    "Server one took the lock, then froze. The lock expired, and server two took it and wrote the report. Then server one woke up, and wrote its stale copy over the top.",
+    "This is a distributed lock: one lock shared by many machines, so only one at a time does a job.",
+    "Give every grant a number that only goes up: thirty-three, then thirty-four. The storage remembers the highest number it has seen, and refuses any write with a lower one.",
+    "In our test, without numbers, the stale write won. With them, it was refused, and the fresh report stayed.",
+    "Just avoiding duplicate work? A simple lock is enough. Protecting data from corruption? The storage itself must check the number.",
+    "Distributed locks. Locks expire, so number them, and let the storage check."
+   ]
+  },
+  {
+   "id": "039",
+   "title": "Race Conditions",
+   "story": "Two requests slip through the check-then-act gap and 101 get a gift; claim in one step, or lock.",
+   "takeaway": "Check and claim in one step.",
+   "seconds": 66.1,
+   "file": "039-race-conditions/039-race-conditions.mp4",
+   "poster": "posters/039.webp",
+   "transcript": [
+    "Your app gives a free gift to the first hundred customers. A hundred and one people got one.",
+    "Two requests arrived together. Both read ninety-nine claimed, both said yes, and both wrote one hundred. Checking, then acting, as two separate steps, left a gap, and the other request slipped through it.",
+    "This is a race condition: the result depends on who gets there first, by a fraction of a second.",
+    "Close the gap with one step the database does at once: claim only if fewer than a hundred are taken. Or hold a lock around the read and the write, so only one request is inside at a time.",
+    "In our test, eight workers adding to one counter four hundred times ended at fifty-one. With a lock, exactly four hundred.",
+    "Look for it anywhere two requests can touch the same thing: counters, stock, limits, files. A quiet test won't show it. Ask: what if two arrive at once?",
+    "Race conditions. Never check, then act. Do both in one step."
+   ]
+  },
+  {
+   "id": "040",
+   "title": "Deadlocks",
+   "story": "Two transfers each hold one account and wait for the other; lock lowest number first, with timeouts.",
+   "takeaway": "Same order, every time.",
+   "seconds": 60.3,
+   "file": "040-deadlocks/040-deadlocks.mp4",
+   "poster": "posters/040.webp",
+   "transcript": [
+    "Your app lets friends send money to each other. Ana sent Ben ten dollars at the same moment Ben sent Ana five. Both transfers froze, and never finished.",
+    "Ana's transfer locked her account, then waited for Ben's. Ben's locked his, then waited for Ana's. Each held what the other needed, and neither would let go.",
+    "This is a deadlock: a circle of waiting, where nobody can move first.",
+    "Break the circle: always lock accounts in the same order, lowest number first. Now the second transfer waits a moment, then goes. And give every wait a timeout, so a mistake becomes an error, not a freeze.",
+    "In our test, opposite orders froze both workers. The same order finished both.",
+    "Watch for it whenever one task takes more than one lock. One lock at a time? No circle, no deadlock.",
+    "Deadlocks. Same order, every time, and never wait forever."
+   ]
+  },
+  {
+   "id": "041",
+   "title": "Memory Leaks",
+   "story": "A note per visitor, never thrown away, crashes the app weekly; cap it, and check memory levels off.",
+   "takeaway": "Give it a limit.",
+   "seconds": 58.4,
+   "file": "041-memory-leaks/041-memory-leaks.mp4",
+   "poster": "posters/041.webp",
+   "transcript": [
+    "Your app ran fine on Monday. By Friday it was slow, and at three in the morning it crashed. It restarted, and the week repeated.",
+    "It kept a little note in memory for every visitor, and never threw any away. The notes were still in use, as far as the app could tell, so nothing could clean them up.",
+    "This is a memory leak: memory your app holds onto forever, but will never use again.",
+    "Give everything that grows a limit: keep the most recent few hundred, and drop the oldest. Then check it: repeat the same work again and again. Memory should level off, not keep climbing.",
+    "In our test, the unlimited notes grew by ten megabytes over five thousand visitors. Capped, under one.",
+    "Check any list, cache or registry that lives as long as your app. Notes that vanish when the request ends can't leak.",
+    "Memory leaks. Everything that grows needs a limit."
+   ]
+  },
+  {
+   "id": "042",
+   "title": "Garbage Collection",
+   "story": "With cleanup off, loops pile up to 190 MB; one sweep frees them; pauses grow with the live heap.",
+   "takeaway": "Let the sweep run.",
+   "seconds": 60.9,
+   "file": "042-garbage-collection/042-garbage-collection.mp4",
+   "poster": "posters/042.webp",
+   "transcript": [
+    "Someone turned off your app's memory cleanup, to make it a little faster. An hour later, memory had grown by almost two hundred megabytes.",
+    "Most memory is freed the instant nothing uses it. But some things only point at each other, in a loop, and that alone never frees them.",
+    "This is garbage collection: the cleanup that finds memory nothing can reach anymore, and gives it back.",
+    "Every so often, a sweep finds loops that nothing else points to, and frees them all at once. Each sweep briefly pauses your app, and the pause grows with how much long-lived data it has to walk.",
+    "In our test, with cleanup off, two thousand loops held a hundred and ninety megabytes. One sweep freed them all.",
+    "You rarely touch it. Just leave it on, and close files and connections yourself. Tune it only after measuring the pauses.",
+    "Garbage collection. Let the sweep run, and close what you open."
+   ]
+  },
+  {
+   "id": "043",
+   "title": "Thread Safety",
+   "story": "A tidy-up into a helper loses 3 in 4 sales from a shared total; lock the update, or give each worker its own tally.",
+   "takeaway": "Don't share, or lock.",
+   "seconds": 64.1,
+   "file": "043-thread-safety/043-thread-safety.mp4",
+   "poster": "posters/043.webp",
+   "transcript": [
+    "Eight workers tally your app's sales at once, and the total was right for months. Then someone tidied the code into a helper, and most sales vanished from the total.",
+    "Each worker reads the total, adds one, and writes it back. Two workers read the same number, and one sale is lost. Before, that gap was just never hit. The helper made it easy to hit.",
+    "This is thread safety: code that stays correct while several workers run it at once.",
+    "Don't rely on luck. Put a lock around the read, the add, and the write, so one worker updates at a time. Or don't share at all: give each worker its own tally, and add them up at the end.",
+    "In our test, the tidy-up lost three of every four updates. With a lock, none.",
+    "Watch any data that several workers or requests change: counters, caches, lists. Data that's only read, or owned by one worker, is already safe.",
+    "Thread safety. It never failed isn't proof. Lock it, or don't share it."
+   ]
+  },
+  {
+   "id": "044",
+   "title": "Backpressure",
+   "story": "An endless line grows quietly and outlasts the rush; cap it at 20 and answer \"busy, try again\".",
+   "takeaway": "When full, say slow down.",
+   "seconds": 62.5,
+   "file": "044-backpressure/044-backpressure.mp4",
+   "poster": "posters/044.webp",
+   "transcript": [
+    "During a promotion, orders arrived a little faster than your app could process them. Nothing failed. But customers waited longer and longer.",
+    "Every extra order joined an endless line. A line never errors, so nobody noticed it growing. And when the rush ended, the long line was still there, making everyone wait.",
+    "The fix is backpressure: when the worker is full, tell the sender to slow down.",
+    "Give the line a limit, say twenty. When it's full, reply: busy, try again shortly. Now nobody waits more than a couple of seconds, and the overload shows up where you can see it.",
+    "In our test, an endless line made the slowest orders wait almost twelve seconds. Capped at twenty, two.",
+    "Use it anywhere work can arrive faster than you finish it: queues, uploads, background jobs. And watch how long things wait, not just whether they fail.",
+    "Backpressure. A full line says slow down, instead of growing forever."
+   ]
+  },
+  {
+   "id": "045",
+   "title": "Autoscaling",
+   "story": "The server count chases every wobble, 56 changes in 20 minutes; ignore small changes, wait to scale down, set a maximum.",
+   "takeaway": "Follow the trend, not the wobble.",
+   "seconds": 56.7,
+   "file": "045-autoscaling/045-autoscaling.mp4",
+   "poster": "posters/045.webp",
+   "transcript": [
+    "You let your app add servers when it's busy, and remove them when it's quiet. It added and removed servers fifty-six times in twenty minutes, and every new one started cold.",
+    "Traffic wobbles a little all the time, and the system chased every wobble.",
+    "This is autoscaling: capacity that follows demand, on its own.",
+    "Calm it down: ignore small changes, and wait five quiet minutes before removing anything. New servers take a minute to get ready, so keep some spare room. And set a maximum, so a bug can't buy a hundred servers.",
+    "In our test, waiting before scaling down cut fifty-six changes to four.",
+    "Use it when traffic swings a lot over the day, and your app can run as many copies as it needs. Steady traffic? A fixed number of servers is simpler.",
+    "Autoscaling. Follow the trend, not the wobble."
+   ]
+  },
+  {
+   "id": "046",
+   "title": "Horizontal Scaling",
+   "story": "Two copies each count 15 failed logins and the alarm at 20 stays silent; keep nothing private, watch shared locks.",
+   "takeaway": "More copies, nothing private.",
+   "seconds": 60.5,
+   "file": "046-horizontal-scaling/046-horizontal-scaling.mp4",
+   "poster": "posters/046.webp",
+   "transcript": [
+    "Your app grew, so you ran two copies of it instead of one. That night, someone tried thirty wrong passwords, and the alarm that fires at twenty stayed silent.",
+    "Each copy kept its own count in memory. Each saw fifteen, so neither reached twenty.",
+    "This is horizontal scaling: more copies side by side, instead of one bigger machine.",
+    "It only works if the copies keep nothing private. Put counts, sessions and files in one shared store. And watch for one shared bottleneck: if every copy waits on the same lock, more copies can make things slower.",
+    "In our test, the shared count saw all thirty, and the alarm fired. And a shared lock peaked at two copies, then slowed down.",
+    "Scale out when one machine isn't enough, or can't be allowed to go down. Until then, one copy, or a bigger machine, is simpler.",
+    "Horizontal scaling. More copies, nothing private."
+   ]
+  },
+  {
+   "id": "047",
+   "title": "Vertical Scaling",
+   "story": "Four times the cores, 2.4x faster: serial work and a 2-core container; find the bottleneck, let the app see it.",
+   "takeaway": "Bigger, if you can use it.",
+   "seconds": 64.6,
+   "file": "047-vertical-scaling/047-vertical-scaling.mp4",
+   "poster": "posters/047.webp",
+   "transcript": [
+    "Your monthly report took too long, so you moved your app to a machine with four times the cores. It got a little faster. Nowhere near four times.",
+    "Part of the work runs one step after another, and extra cores can't speed that part up. And your app ran in a container still limited to two cores, so it never saw the rest.",
+    "This is vertical scaling: a bigger machine, with nothing else changed. Usually the simplest first move.",
+    "First find the real bottleneck: processor, memory, disk, or just waiting on something else? Then scale that, and make sure your app can see it: raise the container's limit, and the number of workers.",
+    "In our test, eight workers were only two point four times faster. Inside a two-core container, more workers did nothing.",
+    "Scale up first. It's simple, and often enough. When the biggest machine isn't enough, or one machine can't be allowed to fail, scale out.",
+    "Vertical scaling. A bigger machine, if your app can use it."
+   ]
+  },
+  {
+   "id": "048",
+   "title": "CDN",
+   "story": "Sydney's requests cross the ocean to Virginia; an edge copy nearby, and private pages passed straight through.",
+   "takeaway": "Keep copies close.",
+   "seconds": 64.3,
+   "file": "048-cdn/048-cdn.mp4",
+   "poster": "posters/048.webp",
+   "transcript": [
+    "Your app's server is in Virginia, and your newest customers are in Sydney. Every image took them a long trip, and your one server answered the whole world.",
+    "Every request crossed the ocean and back, even for the same logo, a million times.",
+    "The fix is a content delivery network, or CDN: copies of your files on servers near your users, all over the world.",
+    "Sydney's request stops at a nearby edge. It fetches from you once, then serves everyone nearby from its copy. But mark private pages private, or one person's account page can be shown to the next visitor.",
+    "In our test, for one popular file, the edges answered ninety-nine and a half percent of the requests.",
+    "Use one for files that are the same for everyone, especially for users far away. Pages that differ per person: mark them private, so the edge passes them straight through.",
+    "CDNs. Keep public copies close, and private pages private."
+   ]
+  },
+  {
+   "id": "049",
+   "title": "Edge Caching",
+   "story": "A restart turns an expired edge copy into error pages; serve stale while refreshing, and on error.",
+   "takeaway": "Stale beats broken.",
+   "seconds": 65.3,
+   "file": "049-edge-caching/049-edge-caching.mp4",
+   "poster": "posters/049.webp",
+   "transcript": [
+    "Your homepage is cached at the edge, near your visitors, fresh for one minute. During a server restart, every visitor got an error page, while the edge held a perfectly good copy.",
+    "The copy had expired, so the edge asked your server, and passed its error straight through.",
+    "Edge caching has rules for that moment: what to do once a copy goes stale.",
+    "Serve while refreshing: hand out the old copy instantly, and fetch a new one in the background. Nobody waits. Serve on error: when your server fails, keep showing the last good copy. And if a page differs by language, put language in the key.",
+    "In our test, the first visitor after expiry waited three hundred milliseconds without it, and one with it. The outage showed the saved page, not an error.",
+    "Use these for public pages where a minute-old copy is fine. And cap how stale, so a dead server can't hide for days.",
+    "Edge caching. When a copy goes stale, keep serving it while you fix things."
+   ]
+  },
+  {
+   "id": "050",
+   "title": "Cache Invalidation",
+   "story": "A late reader refills the cache with the old price after you clear it; cancelled tickets refuse the refill.",
+   "takeaway": "Refuse the late refill.",
+   "seconds": 64.2,
+   "file": "050-cache-invalidation/050-cache-invalidation.mp4",
+   "poster": "posters/050.webp",
+   "transcript": [
+    "You changed a product's price from ten dollars to twelve, and cleared the cached copy, just to be safe. An hour later, the site still showed ten.",
+    "A visitor read the old price a moment before your change. Right after you cleared the cache, their request saved the old price back into it.",
+    "This is cache invalidation: making old copies stop being served once the real data changes.",
+    "On a miss, the cache hands out a numbered ticket. Clearing the entry cancels every ticket. So the late visitor's old price arrives with a cancelled ticket, and is refused. Keep an expiry time too, as a safety net.",
+    "In our test, without tickets, the cache kept ten while the database said twelve. With them, the next read got twelve.",
+    "Use it wherever cached data can change. A file named by its own contents never changes, and never needs clearing.",
+    "Cache invalidation. Clearing isn't enough. Refuse the late, stale refill."
+   ]
+  },
+  {
+   "id": "051",
+   "title": "Feature Flags",
+   "story": "Knight Capital: a reused flag wakes dead code on the one server that missed the update; fresh names, delete when done.",
+   "takeaway": "Fresh names, delete when done.",
+   "seconds": 65.2,
+   "file": "051-feature-flags/051-feature-flags.mp4",
+   "poster": "posters/051.webp",
+   "transcript": [
+    "In twenty twelve, a trading firm flipped one switch on eight servers. Forty-five minutes later, it had lost four hundred and sixty million dollars.",
+    "The switch reused the name of an old one. Seven servers had the new code. The eighth missed the update, and the switch woke up old, dead code there.",
+    "These are feature flags: switches that turn new behavior on or off, without shipping new code.",
+    "Give every flag a new name, never a reused one. Test both on and off. And once a feature is fully on, delete the flag, and the old code behind it. Every flag is a path that can still be switched.",
+    "In our model, two hundred twelve orders became twenty-six thousand with the reused flag. With a fresh name, two hundred twelve.",
+    "Use flags to ship unfinished work safely, or to switch off a risky feature fast. Give each one an owner and a removal date.",
+    "Feature flags. Fresh names, both paths tested, and delete them when done."
+   ]
+  },
+  {
+   "id": "052",
+   "title": "Blue-Green Deployment",
+   "story": "The new copy's startup marks the old copy's live order as crashed; one switch, a way back, both safe side by side.",
+   "takeaway": "Two copies, one switch.",
+   "seconds": 66.5,
+   "file": "052-blue-green-deployment/052-blue-green-deployment.mp4",
+   "poster": "posters/052.webp",
+   "transcript": [
+    "To release safely, you start the new version beside the old one, and then switch traffic over. The moment the new copy started, it marked the old copy's running orders as crashed.",
+    "Both copies shared one database. The new one's startup cleanup assumed it was alone, so it treated live work as leftover from a crash.",
+    "This is blue-green deployment: two copies, blue live, green waiting, and a switch that moves all traffic at once.",
+    "Test green while blue serves. Flip the switch. If anything looks wrong, flip it back: blue is still running. Just make both copies safe side by side: no startup step that assumes it's alone, and let blue finish its work before it stops.",
+    "In our test, with shared state, one order was marked crashed while it was still running. With that fixed, nothing collided.",
+    "Use it when a rollback must take seconds, not a redeploy. Database changes ship first, and must work with both versions.",
+    "Blue-green. Two copies, one switch, and a way back."
+   ]
+  },
+  {
+   "id": "053",
+   "title": "Canary Releases",
+   "story": "A bug shipped to everyone fails ~1,200 requests; 5% first, compared side by side, catches it at 8.",
+   "takeaway": "A small slice first.",
+   "seconds": 61.3,
+   "file": "053-canary-releases/053-canary-releases.mp4",
+   "poster": "posters/053.webp",
+   "transcript": [
+    "You shipped an update to everyone at once. It had a bug, and for six minutes every customer hit it, more than a thousand failed requests.",
+    "By the time the alarm went off and the rollback finished, everyone had already seen it.",
+    "The fix is a canary release: send the update to a small slice first, say five percent, and watch.",
+    "Compare the canary with the other ninety-five percent, running at the same moment, not with yesterday. Busy hours make everything look worse. Errors higher? Roll back, and only the small slice ever saw it. Looks good? Widen to everyone.",
+    "In our test, shipping to everyone caused about twelve hundred failures. The canary caught it at eight.",
+    "Use it when you have enough traffic to compare in minutes. A few users a day? The canary needs weeks to say anything. Test well, and keep rollback fast.",
+    "Canary releases. A small slice first, compared side by side."
+   ]
+  },
+  {
+   "id": "054",
+   "title": "Rolling Deployments",
+   "story": "Restarts error every release; replace one server at a time, back only when ready (44, 22, 0 failures).",
+   "takeaway": "One at a time, when ready.",
+   "seconds": 55.3,
+   "file": "054-rolling-deployments/054-rolling-deployments.mp4",
+   "poster": "posters/054.webp",
+   "transcript": [
+    "Every time you shipped an update, you restarted your app. And for those seconds, every visitor got an error.",
+    "Stopping everything, then starting everything, leaves a gap where nothing is running.",
+    "The fix is a rolling deployment: replace your servers one at a time, while the rest keep serving.",
+    "Take one out of rotation, and let it finish what it's doing. Replace it. Then the key step: send it traffic only once it says it's ready. Started isn't ready. Then move to the next one.",
+    "In our test, a restart failed forty-four requests. Rolling without the ready check still failed twenty-two. With it, none.",
+    "Use it whenever you run two or more copies. Just make sure old and new versions can run side by side for a few minutes.",
+    "Rolling deployments. One at a time, and only when it's ready."
+   ]
+  },
+  {
+   "id": "055",
+   "title": "Rollbacks",
+   "story": "The safe old version crashes on records the new one wrote; ship format changes in two steps.",
+   "takeaway": "The way back must read it.",
+   "seconds": 62.1,
+   "file": "055-rollbacks/055-rollbacks.mp4",
+   "poster": "posters/055.webp",
+   "transcript": [
+    "Your new version had a bug, so you rolled back to yesterday's version, the safe one. It crashed immediately. Now nothing worked.",
+    "In its short life, the new version saved records in a new format. Yesterday's version had never seen that format, and couldn't read it.",
+    "A rollback goes back to the last version that worked. It's the fastest fix, but only if the old version can handle what the new one left behind.",
+    "Ship format changes in two steps. First, a version that reads both formats, but still writes the old one. Once that's everywhere, switch to writing the new format. Rolling back now lands on a version that reads both.",
+    "In our test, a one-step change crashed on rollback. The two-step version read the new record fine.",
+    "Do this whenever a release changes what's saved, sent, or stored. And practise rolling back before you need to.",
+    "Rollbacks. Make sure the way back can read the way forward."
+   ]
+  },
+  {
+   "id": "056",
+   "title": "Health Checks",
+   "story": "\"All healthy\" while every order fails on an expired login; check what the job needs, alert on deep checks.",
+   "takeaway": "Running isn't working.",
+   "seconds": 64.2,
+   "file": "056-health-checks/056-health-checks.mp4",
+   "poster": "posters/056.webp",
+   "transcript": [
+    "Your status page said everything was healthy, all morning. Meanwhile, every single order failed at the payment step.",
+    "The health check only asked: is the app running? It was. Its login to the payment service had expired.",
+    "This is a health check: a quick question that asks whether your app can actually do its job.",
+    "Check what the job needs: logins, disk space, the services you depend on. And include the version, so stale code stands out. But when a shared service fails, don't pull every server automatically. That turns a partial problem into a full outage. Alert a person instead.",
+    "In our test, the simple check said ok the whole time the work was failing. And pulling servers on a deep check served zero percent, instead of seventy.",
+    "Every service needs one. Keep the automatic one simple. Put the deep checks on a dashboard and an alert.",
+    "Health checks. Running isn't working. Check what the job needs."
+   ]
+  },
+  {
+   "id": "057",
+   "title": "Liveness & Readiness Probes",
+   "story": "A check at 30 s kills a 90 s start eleven times; startup, liveness and readiness probes each do one job.",
+   "takeaway": "Restart only what's stuck.",
+   "seconds": 65.8,
+   "file": "057-liveness-readiness-probes/057-liveness-readiness-probes.mp4",
+   "poster": "posters/057.webp",
+   "transcript": [
+    "Your app takes ninety seconds to start. The platform checks it after thirty. Not answering? Restart it. Eleven restarts later, it had never served a single visitor.",
+    "The check couldn't tell still starting from stuck. And on another day, a database blip failed the same check on every copy, so they all restarted at once.",
+    "These are probes: health checks with an automatic action attached.",
+    "A startup probe waits for a slow start. A liveness probe asks only: is the app itself stuck? If so, restart it. A readiness probe asks: can it take visitors right now? If not, stop sending them, but don't restart. Database problems belong here.",
+    "In our simulation, the early check served zero seconds. With a startup probe, three hundred thirty.",
+    "Use them when a platform runs your app for you. An app that simply crashes and exits? Any restart setting already handles that.",
+    "Probes. Restart only what's stuck, and wait for what's starting."
+   ]
+  },
+  {
+   "id": "058",
+   "title": "Monitoring",
+   "story": "Down all Saturday until a customer emails; a check that reaches the real app, and a tested alert to a phone.",
+   "takeaway": "Notice before customers do.",
+   "seconds": 63.8,
+   "file": "058-monitoring/058-monitoring.mp4",
+   "poster": "posters/058.webp",
+   "transcript": [
+    "Your app went down on a Saturday morning. You found out four hours later, when a customer emailed you.",
+    "You had a dashboard, but it only helps when someone looks. And your outside check stayed green, because the login page in front answered it, not your app.",
+    "This is monitoring: something other than your app, watching your app, all the time.",
+    "Check from outside, like a customer would, and make sure the check reaches your actual app, not just the door in front. Watch from inside too, so you know why. And when something breaks, it should page a person, not wait on a dashboard.",
+    "Then break it on purpose once, to make sure the alert really fires.",
+    "In our test, the outside check got the exact same answer from a real page and a made-up one. It was never reaching the app at all.",
+    "Every app that someone relies on needs it. Start with one outside check and one alert to your phone.",
+    "Monitoring. Something should notice before your customers do."
+   ]
+  },
+  {
+   "id": "059",
+   "title": "Logging",
+   "story": "5,874 lines, no timestamps, and a forged \"refunded\" line from a customer's name; one JSON line per event.",
+   "takeaway": "One event, one line.",
+   "seconds": 63.0,
+   "file": "059-logging/059-logging.mp4",
+   "poster": "posters/059.webp",
+   "transcript": [
+    "An order went wrong last night, and you opened your app's log to find out when. Five thousand lines, and not a single time stamp.",
+    "Worse, one line said: order forty-two, refunded. It never was. A customer typed a line break into their name, and wrote that line into your log themselves.",
+    "This is logging: the diary your app keeps, of everything that happens.",
+    "Write one structured line per event: when, which order, what happened, and the result. The customer's line break is just a character inside a field. Never log passwords or tokens. And rotate old logs, so they can't fill your disk.",
+    "In our test, the plain log showed a forged refund. The structured log kept it as one event, with the line break inside.",
+    "Every app needs this from day one. It's how you answer what happened, and when. Keep logs only as long as you need them.",
+    "Logging. One event, one line, with a time and an ID."
+   ]
+  },
+  {
+   "id": "060",
+   "title": "Distributed Tracing",
+   "story": "Checkout takes 8 s across four services; one ID carried along every hop draws the waterfall.",
+   "takeaway": "One ID, everywhere.",
+   "seconds": 65.9,
+   "file": "060-distributed-tracing/060-distributed-tracing.mp4",
+   "poster": "posters/060.webp",
+   "transcript": [
+    "Checkout in your app takes eight seconds, and passes through four services along the way. Which one is slow? Each one's logs say it's fine.",
+    "Every service logs on its own, with nothing tying one customer's checkout together across them.",
+    "The fix is distributed tracing: give each request one ID at the front door, and pass it along to every service it touches.",
+    "Each step records its start and end with that ID. Put together, they draw a waterfall of the whole request. Now the slow step is the long bar. If any service drops the ID, the trail breaks right there.",
+    "In our test, one ID joined a run across our app and seven CI checks, and showed one step took over four-fifths of the time.",
+    "Use it once one request crosses several services or machines. In a single app, put one request ID in every log line. That's tracing's simplest form.",
+    "Distributed tracing. One ID, carried everywhere, shows where the time went."
+   ]
+  },
+  {
+   "id": "061",
+   "title": "Metrics",
+   "story": "A log search counts a usage-limit hit three times when it happened once; count at the source, four signals.",
+   "takeaway": "Count it where it happens.",
+   "seconds": 62.4,
+   "file": "061-metrics/061-metrics.mp4",
+   "poster": "posters/061.webp",
+   "transcript": [
+    "Your dashboard said the AI usage limit was hit three times this week, so you were about to buy a bigger plan. It had really been hit once.",
+    "The number came from searching logs for the error message. Two of the matches were tests and notes that only mentioned it. Meanwhile, the charts showed processor and memory, never the limit that actually ran out.",
+    "These are metrics: numbers your app records over time, for graphs and alerts.",
+    "Count an event at the moment it happens, in the code, not later by searching text. Track four signals: traffic, errors out of total, how long things take, and how full your tightest limit is.",
+    "In our test, searching the text over-counted three times. Counting at the source got the true number, one.",
+    "Start with the four signals for the one thing your users do most. And always show failures next to the total.",
+    "Metrics. Count it where it happens, and measure the limit that really runs out."
+   ]
+  },
+  {
+   "id": "062",
+   "title": "Alerts",
+   "story": "Eighteen false pages, a muted phone, then a dead app that pages nothing; three in a row, plus a heartbeat rule.",
+   "takeaway": "Page only when real.",
+   "seconds": 64.2,
+   "file": "062-alerts/062-alerts.mp4",
+   "poster": "posters/062.webp",
+   "transcript": [
+    "Your phone buzzed every time a single job failed. Eighteen times in two weeks, and none of them mattered. So you muted it. Then the app stopped completely, and nothing buzzed at all.",
+    "Normal failures paged you constantly. And a dead app fails nothing, so a rule that waits for failures never fires.",
+    "These are alerts: monitoring that interrupts a person. So every one must be urgent and real.",
+    "Page on what users feel, with a rule that ignores the odd blip: three failures in a row. And add a silence rule: no heartbeat for five minutes? Page. That's the one that catches a dead app.",
+    "In our simulation, paging every failure meant eighteen false alarms. The better rules: zero, and the dead app was caught in five minutes.",
+    "Every app someone depends on needs at least these two alerts. Anything that isn't urgent goes on a dashboard, not your phone.",
+    "Alerts. Page only when it's real, and when it goes silent."
+   ]
+  },
+  {
+   "id": "063",
+   "title": "SLOs",
+   "story": "A 99.9% promise over 60 orders a month breaks in week one; a target users need, over enough events.",
+   "takeaway": "A target users need.",
+   "seconds": 59.5,
+   "file": "063-slos/063-slos.mp4",
+   "poster": "posters/063.webp",
+   "transcript": [
+    "You promised your users: ninety-nine point nine percent of orders will succeed. One failed order in week one broke it for the month. After that, nobody looked.",
+    "With about sixty orders a month, that allows less than one failure.",
+    "This is a service level objective, an SLO: a reliability target you and your users agree on, measured over a period of time.",
+    "Base it on what users actually need, not on a perfect number. Never aim for a hundred percent. And measure over enough events: ninety percent over ninety days leaves real room.",
+    "In our test, five out of eight could mean anywhere from thirty-one to eighty-six percent. Six hundred events narrowed it to six points.",
+    "Set one or two SLOs for the things users care about most. Start loose, and tighten as you learn.",
+    "SLOs. A target users need, over enough events to trust."
+   ]
+  },
+  {
+   "id": "064",
+   "title": "SLIs",
+   "story": "The app says 6 of 8 builds finished; users got 7 of 8, and not the same ones. Measure from the user's side.",
+   "takeaway": "What the user got.",
+   "seconds": 60.6,
+   "file": "064-slis/064-slis.mp4",
+   "poster": "posters/064.webp",
+   "transcript": [
+    "Your app builds features on request, and reports how many builds completed. It said six of eight. But one completed build never reached the user, and two failed ones did.",
+    "The app was grading itself: did my job finish? Not: did the user get what they asked for?",
+    "This is a service level indicator, an SLI: a number that measures how well things are going, from the user's side.",
+    "Write it as good events out of valid events: requests that ended up shipped, out of requests made. Measure as close to the user as you can, and decide up front what counts: retries, tests, rejected input.",
+    "In our test, the app's own count said seventy-five percent. What users actually got: eighty-eight, and not the same eight.",
+    "Pick one or two, for what users care about most. An SLO is just a target for one of these.",
+    "SLIs. Measure what the user got, not what the server did."
+   ]
+  },
+  {
+   "id": "065",
+   "title": "Error Budgets",
+   "story": "Features vs fixes, argued weekly; a budget of allowed failure, spent by misses, with rules agreed in advance.",
+   "takeaway": "Let the number decide.",
+   "seconds": 65.0,
+   "file": "065-error-budgets/065-error-budgets.mp4",
+   "poster": "posters/065.webp",
+   "transcript": [
+    "Every week, the same argument: ship new features, or fix what's flaky? Features always won, and the app got a little less reliable each time.",
+    "There was no shared number for how much failure was okay, so every decision was an opinion.",
+    "The fix is an error budget: the amount of failure your target allows. Aim for eighty percent, and twenty percent is yours to spend.",
+    "Every miss spends some of it. While budget is left, ship freely. Agree the rules before it runs out: budget gone, features pause and fixes come first. And any one cause eating a fifth of it gets fixed first.",
+    "In our test, eight runs at an eighty percent target allowed one and a half misses. There were three, almost double the budget, so features paused.",
+    "Use it once you have a target and enough traffic to measure it. It's not a punishment. It's a rule you agreed to before anything broke.",
+    "Error budgets. Spend failure on purpose, and let the number settle the argument."
+   ]
+  },
+  {
+   "id": "066",
+   "title": "Observability",
+   "story": "\"Which order costs the most?\" and no chart can say; one wide record per job turns new questions into a filter.",
+   "takeaway": "Record the work richly.",
+   "seconds": 63.4,
+   "file": "066-observability/066-observability.mp4",
+   "poster": "posters/066.webp",
+   "transcript": [
+    "Your AI bill doubled, and your partner asked: which kind of order costs the most? You had logs, charts, and alerts. None of them could answer.",
+    "They answer the questions you planned for. This was a new one, and the cost was never recorded at all. Every line said zero.",
+    "This is observability: being able to answer new questions about your app, without shipping new code first.",
+    "Write one wide record for each piece of work: which order, which customer, which step, how long, what it cost, and how it ended. Then any new question is just a filter and a sum. And watch for fields that are always zero: they look like data, but aren't.",
+    "In our test, we asked eight new questions. The existing records could fully answer three.",
+    "Start with the one piece of work your app does most, and record it richly. Include whatever you pay for, or could run out of.",
+    "Observability. Record the work richly, and new questions become easy."
+   ]
+  },
+  {
+   "id": "067",
+   "title": "Secrets Management",
+   "story": "A key in a debug file is pushed to a public repo and abused; scan before the push, least keys, cancel first.",
+   "takeaway": "Scan before you share.",
+   "seconds": 60.6,
+   "file": "067-secrets-management/067-secrets-management.mp4",
+   "poster": "posters/067.webp",
+   "transcript": [
+    "A debug file in your project held your AI service key, and it was pushed to your public code repository. Within minutes, someone else was spending your money with it.",
+    "Your leak scanner did run. After the push, when the key was already public.",
+    "This is secrets management: keeping keys and passwords out of code and logs, and limiting the damage if one escapes.",
+    "Scan before anything leaves your machine, and block the push if a key is found. Give each part of your app only the keys it needs. And if one leaks: cancel it first, then replace it, then clean up.",
+    "In our test, a fake key rode a push straight to the public repository. The same scanner, run before the push, would have stopped it.",
+    "Every app with a key needs this from day one. Keep keys in a settings file that's never committed, or a secrets manager.",
+    "Secrets management. Scan before you share, and cancel first."
+   ]
+  },
+  {
+   "id": "068",
+   "title": "IAM",
+   "story": "A photo helper holding the admin key opens all seven doors when hacked; one narrow key per job opens one.",
+   "takeaway": "One key, one job.",
+   "seconds": 64.6,
+   "file": "068-iam/068-iam.mp4",
+   "poster": "posters/068.webp",
+   "transcript": [
+    "A small helper in your app resizes photos. It only needs to save images. But it held the admin key, and when the helper was hacked, the attacker could delete everything.",
+    "The admin key was handy, so every part of the app used it. One leak handed over every power at once.",
+    "This is identity and access management: who may do what, in your app and your accounts.",
+    "Give each part its own key, allowed only what its job needs: the photo helper may save images, nothing else. Then a stolen key opens one door, not all of them. And remove permissions nobody uses anymore.",
+    "In our test, both keys did the job equally well. Stolen, the admin key allowed seven actions. The narrow one, just one.",
+    "Use it everywhere: every service, script, and teammate. Start by replacing any shared admin key with narrow keys, one per job.",
+    "Access management. Each key does one job, so a leak opens one door."
+   ]
+  },
+  {
+   "id": "069",
+   "title": "OAuth",
+   "story": "A stolen one-time sign-in code is redeemed first; PKCE ties the code to your app's secret, exact return addresses.",
+   "takeaway": "Borrow access, never passwords.",
+   "seconds": 65.3,
+   "file": "069-oauth/069-oauth.mp4",
+   "poster": "posters/069.webp",
+   "transcript": [
+    "Your app lets people connect their calendar, without ever giving you their password. But someone grabbed a user's one-time sign-in code on the way back, and used it first.",
+    "The calendar service would trade that code for access, to anyone who showed it.",
+    "This is OAuth: a way to grant an app limited access to an account, without sharing the password.",
+    "Use the protected version, called PKCE. Your app makes a secret before it starts, and must show it to trade in the code. A stolen code is now useless. And register your exact return address, so codes can't be sent to a look-alike.",
+    "In our test, without PKCE, the stolen code got a token. With it, refused. And the look-alike address got a code only when matching was loose.",
+    "Use it whenever your app connects to someone's account somewhere else. Ask for only the access you need, and keep tokens out of links and logs.",
+    "OAuth. Borrow access, never passwords, and protect the code."
+   ]
+  },
+  {
+   "id": "070",
+   "title": "JWT Rotation",
+   "story": "A forged \"admin, no signature\" pass gets in; strict checks, and signing keys rotated with an overlap.",
+   "takeaway": "Check strictly, rotate with overlap.",
+   "seconds": 67.3,
+   "file": "070-jwt-rotation/070-jwt-rotation.mp4",
+   "poster": "posters/070.webp",
+   "transcript": [
+    "Your app's login hands out signed passes, called tokens, that say who you are. Someone wrote their own pass: role, admin. Signature: none needed. Your app let them in.",
+    "The checker read the pass's own note about how to check it. The pass said: don't bother.",
+    "These are JSON Web Tokens, and their keys: signed passes that any server can check, without calling the login service.",
+    "Decide the signing method yourself, never from the pass. Check the signature, who it's for, and when it expires. And change signing keys regularly, with an overlap: trust both old and new until old passes expire, then retire the old key.",
+    "In our test, the naive checker accepted the forged admin pass. A strict one refused it. A key swapped with no overlap logged everyone out at once.",
+    "Use a well-tested library, and pin its settings. Keep passes short-lived, so a stolen one doesn't work for long.",
+    "Tokens. Check them strictly, and rotate keys with overlap."
+   ]
+  },
+  {
+   "id": "071",
+   "title": "TLS",
+   "story": "Certificate checking switched off, and a fake server on café wifi gets a password; never stop checking.",
+   "takeaway": "Never stop checking.",
+   "seconds": 60.5,
+   "file": "071-tls/071-tls.mp4",
+   "poster": "posters/071.webp",
+   "transcript": [
+    "A certificate error appeared, so someone switched certificate checking off. Later, on café wifi, a fake server answered, and your app sent it a password.",
+    "With checking off, your app can't tell the real server from anyone pretending to be it.",
+    "This is TLS, the lock in https: it encrypts the connection, and proves you're talking to the real server.",
+    "Never switch checking off. Fix the certificate instead: expired, wrong name, or not trusted. On your server, allow only modern versions, and tell browsers to always use https.",
+    "In our test, checking on refused three broken certificates. Checking off connected to all three.",
+    "Every connection that crosses a network needs it. Free certificates renew automatically. Just alert if renewal ever fails.",
+    "TLS. Encrypt every connection, and never stop checking who's on the other end."
+   ]
+  },
+  {
+   "id": "072",
+   "title": "Encryption at Rest",
+   "story": "A stolen laptop's drive reads as plain bytes; disk encryption turns it to noise, but not on a running machine.",
+   "takeaway": "A stolen disk is just noise.",
+   "seconds": 59.8,
+   "file": "072-encryption-at-rest/072-encryption-at-rest.mp4",
+   "poster": "posters/072.webp",
+   "transcript": [
+    "Your laptop was stolen from your car. On it: a copy of your customer list, and your app's keys. The thief didn't need your password. They just pulled out the drive and read it.",
+    "The data sat on the disk as plain, readable bytes.",
+    "This is encryption at rest: stored data is scrambled, and only readable with a key.",
+    "Turn on disk encryption on every laptop and server. Encrypt backups too, and keep the keys somewhere else. Know its limit: once the machine is unlocked and running, apps read the data normally. It protects a lost disk, not a hacked app.",
+    "In our test, a secret was found in the raw bytes of the plain disk image. In the encrypted one, it wasn't there at all.",
+    "Turn it on everywhere. It's usually one setting, and free. And the cheapest protection: don't keep data you don't need.",
+    "Encryption at rest. A stolen disk should be just noise."
+   ]
+  },
+  {
+   "id": "073",
+   "title": "Encryption in Transit",
+   "story": "Plain text between \"internal\" services lets a hacked neighbor copy tokens; TLS on every hop.",
+   "takeaway": "Internal isn't private.",
+   "seconds": 64.3,
+   "file": "073-encryption-in-transit/073-encryption-in-transit.mp4",
+   "poster": "posters/073.webp",
+   "transcript": [
+    "Your two services talk to each other inside your cloud network, in plain text. It's internal, so it felt safe. Then one neighbor on that network was hacked, and it read every login token passing by.",
+    "Anything on the path of a plain connection can read it, and change it.",
+    "This is encryption in transit: scrambling data on every network hop that anyone else shares.",
+    "Use TLS between services too, not just for visitors. Plain text is fine only inside one machine. Know what still shows: who talks to whom, when, and the server's name. The content is what's hidden.",
+    "In our test, an observer on a plain connection saw the secret in the first hundred and seventy bytes. Over TLS, it saw only the server's name.",
+    "Encrypt every hop that leaves the machine, including internal ones. And never fall back to plain text when encryption fails.",
+    "Encryption in transit. Internal isn't private. Encrypt every hop."
+   ]
+  },
+  {
+   "id": "074",
+   "title": "WAF",
+   "story": "A pattern filter blocks a real customer and misses a reworded attack; a helpful layer, never the fix.",
+   "takeaway": "A filter, never the fix.",
+   "seconds": 60.7,
+   "file": "074-waf/074-waf.mp4",
+   "poster": "posters/074.webp",
+   "transcript": [
+    "You put a web firewall in front of your app, to block attacks. It blocked a real customer asking about a script tag, and let a disguised attack straight through.",
+    "It matches patterns that look like attacks. Harmless text can match. A reworded attack doesn't.",
+    "This is a WAF, a web application firewall: a filter in front of your app that scores each request and blocks the suspicious ones.",
+    "Use it as an extra layer, not the fix. The app itself must handle input safely. Start in watch-only mode, tune out the false alarms, then block. And make sure nobody can reach your app around it.",
+    "In our test, simple rules blocked five of seven legitimate requests, and missed three of six attacks.",
+    "Worth it for public sites that attract bots and scanners. But fix the app first. The firewall only buys time.",
+    "Web firewalls. A helpful filter, never the fix."
+   ]
+  },
+  {
+   "id": "075",
+   "title": "DDoS Protection",
+   "story": "Slow connections hold all twenty slots and customers get 6%; a buffering edge in front, server address hidden.",
+   "takeaway": "Let the edge take the flood.",
+   "seconds": 64.4,
+   "file": "075-ddos-protection/075-ddos-protection.mp4",
+   "poster": "posters/075.webp",
+   "transcript": [
+    "Your server can handle twenty visitors at once. One afternoon, real customers almost never got in, though the traffic was tiny.",
+    "Many machines opened connections, then sent one byte at a time. Each held a slot for minutes, so every slot stayed full.",
+    "This is a denial-of-service attack, a DDoS: junk traffic from many places, until real users can't get in.",
+    "Put an edge network in front. It holds slow connections itself, and passes only complete requests. Keep your server's address hidden, so nobody can go around the edge. And cap what any one request can cost you.",
+    "In our simulation, the exposed server served six percent of real requests. Behind the edge, all of them.",
+    "Any public app can be a target. An edge network is often free to start. And set a spending cap, so an attack can't become a giant bill.",
+    "DDoS protection. Let the edge take the flood, and keep your server out of sight."
+   ]
+  },
+  {
+   "id": "076",
+   "title": "CORS",
+   "story": "A setting that echoes any origin lets a stranger's page read a user's data; blocked is the safe default.",
+   "takeaway": "Blocked is the safe default.",
+   "seconds": 67.0,
+   "file": "076-cors/076-cors.mp4",
+   "poster": "posters/076.webp",
+   "transcript": [
+    "Your app's data page showed a browser error, so someone added a setting that made it go away. Now any website a logged-in user visits can quietly read that user's data from your app.",
+    "The setting copied back whatever website was asking, and allowed it to read, with the user's login attached.",
+    "This is CORS: the rules for when the browser lets one website read another site's responses.",
+    "By default, the browser blocks it. That's the safe setting. CORS only loosens it. If another site truly needs access, list it by exact name. Never echo back any origin, and never use a wildcard with logins.",
+    "In our test, with no CORS settings, a stranger's page was blocked. With the copied-back setting, it read the private data.",
+    "Only add CORS when a different website must read your app's responses. And remember: the request still reaches your server. CORS only hides the answer.",
+    "CORS. Blocked is the safe default. Open it only by exact name."
+   ]
+  },
+  {
+   "id": "077",
+   "title": "CSRF",
+   "story": "A hidden form on a forum moves a logged-in user's money; a token only your forms have, same-site cookies.",
+   "takeaway": "Changes need a token.",
+   "seconds": 66.1,
+   "file": "077-csrf/077-csrf.mp4",
+   "poster": "posters/077.webp",
+   "transcript": [
+    "A customer, logged in to your app, opened a funny post on some forum. Hidden on that page, a form quietly sent your app: transfer a hundred dollars. And it worked.",
+    "The browser attaches your app's login cookie to every request to your app, no matter which page started it.",
+    "This is cross-site request forgery, CSRF: another site making a logged-in user's browser act on your app.",
+    "Put a secret token in your own forms, and reject any change that arrives without it. The other site can't know it. Mark login cookies same-site, so other sites' forms don't carry them. And never change anything on a simple link click.",
+    "In our test, a cookie without the same-site mark rode along on the forged form. A marked one did not.",
+    "Needed whenever logins live in cookies and requests change something. Apps that send a token in a header on every request are already safe from this.",
+    "CSRF. If it changes something, it needs a token the other site can't know."
+   ]
+  },
+  {
+   "id": "078",
+   "title": "SQL Injection",
+   "story": "A typed \"' OR '1'='1\" logs in as admin; pass input as a value, never pasted into the query.",
+   "takeaway": "Pass it as a value.",
+   "seconds": 65.0,
+   "file": "078-sql-injection/078-sql-injection.mp4",
+   "poster": "posters/078.webp",
+   "transcript": [
+    "Someone typed a strange password into your login page: quote, or one equals one. And they were logged in, as your administrator.",
+    "Your app pasted the typed text straight into its database question. The text changed the question itself. Now it asked: is the password blank, or is one equal to one? Always yes.",
+    "This is SQL injection: user input that rewrites your database query.",
+    "Send the question and the values separately, using parameters. The database never reads the input as instructions. For parts that can't be parameters, like a sort column, only accept names from a fixed list.",
+    "In our test, the pasted query logged the attacker in. With parameters, it found no one.",
+    "Every query that includes anything a user typed. Same rule for shell commands and anything else built from text: keep data out of the instructions.",
+    "SQL injection. Never paste input into a query. Pass it as a value."
+   ]
+  },
+  {
+   "id": "079",
+   "title": "XSS",
+   "story": "A review with hidden code runs in every visitor's browser; show user text as text, plus a CSP.",
+   "takeaway": "Text as text, never as code.",
+   "seconds": 64.2,
+   "file": "079-xss/079-xss.mp4",
+   "poster": "posters/079.webp",
+   "transcript": [
+    "A customer left a review on your shop: great product. Plus a little hidden code. Everyone who opened that page ran the code, in their own logged-in browser.",
+    "Your page inserted the review as page code, not as plain text. So the browser ran it.",
+    "This is cross-site scripting, XSS: someone's text becoming a script in another person's browser.",
+    "Insert anything a user wrote as text, never as page code. Then a tag is just characters on the screen. Check links start with https. And add a content security policy, so stray scripts are blocked even if one slips through.",
+    "In our test, the same hostile text inserted as code ran the script. Inserted as text, it ran nothing.",
+    "Anywhere your pages show something a user typed: names, reviews, comments, titles. Modern templates escape text by default. Don't switch it off.",
+    "XSS. Show user text as text, never as code."
+   ]
+  },
+  {
+   "id": "080",
+   "title": "SSRF",
+   "story": "A picture-from-URL feature fetches the server's own cloud keys; allow-list, refuse internal, block at the network.",
+   "takeaway": "Only where you allow.",
+   "seconds": 65.2,
+   "file": "080-ssrf/080-ssrf.mp4",
+   "poster": "posters/080.webp",
+   "transcript": [
+    "Your app lets people set a profile picture from any web address. Someone entered an address inside your cloud, and your server fetched its own secret keys.",
+    "Your server sits inside your network. It can reach places outsiders can't, and it went wherever it was told.",
+    "This is server-side request forgery, SSRF: tricking your server into making a request for the attacker.",
+    "Allow only the sites you need. If it must fetch anything, check where the address really points, and refuse internal ones. Don't follow redirects. And block internal addresses at the network too, so one missed check isn't enough.",
+    "In our test, a locked-down network blocked five of six inside paths. One still connected, so check every path.",
+    "Anywhere your server fetches an address a user gave it: images, webhooks, link previews. And AI agents that browse: treat them as fetching for strangers.",
+    "SSRF. Your server should only go where you allow."
+   ]
+  },
+  {
+   "id": "081",
+   "title": "Database Migrations",
+   "story": "Renaming a column breaks the old version still running; expand, write both and copy in batches, then contract.",
+   "takeaway": "Expand, migrate, contract.",
+   "seconds": 65.5,
+   "file": "081-database-migrations/081-database-migrations.mp4",
+   "poster": "posters/081.webp",
+   "transcript": [
+    "You renamed a column in your database, from task to prompt, as part of a release. For the next few minutes, every save failed, and so did the rollback.",
+    "The old version of your app was still running, still writing to task. And task no longer existed.",
+    "This is a database migration: a planned change to the shape of your stored data.",
+    "Do it in three steps. Expand: add prompt next to task. Write both, and copy old rows over in small batches. Move the readers to prompt. Contract: remove task only once no running version uses it. Every step works with old and new code.",
+    "In our test, a one-step rename broke the old code. And copying in small batches let all the app's writes through, instead of four failing.",
+    "Use it for any change to data that's already stored, especially with more than one version running. Test it on a copy of real data first.",
+    "Migrations. Expand, migrate, then contract."
+   ]
+  },
+  {
+   "id": "082",
+   "title": "Schema Versioning",
+   "story": "started_at changed from text to a number and old orders show NaN; new names, version stamps, convert on read.",
+   "takeaway": "Add, don't redefine.",
+   "seconds": 65.5,
+   "file": "082-schema-versioning/082-schema-versioning.mp4",
+   "poster": "posters/082.webp",
+   "transcript": [
+    "Your dashboard shows how long each order took. After an update, every older order said: N a N hours. Not a number.",
+    "The field started at used to hold a date as text. The update kept the name, but stored a number instead. Old records still had text, and the new code did math on it.",
+    "This is schema versioning: changing the shape of your data without breaking old records or old code.",
+    "Adding a new optional field is safe. Changing what an existing field means is not: give the new meaning a new name. Stamp each record with a version, and convert old ones when you read them. And let readers keep fields they don't know.",
+    "In our test, the new code crashed on an old record. With a version stamp and a converter, it read its age: eight days.",
+    "Anywhere data outlives the code that wrote it: saved records, messages, files, APIs. Same name, same meaning, forever.",
+    "Schema versioning. Add, don't redefine, and stamp the version."
+   ]
+  },
+  {
+   "id": "083",
+   "title": "Disaster Recovery",
+   "story": "The machine dies and the rebuild stalls on keys that lived only on its disk; targets, runbook, off-machine inputs, a drill.",
+   "takeaway": "Write it down, and practise.",
+   "seconds": 62.6,
+   "file": "083-disaster-recovery/083-disaster-recovery.mp4",
+   "poster": "posters/083.webp",
+   "transcript": [
+    "The one machine running your app died. Disk gone. You had backups of the data. But the rebuild stopped halfway, for days.",
+    "The app's secret keys and settings lived only on that disk. Nobody had written down where they came from.",
+    "This is disaster recovery: getting everything running again after losing the whole machine.",
+    "Decide two numbers. How much recent data you can afford to lose. And how long you can afford to be down. Write every rebuild step down, back up every input, including keys, kept somewhere else. Then practise the rebuild for real.",
+    "In our test, the written steps took forty minutes, then hit two steps no one could do. With the keys backed up, about fifty minutes, start to finish.",
+    "Every app someone depends on needs a plan you've actually tried. An untested plan has an unknown recovery time.",
+    "Disaster recovery. Write it down, back up every input, and practise."
+   ]
+  },
+  {
+   "id": "084",
+   "title": "Backups",
+   "story": "A year of \"success\" and a backup that won't open; 3-2-1, and an automatic test restore.",
+   "takeaway": "Not a backup until restored.",
+   "seconds": 53.4,
+   "file": "084-backups/084-backups.mp4",
+   "poster": "posters/084.webp",
+   "transcript": [
+    "Every night for a year, your backup job said: success. The day you needed it, the backup wouldn't open. It had been broken for months.",
+    "The job only checked that a file was there. Nobody had ever tried restoring from it.",
+    "These are backups: separate copies of your data, so you can get it back after a loss.",
+    "Keep three copies, on two kinds of storage, with one somewhere else entirely. And test the restore: unpack a backup somewhere safe, and compare it with the original. Regularly, automatically.",
+    "In our test, a damaged backup passed the file is there check. Only the test restore caught it.",
+    "Every app with data someone would miss. Back up the keys and settings too. Data you can't unlock isn't backed up.",
+    "Backups. It's not a backup until you've restored it."
+   ]
+  },
+  {
+   "id": "085",
+   "title": "Failover",
+   "story": "A cable blip promotes the standby while the main is alive; a lease means takeover only once the old main can't act.",
+   "takeaway": "Only when the old one can't.",
+   "seconds": 61.1,
+   "file": "085-failover/085-failover.mp4",
+   "poster": "posters/085.webp",
+   "transcript": [
+    "Your database has a standby, ready to take over if the main one dies. A cable blipped. The standby took over, but the main one was still running. Now both accepted orders, and they disagreed.",
+    "The standby couldn't tell dead from just can't reach it. Both look like silence.",
+    "This is failover: switching to a standby automatically when the main one fails.",
+    "Give the main one a lease, a permission that expires unless it keeps renewing it. The standby takes over only once the lease has run out, when the old main can no longer act. A blip changes nothing. A real crash switches cleanly.",
+    "In our test, simple failover made two mains on a network blip. With a lease, one main, every time.",
+    "Use it when the main going down must not take you down. And practise it, so the switch is proven before you need it.",
+    "Failover. Take over only when the old main truly can't act."
+   ]
+  },
+  {
+   "id": "086",
+   "title": "Multi-Region Deployment",
+   "story": "Virginia fails and orders in transit are lost; the copy delay is your data loss, and merge two-region edits.",
+   "takeaway": "The delay is your data loss.",
+   "seconds": 65.1,
+   "file": "086-multi-region-deployment/086-multi-region-deployment.mp4",
+   "poster": "posters/086.webp",
+   "transcript": [
+    "Your app runs in two regions, Virginia and Frankfurt, so a whole region can fail. Virginia went down, Frankfurt took over, and the last few orders were missing.",
+    "Copying across an ocean takes time, so changes travel a little behind. Whatever was still in transit was lost.",
+    "This is multi-region deployment: running your app in more than one part of the world at once.",
+    "The copy delay is the data you can lose. Measure it, and keep it within what you can accept. If both regions take edits, one record can change in two places. Merge both, instead of letting the later one win.",
+    "In our test, a three-step delay lost exactly three writes. Last-one-wins dropped an edit. A merge kept both.",
+    "Worth it for global users, or when one region failing can't stop you. Most apps don't need it. One region with good backups is enough for a long time.",
+    "Multi-region. The copy delay is your data loss. Plan for it."
+   ]
+  },
+  {
+   "id": "087",
+   "title": "Chaos Engineering",
+   "story": "An untried fallback takes the whole shop down on Black Friday; break it on purpose, on 5%, with an off switch.",
+   "takeaway": "Break it small, on purpose.",
+   "seconds": 65.7,
+   "file": "087-chaos-engineering/087-chaos-engineering.mp4",
+   "poster": "posters/087.webp",
+   "transcript": [
+    "Everyone on the team believed it: if the recommendations service dies, the shop just hides that box. It died on Black Friday. The whole shop went down with it.",
+    "The fallback had never actually been tried. It didn't work, and nobody knew.",
+    "This is chaos engineering: breaking things on purpose, carefully, to check that your safety nets really work.",
+    "Write down what healthy looks like: ninety-nine percent of pages load. Then switch the service off, for real. Do it to five percent of traffic, on a weekday, with people watching and an off switch ready. If the number drops, you've found a weakness cheaply.",
+    "In our test, without a working fallback, success fell to zero. On a five percent slice, the worst case was capped at five.",
+    "Worth it once you have safety nets to test, and the monitoring to see the result. Start small: turn one thing off in a test environment, and watch.",
+    "Chaos engineering. Break it on purpose, small, before it breaks for real."
+   ]
+  },
+  {
+   "id": "088",
+   "title": "Cost Optimization",
+   "story": "A doubled bill with no detail; tag every cost by step, cut work that produces nothing (31% of reviews).",
+   "takeaway": "Know where every dollar goes.",
+   "seconds": 60.0,
+   "file": "088-cost-optimization/088-cost-optimization.mp4",
+   "poster": "posters/088.webp",
+   "transcript": [
+    "Your AI bill doubled this quarter. Someone suggested cutting the safety reviews, since they're expensive. But nobody knew what was actually expensive.",
+    "You only saw one total. Not which step, which feature, or what you got for it.",
+    "This is cost optimization: the same results, for less.",
+    "First, tag every cost with the step that caused it. Then measure cost per useful result, like per shipped feature. Cut the work that produces nothing: a design review on a change with no design. Keep the work that prevents bigger bills.",
+    "In our test, skipping the design review where nothing visual changed saved thirty-one percent of reviews, with no checks lost.",
+    "Start as soon as you get a bill you can't explain. And set a spending cap, so a runaway loop can't empty your account.",
+    "Cost optimization. Know where every dollar goes, then cut what produces nothing."
+   ]
+  },
+  {
+   "id": "089",
+   "title": "Cold Starts",
+   "story": "The first visitor waits nine seconds while a sleeping app loads everything; wake up light, or stay warm.",
+   "takeaway": "Wake up light.",
+   "seconds": 60.0,
+   "file": "089-cold-starts/089-cold-starts.mp4",
+   "poster": "posters/089.webp",
+   "transcript": [
+    "Your app sleeps when nobody's using it, to save money. So the first visitor each morning waits nine seconds for a page that usually takes half a second.",
+    "Before it can answer, a sleeping app has to wake up: start the machine, load every library, connect to everything.",
+    "This is a cold start: the extra wait when no copy of your app is already running.",
+    "Make waking up lighter: load only the libraries you use, and connect when first needed. Or keep one copy always warm. It costs money while idle, so do it only if the wait really hurts.",
+    "In our test, loading one tool's libraries took nearly nine seconds the first time, and four once its files were cached.",
+    "It matters for apps that scale to zero, or spike suddenly. An app that's always running has no cold starts to worry about.",
+    "Cold starts. Wake up light, or stay warm when it's worth it."
+   ]
+  },
+  {
+   "id": "090",
+   "title": "Serverless Limits",
+   "story": "A 20-minute export cut at 15, again and again; split into checkpointed steps that pick up where they left off.",
+   "takeaway": "Design for the ceiling.",
+   "seconds": 66.4,
+   "file": "090-serverless-limits/090-serverless-limits.mp4",
+   "poster": "posters/090.webp",
+   "transcript": [
+    "Your app exports a customer's data with a serverless function. Small exports finish in seconds. A big customer's export takes twenty minutes. It was cut off at fifteen, again and again, and never finished.",
+    "The platform stops every run at its time limit. All the work held in memory is thrown away, and each retry starts from zero.",
+    "These are serverless limits: the hard ceilings on time, memory and size that come with code that runs on demand.",
+    "Split long work into steps that save their progress. Each run picks up from the last checkpoint. Check the other ceilings too: memory, request size, and how many can run at once.",
+    "In our test, the straight-through job ran four times and kept nothing. With checkpoints, it finished in two runs.",
+    "Serverless is great for short, bursty work. For long jobs, or work that needs special tools, a small always-on server is simpler.",
+    "Serverless limits. Design for the ceiling, and save your progress."
+   ]
+  },
+  {
+   "id": "091",
+   "title": "Latency",
+   "story": "An outage makes the average look faster because errors are quick; split good from bad, cut the slowest trip.",
+   "takeaway": "Cut the slowest trip first.",
+   "seconds": 61.4,
+   "file": "091-latency/091-latency.mp4",
+   "poster": "posters/091.webp",
+   "transcript": [
+    "During an outage, a third of your checkouts failed. Your dashboard said the app had just gotten faster: average response, a hundred twenty milliseconds down to eighty-five.",
+    "Errors come back fast. Mixed into one average, they made everything look quicker.",
+    "This is latency: how long one request takes, from asking to answer.",
+    "Time successes and failures separately, and look at the slow ones, not just the average. Then find where the time goes. Reading memory takes a fraction of a millisecond. One trip across the ocean takes a hundred fifty. Cut the slow trips first.",
+    "In our test, a local health check took under half a millisecond. One new secure connection to the edge took a hundred forty-seven.",
+    "Measure it for anything a user waits on. Reuse connections, and batch calls, before tuning code.",
+    "Latency. Split good from bad, and cut the slowest trip first."
+   ]
+  },
+  {
+   "id": "092",
+   "title": "Throughput",
+   "story": "At 1.5x capacity the server is 100% busy and 5% useful; turn extras away at the door.",
+   "takeaway": "Busy isn't useful.",
+   "seconds": 65.2,
+   "file": "092-throughput/092-throughput.mp4",
+   "poster": "posters/092.webp",
+   "transcript": [
+    "Your server can handle a hundred requests a second. One evening, a hundred and fifty arrived. It stayed a hundred percent busy, and almost nobody got an answer in time.",
+    "The line grew until requests waited longer than their users would. The server kept working on requests nobody wanted anymore.",
+    "This is throughput: how much work gets done per second. What matters is the useful part, answered in time.",
+    "When the line is already too long to answer in time, turn new requests away at the door, instantly. Now every second goes to requests someone still wants. And find your slowest part: it sets the limit.",
+    "In our test, at one and a half times capacity, useful work fell to five percent. Turning extras away kept a hundred.",
+    "Know your app's capacity before a busy day finds it for you. And count answers delivered in time, not just work done.",
+    "Throughput. Busy isn't useful. Turn extras away, and serve the rest in time."
+   ]
+  },
+  {
+   "id": "093",
+   "title": "P99 Latency",
+   "story": "A wait-your-turn load test says 1 ms while users wait 900 ms in a freeze; measure like users arrive.",
+   "takeaway": "Measure like users arrive.",
+   "seconds": 62.2,
+   "file": "093-p99-latency/093-p99-latency.mp4",
+   "poster": "posters/093.webp",
+   "transcript": [
+    "Your load test said: ninety-nine percent of requests answer within one millisecond. Real users, during a short freeze, waited almost a full second.",
+    "The test waited for each answer before sending the next. When the server froze, so did the test: one slow sample. Real users don't wait their turn. Hundreds piled up.",
+    "This is p ninety-nine latency: the time ninety-nine percent of requests come in under.",
+    "Test at a steady pace, like real users, even when the server slows down. Never average percentiles from different servers: combine the raw counts first. And gather enough samples.",
+    "In our simulation, the wait-your-turn test reported one millisecond. The steady-pace test: nine hundred.",
+    "Use p ninety-nine for anything users wait on. A handful of requests? It's just noise. Gather more first.",
+    "P ninety-nine. Measure it like real users arrive."
+   ]
+  },
+  {
+   "id": "094",
+   "title": "Tail Latency",
+   "story": "A page waiting on 100 services is slow most of the time; a backup copy of late requests cuts the tail.",
+   "takeaway": "The rare becomes the usual.",
+   "seconds": 62.1,
+   "file": "094-tail-latency/094-tail-latency.mp4",
+   "poster": "posters/094.webp",
+   "transcript": [
+    "Your page gathers results from a hundred small services, each fast ninety-nine times in a hundred. Yet the page was slow most of the time.",
+    "The page waits for all hundred. With a hundred chances, at least one is usually slow, and the whole page waits for it.",
+    "This is tail latency: the rare slow requests, which become common when you wait on many at once.",
+    "If an answer runs late, send a backup copy to another server, and take whichever answers first. Only for requests that are safe to send twice, and cancel the loser so it doesn't waste work.",
+    "In our simulation, backup copies cut the slowest responses from a second to under thirty milliseconds, for five percent more requests.",
+    "It matters when one page depends on many services. One app talking to one database? Fix the slow requests directly.",
+    "Tail latency. Wait on many, and the rare becomes the usual."
+   ]
+  },
+  {
+   "id": "095",
+   "title": "Network Partitions",
+   "story": "The reply is lost, the order marked failed, the parcel ships anyway; on silence, look it up before retrying.",
+   "takeaway": "Silence isn't failure.",
+   "seconds": 63.6,
+   "file": "095-network-partitions/095-network-partitions.mp4",
+   "poster": "posters/095.webp",
+   "transcript": [
+    "Your app asked a partner service to create a shipment. No answer came back. So it marked the order failed. But the shipment existed, and the parcel shipped anyway.",
+    "The network split for a moment. The request got through, and the reply was lost. Silence can mean never arrived, or done but the answer lost. They look the same.",
+    "This is a network partition: two parts of a system both running, but unable to reach each other.",
+    "When a change gets no answer, don't assume it failed. Ask: does a shipment for this order exist? Retry only if it doesn't. And always put a time limit on waiting, so silence ends.",
+    "In our test, a blind retry got: already exists. Looking it up found the real one.",
+    "Every call across a network, especially ones that create or charge something. Short outages are routine. Plan for them.",
+    "Network partitions. Silence isn't failure. Check before you retry."
+   ]
+  },
+  {
+   "id": "096",
+   "title": "Clock Skew",
+   "story": "A clock correction makes a 20-minute wait time out instantly; time waits with a steady clock.",
+   "takeaway": "Time it with a steady clock.",
+   "seconds": 63.6,
+   "file": "096-clock-skew/096-clock-skew.mp4",
+   "poster": "posters/096.webp",
+   "transcript": [
+    "Your app waits up to twenty minutes for a slow job, then gives up. One night it gave up instantly, on every job. Zero seconds had passed.",
+    "It timed the wait with the wall clock. The machine corrected its clock, jumping it forward twenty-two minutes, and every timer thought time was up.",
+    "This is clock skew: machines' clocks drifting apart, and jumping when they're corrected.",
+    "Measure waits and timeouts with a steady clock that only counts forward, never the time of day. Don't order events from different machines by their timestamps either: each clock is a little off. Use counters that follow cause and effect.",
+    "In our test, a clock jump made a twenty-minute wait time out after zero seconds. And timestamps put a reply before its own request.",
+    "Every timeout, and every log that mixes machines. Leave a few minutes of slack in anything that checks freshness.",
+    "Clock skew. Time a wait with a steady clock, not the wall."
+   ]
+  },
+  {
+   "id": "097",
+   "title": "DNS",
+   "story": "An early \"not found\" is cached for 30 minutes after the record exists; lower the timer before any change.",
+   "takeaway": "Lower the timer before you change.",
+   "seconds": 64.6,
+   "file": "097-dns/097-dns.mp4",
+   "poster": "posters/097.webp",
+   "transcript": [
+    "You launched shop dot your app dot com, and tested it one minute before the record existed. For the next half hour, it said: not found. The record was there the whole time.",
+    "Lookups get remembered for a while, including does not exist. That early not found was cached for thirty minutes.",
+    "This is DNS: the internet's phone book, turning names into addresses, with every answer cached for a set time.",
+    "Before changing a name, lower how long answers are remembered. Wait for the old setting to expire. Then make the change. Moving a server works the same way: lower it first, or people keep reaching the old address.",
+    "In our model, the new name failed for twenty-nine minutes after it existed. With the shorter setting first, it worked within a minute.",
+    "Every launch, server move, or new address. Plan DNS changes a day ahead, not a minute ahead.",
+    "DNS. Every answer is remembered, so lower the timer before you change."
+   ]
+  },
+  {
+   "id": "098",
+   "title": "TCP vs UDP",
+   "story": "Three TCP messages arrive glued together and UDP loses some; frame the stream, use datagrams only where loss is fine.",
+   "takeaway": "A stream needs framing.",
+   "seconds": 65.3,
+   "file": "098-tcp-vs-udp/098-tcp-vs-udp.mp4",
+   "poster": "posters/098.webp",
+   "transcript": [
+    "Your chat app sent three messages: hi, bye, ok. The other side received one: hi bye ok, all glued together, and the reader broke.",
+    "TCP delivers every byte, in order, but as one continuous stream. It never promised where one message ends.",
+    "This is TCP versus UDP: the two basic ways to send data across a network.",
+    "With TCP, mark each message's length in front of it, so the reader knows where to cut. UDP keeps messages separate, but some vanish and nothing resends them. Use it only where loss is fine, like a live game position.",
+    "In our test, three TCP sends arrived as one read. Over a lossy link, UDP lost four of ten for good.",
+    "Most apps use TCP through the web, and the web adds message framing for you. Only if you write raw sockets, frame your messages yourself.",
+    "TCP versus UDP. A stream needs framing. Datagrams can vanish."
+   ]
+  },
+  {
+   "id": "099",
+   "title": "HTTP/2 & HTTP/3",
+   "story": "One lost piece freezes three photos on one HTTP/2 pipe; HTTP/3 gives each its own lane.",
+   "takeaway": "Each in its own lane.",
+   "seconds": 67.8,
+   "file": "099-http2-http3/099-http2-http3.mp4",
+   "poster": "posters/099.webp",
+   "transcript": [
+    "On a shaky phone connection, your product page loads three photos at once. One tiny piece of the first photo got lost, and all three froze until it was resent.",
+    "With HTTP two, all three share one ordered pipe. Nothing behind the missing piece can be handed over until it arrives.",
+    "This is HTTP two and HTTP three: the newer ways browsers fetch many things over one connection.",
+    "HTTP three gives each photo its own lane. A lost piece only delays its own photo. The others finish. Some networks block it, so always keep HTTP two as a fallback.",
+    "In our model, one lost piece held back all three photos under HTTP two. Under HTTP three, only its own.",
+    "You rarely build this yourself. Your hosting or CDN usually switches it on. It helps most for mobile users on lossy networks.",
+    "HTTP three. Each download in its own lane, so one loss doesn't stall the rest."
+   ]
+  },
+  {
+   "id": "100",
+   "title": "gRPC",
+   "story": "A reused field number makes old clients show garbage names; add new numbers, reserve retired ones.",
+   "takeaway": "Never reuse a number.",
+   "seconds": 66.9,
+   "file": "100-grpc/100-grpc.mp4",
+   "poster": "posters/100.webp",
+   "transcript": [
+    "Your two services talk with gRPC, using a shared contract file. After an update, older clients showed garbage where the customer's name should be. No errors.",
+    "Fields travel as numbers, not names. Someone removed field two, the name, and gave its number to a new field. Old clients still read field two as the name.",
+    "This is gRPC: services calling each other through a typed contract, sent as compact numbered fields.",
+    "Adding a field with a new number is safe: old readers simply skip numbers they don't know. Never reuse a number. When you remove a field, mark its number reserved, forever.",
+    "In our test, an old reader skipped a new field three. A reused number two was misread, silently.",
+    "Worth it for many internal services talking a lot, in different languages. For a simple web app, plain JSON over HTTP is easier to debug.",
+    "gRPC. The number is the contract. Add new ones, never reuse old ones."
+   ]
+  },
+  {
+   "id": "101",
+   "title": "Webhooks",
+   "story": "A stranger posts \"order paid\" to a public webhook; check genuine, fresh and new, reply fast, work after.",
+   "takeaway": "Genuine, fresh, and new.",
+   "seconds": 62.9,
+   "file": "101-webhooks/101-webhooks.mp4",
+   "poster": "posters/101.webp",
+   "transcript": [
+    "Your payment provider calls your app's web address whenever an order is paid. That call is a webhook. Someone found the address, sent their own order paid message, and got free goods.",
+    "The address is public. Your app believed any message that arrived there.",
+    "These are webhooks: another service calling you when something happens, instead of you asking.",
+    "Check three things. A signature made with a shared secret, so it's genuine. A recent timestamp, so an old copy can't be replayed. And a delivery number you remember, so a retry isn't processed twice. Then reply quickly, and do the work afterwards.",
+    "In our test, a tampered message was refused, a stale one too, and the real one was answered in two milliseconds.",
+    "Every webhook your app receives: payments, code pushes, forms. Use the sender's official checking library if it has one.",
+    "Webhooks. Genuine, fresh, and new, or it's refused."
+   ]
+  },
+  {
+   "id": "102",
+   "title": "API Versioning",
+   "story": "Renaming price to amount breaks four clients at once; add instead, v2 for breaking changes, announce retirement.",
+   "takeaway": "Add, don't rename.",
+   "seconds": 60.2,
+   "file": "102-api-versioning/102-api-versioning.mp4",
+   "poster": "posters/102.webp",
+   "transcript": [
+    "Your mobile app and three partners all read your API. You renamed one field, from price to amount. All of them broke at once.",
+    "Their code still looked for price. It wasn't there anymore, and you can't update other people's apps.",
+    "This is API versioning: changing your API without breaking the people already using it.",
+    "Prefer adding over changing: add amount, and keep sending price. Old readers ignore the new field. When a change truly breaks things, put it in version two, keep version one running, and announce a date before you retire it.",
+    "In our test, adding a field kept every client working. Renaming one broke them, with no warning.",
+    "Any API someone else's code depends on. If you control every client and ship them together, a version number is overkill.",
+    "API versioning. Add, don't rename, and give notice before you retire."
+   ]
+  },
+  {
+   "id": "103",
+   "title": "Semantic Versioning",
+   "story": "A fresh install jumps a library from 0.47 to 1.9 and the app won't start; major.minor.patch, and a lock file.",
+   "takeaway": "Lock what you tested.",
+   "seconds": 63.6,
+   "file": "103-semantic-versioning/103-semantic-versioning.mp4",
+   "poster": "posters/103.webp",
+   "transcript": [
+    "Your app worked on your laptop for months. Then a fresh install on a new server, and it wouldn't even start.",
+    "One library had jumped from version zero point forty-seven to one point nine. The new version removed a setting your app used.",
+    "This is semantic versioning: three numbers, major, minor and patch, that promise how risky an upgrade is.",
+    "Patch: fixes only. Minor: new features, nothing broken. Major: something will break. And before version one, anything can change. So allow automatic patch and minor updates, never majors, and keep a lock file, so every install gets exactly what you tested.",
+    "In our test, the old version accepted the app's startup setting. The new major version refused it outright.",
+    "Every dependency your app installs. And update on purpose, on a schedule, with your tests running.",
+    "Semantic versioning. Trust the numbers, but lock what you tested."
+   ]
+  },
+  {
+   "id": "104",
+   "title": "Infrastructure as Code",
+   "story": "A hand-built server nobody can rebuild, a script that duplicates on rerun; describe the end state instead.",
+   "takeaway": "Describe the end state.",
+   "seconds": 65.0,
+   "file": "104-infrastructure-as-code/104-infrastructure-as-code.mp4",
+   "poster": "posters/104.webp",
+   "transcript": [
+    "Your server was set up by hand, click by click, over a year. When you needed a second one, nobody could remember all the steps.",
+    "Someone wrote a setup script instead. It worked once. Run again after a hiccup, it created everything twice.",
+    "This is infrastructure as code: describing your servers and settings in files, kept with your code.",
+    "Write down the end state you want, not the steps. A tool compares it with what exists, and changes only the difference. Run it twice, nothing happens the second time. And if someone changes something by hand, the next run puts it back.",
+    "In our model, the script run twice made two copies. The end-state tool, run twice, made one, and the second run changed nothing.",
+    "Worth it for anything you'd need to rebuild: servers, DNS, networks, settings. Review the planned changes before applying, like any code.",
+    "Infrastructure as code. Describe the end state, and let the tool close the gap."
+   ]
+  },
+  {
+   "id": "105",
+   "title": "Terraform",
+   "story": "Two simultaneous applies and the state forgets the firewall; lock the state, read the plan.",
+   "takeaway": "Lock the state, read the plan.",
+   "seconds": 63.6,
+   "file": "105-terraform/105-terraform.mp4",
+   "poster": "posters/105.webp",
+   "transcript": [
+    "Two teammates ran Terraform at the same moment. One added a tunnel, the other a firewall. Both finished fine. But Terraform's record now only knew about the tunnel.",
+    "Both read the same shared record, each added their part, and the last one to save overwrote the other.",
+    "This is Terraform: a tool that builds your infrastructure from files, and keeps a record of what it made, called the state.",
+    "Keep the state in a shared place that locks: while one person applies, the other waits. Always read the plan before applying. A small edit can quietly mean destroy and recreate the database.",
+    "In our test, without a lock, one of the two changes vanished from the record. With a lock, both were kept.",
+    "Use it once your infrastructure lives at providers with APIs: cloud, DNS, code hosting. Protect the state like data: back it up, and keep secrets out of it.",
+    "Terraform. Lock the state, and read the plan."
+   ]
+  },
+  {
+   "id": "106",
+   "title": "Helm Charts",
+   "story": "Two spaces of indentation drop the labels and traffic stops; render and lint before installing.",
+   "takeaway": "Render and check first.",
+   "seconds": 64.4,
+   "file": "106-helm-charts/106-helm-charts.mp4",
+   "poster": "posters/106.webp",
+   "transcript": [
+    "You deploy your app to Kubernetes with a Helm chart, and changed one template. The deploy said success. But no traffic reached the app, because its labels were gone.",
+    "The labels were pasted in two spaces too far left. In this file format, spaces decide what belongs to what, so the labels fell off.",
+    "These are Helm charts: templates for Kubernetes, filled in with your own settings for each place you deploy.",
+    "Before installing, render the templates and check them locally. A misplaced block shows up right there. Keep each environment's settings in a file, not typed on the command line, and keep secrets out of them.",
+    "In our test, the correct template gave the app its labels. Two spaces short, the labels came out empty. Rendering first caught it.",
+    "Worth it when you deploy the same app to several Kubernetes environments. No Kubernetes? You don't need Helm at all.",
+    "Helm charts. Render and check, before you install."
+   ]
+  },
+  {
+   "id": "107",
+   "title": "Build Caching",
+   "story": "A date-keyed cache reuses last week's build and the bug survives; key on a fingerprint of the contents.",
+   "takeaway": "Reuse only when contents match.",
+   "seconds": 61.7,
+   "file": "107-build-caching/107-build-caching.mp4",
+   "poster": "posters/107.webp",
+   "transcript": [
+    "You fixed a bug and rebuilt your app. The build said: done, from cache, fast. The bug was still there. The build had reused last week's output.",
+    "The cache decided by the file's date and size. Your restored file had the same date and size, but different contents.",
+    "This is build caching: saving the result of slow build steps, and reusing it when nothing has changed.",
+    "Decide nothing has changed by fingerprinting the contents: the code, the tool versions, the settings. Any change, new fingerprint. Never put secrets in a cache, and don't let untrusted jobs write to one that trusted jobs read.",
+    "In our test, the date-based cache ran the old version one. The content fingerprint caught the change, and ran version two.",
+    "Worth it once builds are slow enough to wait on. And make sure a build still works from an empty cache.",
+    "Build caching. Reuse only when the contents truly match."
+   ]
+  },
+  {
+   "id": "108",
+   "title": "Dependency Hell",
+   "story": "Two libraries need different versions of one package and nothing installs; lock the whole tree, separate environments.",
+   "takeaway": "Lock the whole tree.",
+   "seconds": 64.6,
+   "file": "108-dependency-hell/108-dependency-hell.mp4",
+   "poster": "posters/108.webp",
+   "transcript": [
+    "You added one small library to your app. Now nothing installs. The error says: no solution found.",
+    "The new library needs version one of a shared package. Another needs version two. You can't have both. And even with your versions pinned, the packages underneath kept changing between installs.",
+    "This is dependency hell: the libraries you rely on, and theirs, not fitting together or not staying still.",
+    "Lock the whole tree, every package underneath included, so every install is identical. Give conflicting tools their own environments. And for a few lines of code, skip the library.",
+    "In our test, the same pins resolved differently on different days. Only the full lock file installed the same thing every time.",
+    "Every app with dependencies needs a lock file. And upgrade on purpose: re-lock, read what changed, run the tests.",
+    "Dependency hell. Depend on less, lock the whole tree, and upgrade on purpose."
+   ]
+  },
+  {
+   "id": "109",
+   "title": "Production Incidents",
+   "story": "The same bug costs 245, 67 or 7 minutes; detect fast, stop the harm first, then find the cause.",
+   "takeaway": "Stop the harm first.",
+   "seconds": 66.0,
+   "file": "109-production-incidents/109-production-incidents.mp4",
+   "poster": "posters/109.webp",
+   "transcript": [
+    "A release broke checkout. Nobody noticed for three hours. Once someone did, the team spent another hour hunting for the cause, while customers still couldn't pay.",
+    "Customers are hurt until the problem stops, not until you understand it.",
+    "This is incident response: a calm, practiced routine for when something breaks for real.",
+    "Detect it fast, with alerts. Name one person in charge. Then stop the harm first: roll back, switch over, or turn the feature off. Only then find the root cause, with customers already safe. And keep a timeline as you go, for the review afterwards.",
+    "In our model, the same bug hurt customers for two hundred forty-five minutes undetected, sixty-seven when found but diagnosed first, and seven when rolled back first.",
+    "Every app with real users. Write the routine down before you need it. Know your rollback button, and practise pressing it.",
+    "Incidents. Detect fast, stop the harm first, then find the cause."
+   ]
+  },
+  {
+   "id": "110",
+   "title": "On-Call",
+   "story": "Eight false pages a night and the real one waits 29 minutes; page only what users feel, escalate, runbooks.",
+   "takeaway": "Fewer, truer pages.",
+   "seconds": 63.7,
+   "file": "110-on-call/110-on-call.mp4",
+   "poster": "posters/110.webp",
+   "transcript": [
+    "Your on-call phone buzzed nine times last night. Eight were nothing. The ninth was a real outage, and it took half an hour to get a response.",
+    "After enough false alarms, the person on call stops trusting the phone. The real one gets the same tired glance.",
+    "This is on-call: someone responsible, right now, for answering when production breaks.",
+    "Page only for things a human must fix now, things users feel. Everything else goes to a ticket or a dashboard. If nobody acknowledges, escalate to a backup. And give whoever's paged a runbook, and permission to act.",
+    "In our model, noisy paging meant nine pages a shift and a twenty-nine minute response. Tuned, under one page, and two minutes.",
+    "Any app that needs someone to respond outside working hours. Review every page afterwards: if it wasn't worth waking up for, fix the alert.",
+    "On-call. Fewer, truer pages, and a clear way to act."
+   ]
+  },
+  {
+   "id": "111",
+   "title": "Postmortems",
+   "story": "The same outage three times after \"be more careful\"; blameless reviews with owned, finished fixes.",
+   "takeaway": "Blame the system, finish the fixes.",
+   "seconds": 60.3,
+   "file": "111-postmortems/111-postmortems.mp4",
+   "poster": "posters/111.webp",
+   "transcript": [
+    "Checkout went down in March. Then again in May. Then again in July. The same way. Each time, the review said: someone made a mistake. Be more careful.",
+    "Blaming a person changes nothing about the system that let the mistake happen. And people start hiding what really went wrong.",
+    "This is a postmortem: a written look back at an incident, to make sure it can't happen again.",
+    "Keep it blameless: ask what let it happen, and why nothing caught it, not who did it. Then write fixes, each with an owner and a date, and track them until they're done. That's what stops the repeat.",
+    "In our model, eight hidden faults caused forty incidents with no fixes. With blameless reviews and finished fixes, eight, each one only once.",
+    "Write one after every incident that hurt users. Share it, so the whole team learns from it.",
+    "Postmortems. Blame the system, not the person, and finish the fixes."
+   ]
+  },
+  {
+   "id": "f01",
+   "title": "The Whole Loop",
+   "story": "",
+   "takeaway": "One request in, one PR out.",
+   "seconds": 61.1,
+   "file": "the-factory-explained/001-the-whole-loop/001-the-whole-loop.mp4",
+   "poster": "posters/f01.webp",
+   "transcript": [
+    "Say you think of a feature at midnight, and just... ask for it. By morning, it's built, tested, and waiting for a thumbs up.",
+    "Normally a whole team has to notice the ask, write the code, test it, and check each other's work. Someone has to babysit every single step.",
+    "This factory does all four of those steps itself, end to end, with no human writing the code.",
+    "A request comes in through Intake, which checks it's really allowed to ask. Build is one AI coder, locked in a sandbox, who writes the smallest change that works. QA is four separate judges who all have to agree before anything ships.",
+    "Not even the AI can skip a station, or push straight to the real app.",
+    "Every change walks the same four stations, in the same order, every time.",
+    "Next up: we open each station, one at a time.",
+    "The Factory. One request in, one inspected PR out."
+   ]
+  },
+  {
+   "id": "f02",
+   "title": "Intake",
+   "story": "",
+   "takeaway": "No signature, no entry.",
+   "seconds": 62.2,
+   "file": "the-factory-explained/002-intake/002-intake.mp4",
+   "poster": "posters/f02.webp",
+   "transcript": [
+    "What if anyone on the internet could just message your factory and say, build me this, and it believed them?",
+    "That's exactly the door a stranger would try first.",
+    "So every request has to prove it's genuine: a signed webhook, like a letter sealed with a stamp only the real sender owns.",
+    "The request carries a signature made with a secret key. The adapter recomputes that signature itself, and the two have to match exactly. No match, no entry: the request is rejected before anything runs.",
+    "It also remembers every signature it's already seen, so the same request can't be replayed to trigger a second run.",
+    "The adapter only listens on the Mac itself; a tunnel, not an open port, is the only road in from outside.",
+    "Today a human operator signs each request; an automatic sender is wired in, but not plugged in yet.",
+    "Intake. No signature, no entry."
+   ]
+  },
+  {
+   "id": "f03",
+   "title": "Build",
+   "story": "",
+   "takeaway": "One box, the smallest diff.",
+   "seconds": 67.3,
+   "file": "the-factory-explained/003-build/003-build.mp4",
+   "poster": "posters/f03.webp",
+   "transcript": [
+    "Imagine handing a brand-new coder your app's real password, and the keys to the internet, at two in the morning, unsupervised.",
+    "One wrong command, and they could delete everything, or ship something nobody asked for.",
+    "So the factory's builder works inside a locked sandbox: one AI coder, one disposable box, one run at a time.",
+    "Inside the box there's no GitHub key to misuse, and the only way out to the network is locked down. When it's done, the box hands over a branch, never itself, and only the adapter is allowed to turn that into a pull request.",
+    "A second rule keeps it honest: write the smallest change that solves the ask, nothing extra, no guessed-at features.",
+    "The result lands as an ordinary, reviewable pull request, never a direct push to the real app.",
+    "The same discipline that keeps a junior engineer's first PR small is what keeps an AI's first PR safe.",
+    "Build. One coder, one box, the smallest diff that works."
+   ]
+  },
+  {
+   "id": "f04",
+   "title": "QA & Shipping",
+   "story": "",
+   "takeaway": "Four green checks, or it doesn't ship.",
+   "seconds": 61.7,
+   "file": "the-factory-explained/004-qa-and-shipping/004-qa-and-shipping.mp4",
+   "poster": "posters/f04.webp",
+   "transcript": [
+    "The code compiles. It runs. Ship it, right?",
+    "\"Works on my machine\" has shipped some of the worst bugs in software history.",
+    "So before anything merges, four separate judges all have to agree: the QA gate.",
+    "Thermo-Nuclear hunts for sloppy, overgrown code. Ponytail-review checks the change is really the smallest fix, not a rewrite in disguise. Tests run the real test suite. UX-Laws steps in only when the change touches something a person actually sees or clicks.",
+    "These checks run from the main branch's own copy of the workflow, not the pull request's, so a PR can't quietly edit the referee that's grading it.",
+    "All four green, and GitHub's branch protection does the rest: the merge button won't work until every one of them passes.",
+    "A gate a pull request can't talk its way past. That's the whole point.",
+    "QA. Four green checks, or it doesn't ship."
+   ]
+  }
+ ]
+}

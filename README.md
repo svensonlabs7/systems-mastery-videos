@@ -121,6 +121,20 @@ software factory (the project these topics were learned from) turns a feature re
 | 110 | On-Call | [110-on-call.mp4](110-on-call/110-on-call.mp4) | Eight false pages a night and the real one waits 29 minutes; page only what users feel, escalate, runbooks. |
 | 111 | Postmortems | [111-postmortems.mp4](111-postmortems/111-postmortems.mp4) | The same outage three times after "be more careful"; blameless reviews with owned, finished fixes. |
 
+## On the web
+
+[samsonschirmer.com/works/mastering-systems](https://samsonschirmer.com/works/mastering-systems) plays every video
+with a table of contents in 16 chapters and an agent that answers questions from the narrations. Its data lives in
+[`web/`](web/):
+
+- `web/chapters.json`: which video goes in which chapter (every video exactly once).
+- `web/catalog.json`: built by `python3 web/build_catalog.py` from the READMEs and every `script.json`: titles,
+  stories, closing takeaways, lengths and full narrations. Run `git lfs pull` first so the lengths can be read.
+- `web/posters/`: each video's closing frame, from `python3 web/build_catalog.py --posters`.
+
+The site streams the videos from this repo's Git LFS copies, so heavy traffic counts against the account's
+LFS bandwidth.
+
 ## Layout
 
 - `engine/sketch.py`: the shared engine (style, props, narration, mixing, encoding). `engine/fonts/`, `engine/sfx/`.
