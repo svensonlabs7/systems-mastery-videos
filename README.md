@@ -121,6 +121,11 @@ software factory (the project these topics were learned from) turns a feature re
 | 110 | On-Call | [110-on-call.mp4](110-on-call/110-on-call.mp4) | Eight false pages a night and the real one waits 29 minutes; page only what users feel, escalate, runbooks. |
 | 111 | Postmortems | [111-postmortems.mp4](111-postmortems/111-postmortems.mp4) | The same outage three times after "be more careful"; blameless reviews with owned, finished fixes. |
 
+Also included: [skills/systems-diagnosis/](skills/systems-diagnosis/), a Claude skill that turns these topics into a
+debugging aid. Describe a symptom ("fails only in CI", "the timeout fired but the container kept running") and it points
+to the chapter that explains it, with first checks, the known failure modes, and the video to watch. Copy the folder into
+`~/.claude/skills/` (or a project's `.claude/skills/`) to use it.
+
 ## On the web
 
 [samsonschirmer.com/works/mastering-systems](https://samsonschirmer.com/works/mastering-systems) plays every video
