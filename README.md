@@ -126,6 +126,20 @@ debugging aid. Describe a symptom ("fails only in CI", "the timeout fired but th
 to the chapter that explains it, with first checks, the known failure modes, and the video to watch. Copy the folder into
 `~/.claude/skills/` (or a project's `.claude/skills/`) to use it.
 
+## On the web
+
+[samsonschirmer.com/works/mastering-systems](https://samsonschirmer.com/works/mastering-systems) plays every video
+with a table of contents in 16 chapters and an agent that answers questions from the narrations. Its data lives in
+[`web/`](web/):
+
+- `web/chapters.json`: which video goes in which chapter (every video exactly once).
+- `web/catalog.json`: built by `python3 web/build_catalog.py` from the READMEs and every `script.json`: titles,
+  stories, closing takeaways, lengths and full narrations. Run `git lfs pull` first so the lengths can be read.
+- `web/posters/`: each video's closing frame, from `python3 web/build_catalog.py --posters`.
+
+The site streams the videos from this repo's Git LFS copies, so heavy traffic counts against the account's
+LFS bandwidth.
+
 ## Layout
 
 - `engine/sketch.py`: the shared engine (style, props, narration, mixing, encoding). `engine/fonts/`, `engine/sfx/`.
