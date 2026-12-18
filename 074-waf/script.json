@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You put a web firewall in front of your app, to block attacks."},
+      {"id": "hook-2", "text": "It blocked a real customer asking about a script tag, and let a disguised attack straight through."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "It matches patterns that look like attacks. Harmless text can match. A reworded attack doesn't."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a WAF, a web application firewall:"},
+      {"id": "name-2", "text": "a filter in front of your app that scores each request and blocks the suspicious ones."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Use it as an extra layer, not the fix. The app itself must handle input safely."},
+      {"id": "how-2", "text": "Start in watch-only mode, tune out the false alarms, then block. And make sure nobody can reach your app around it."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, simple rules blocked five of seven legitimate requests, and missed three of six attacks."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Worth it for public sites that attract bots and scanners."},
+      {"id": "where-2", "text": "But fix the app first. The firewall only buys time."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Web firewalls. A helpful filter, never the fix."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-block", "file": "error.mp3", "at": "hook-2+1.0", "volume": 0.2},
+    {"id": "sfx-slip", "file": "glitch-3.mp3", "at": "hook-2+3.6", "volume": 0.2},
+    {"id": "sfx-watch", "file": "click.mp3", "at": "how-2+0.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "WAF", "lines": ["A FILTER,", "NEVER THE |FIX.|"], "emblem": "WAF"}
+}

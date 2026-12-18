@@ -1,0 +1,30 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You promised your users: ninety-nine point nine percent of orders will succeed."},
+      {"id": "hook-2", "text": "One failed order in week one broke it for the month. After that, nobody looked."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "With about sixty orders a month, that allows less than one failure."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a service level objective, an SLO:"},
+      {"id": "name-2", "text": "a reliability target you and your users agree on, measured over a period of time."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Base it on what users actually need, not on a perfect number. Never aim for a hundred percent."},
+      {"id": "how-2", "text": "And measure over enough events: ninety percent over ninety days leaves real room."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, five out of eight could mean anywhere from thirty-one to eighty-six percent. Six hundred events narrowed it to six points."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Set one or two SLOs for the things users care about most."},
+      {"id": "where-2", "text": "Start loose, and tighten as you learn."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "SLOs. A target users need, over enough events to trust."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-break", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-room", "file": "pop.mp3", "at": "how-2+3.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SLOs", "lines": ["A TARGET", "USERS |NEED.|"], "emblem": "90%"}
+}

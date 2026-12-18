@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app waits up to twenty minutes for a slow job, then gives up."},
+      {"id": "hook-2", "text": "One night it gave up instantly, on every job. Zero seconds had passed."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "It timed the wait with the wall clock. The machine corrected its clock, jumping it forward twenty-two minutes, and every timer thought time was up."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is clock skew:"},
+      {"id": "name-2", "text": "machines' clocks drifting apart, and jumping when they're corrected."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Measure waits and timeouts with a steady clock that only counts forward, never the time of day."},
+      {"id": "how-2", "text": "Don't order events from different machines by their timestamps either: each clock is a little off. Use counters that follow cause and effect."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a clock jump made a twenty-minute wait time out after zero seconds. And timestamps put a reply before its own request."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every timeout, and every log that mixes machines."},
+      {"id": "where-2", "text": "Leave a few minutes of slack in anything that checks freshness."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Clock skew. Time a wait with a steady clock, not the wall."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-jump", "file": "glitch-3.mp3", "at": "cause-1+4.4", "volume": 0.2},
+    {"id": "sfx-out", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-steady", "file": "pop.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CLOCK SKEW", "lines": ["TIME IT WITH A", "|STEADY| CLOCK."], "emblem": "TICK"}
+}

@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your AI bill doubled, and your partner asked: which kind of order costs the most?"},
+      {"id": "hook-2", "text": "You had logs, charts, and alerts. None of them could answer."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "They answer the questions you planned for. This was a new one, and the cost was never recorded at all. Every line said zero."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is observability:"},
+      {"id": "name-2", "text": "being able to answer new questions about your app, without shipping new code first."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Write one wide record for each piece of work: which order, which customer, which step, how long, what it cost, and how it ended."},
+      {"id": "how-2", "text": "Then any new question is just a filter and a sum. And watch for fields that are always zero: they look like data, but aren't."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, we asked eight new questions. The existing records could fully answer three."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Start with the one piece of work your app does most, and record it richly."},
+      {"id": "where-2", "text": "Include whatever you pay for, or could run out of."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Observability. Record the work richly, and new questions become easy."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-bill", "file": "error.mp3", "at": "hook-1+0.6", "volume": 0.2},
+    {"id": "sfx-zero", "file": "glitch-3.mp3", "at": "cause-1+5.2", "volume": 0.15},
+    {"id": "sfx-filter", "file": "pop.mp3", "at": "how-2+1.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "OBSERVABILITY", "lines": ["RECORD THE WORK", "|RICHLY.|"], "emblem": "WHY?"}
+}

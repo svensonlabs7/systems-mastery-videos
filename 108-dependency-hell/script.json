@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You added one small library to your app."},
+      {"id": "hook-2", "text": "Now nothing installs. The error says: no solution found."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The new library needs version one of a shared package. Another needs version two. You can't have both."},
+      {"id": "cause-2", "text": "And even with your versions pinned, the packages underneath kept changing between installs."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is dependency hell:"},
+      {"id": "name-2", "text": "the libraries you rely on, and theirs, not fitting together or not staying still."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Lock the whole tree, every package underneath included, so every install is identical."},
+      {"id": "how-2", "text": "Give conflicting tools their own environments. And for a few lines of code, skip the library."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the same pins resolved differently on different days. Only the full lock file installed the same thing every time."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app with dependencies needs a lock file."},
+      {"id": "where-2", "text": "And upgrade on purpose: re-lock, read what changed, run the tests."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Dependency hell. Depend on less, lock the whole tree, and upgrade on purpose."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-clash", "file": "glitch-3.mp3", "at": "cause-1+4.4", "volume": 0.2},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "how-1+2.4", "volume": 0.35},
+    {"id": "sfx-split", "file": "pop.mp3", "at": "how-2+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DEPENDENCY HELL", "lines": ["LOCK THE WHOLE", "|TREE.|"], "emblem": "LOCK"}
+}

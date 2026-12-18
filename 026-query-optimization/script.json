@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app shows order history, twenty orders a page."},
+      {"id": "hook-2", "text": "Page one is instant. Page fifty thousand crawls, and gets slower every month."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "To show page fifty thousand, the database reads a million orders and throws them away, just to skip to yours."},
+      {"id": "cause-2", "text": "And when new orders arrive, pages shift, so some repeat and some vanish."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is query optimization:"},
+      {"id": "name-2", "text": "making each request do less work. Start with the plan, the database's own description of how it will fetch your data."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Here, the fix is a bookmark: give me twenty orders older than the last one I saw."},
+      {"id": "how-2", "text": "The database jumps straight there through the index, however deep the page."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, page fifty thousand went from four milliseconds to one hundredth of one, as fast as page one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Optimize queries that run often, or that someone waits for, and measure first."},
+      {"id": "where-2", "text": "A small query that runs once a night? Leave it."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Query optimization. Read the plan, and make the database do less."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-slow", "file": "error.mp3", "at": "hook-2+2.2", "volume": 0.15},
+    {"id": "sfx-mark", "file": "click.mp3", "at": "how-1+0.8", "volume": 0.3},
+    {"id": "sfx-jump", "file": "whoosh-short.mp3", "at": "how-2+0.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "QUERY OPTIMIZATION", "lines": ["READ THE PLAN,", "DO |LESS.|"], "emblem": "PLAN"}
+}

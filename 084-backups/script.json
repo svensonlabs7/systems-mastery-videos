@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Every night for a year, your backup job said: success."},
+      {"id": "hook-2", "text": "The day you needed it, the backup wouldn't open. It had been broken for months."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The job only checked that a file was there. Nobody had ever tried restoring from it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are backups:"},
+      {"id": "name-2", "text": "separate copies of your data, so you can get it back after a loss."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Keep three copies, on two kinds of storage, with one somewhere else entirely."},
+      {"id": "how-2", "text": "And test the restore: unpack a backup somewhere safe, and compare it with the original. Regularly, automatically."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a damaged backup passed the file is there check. Only the test restore caught it."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app with data someone would miss."},
+      {"id": "where-2", "text": "Back up the keys and settings too. Data you can't unlock isn't backed up."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Backups. It's not a backup until you've restored it."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-ok", "file": "ping.mp3", "at": "hook-1+0.8", "volume": 0.2},
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-copies", "file": "pop.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-restore", "file": "click.mp3", "at": "how-2+2.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "BACKUPS", "lines": ["NOT A BACKUP", "UNTIL |RESTORED.|"], "emblem": "3-2-1"}
+}

@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your server can handle twenty visitors at once."},
+      {"id": "hook-2", "text": "One afternoon, real customers almost never got in, though the traffic was tiny."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Many machines opened connections, then sent one byte at a time."},
+      {"id": "cause-2", "text": "Each held a slot for minutes, so every slot stayed full."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a denial-of-service attack, a DDoS:"},
+      {"id": "name-2", "text": "junk traffic from many places, until real users can't get in."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Put an edge network in front. It holds slow connections itself, and passes only complete requests."},
+      {"id": "how-2", "text": "Keep your server's address hidden, so nobody can go around the edge. And cap what any one request can cost you."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our simulation, the exposed server served six percent of real requests. Behind the edge, all of them."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Any public app can be a target. An edge network is often free to start."},
+      {"id": "where-2", "text": "And set a spending cap, so an attack can't become a giant bill."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "DDoS protection. Let the edge take the flood, and keep your server out of sight."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-full", "file": "error.mp3", "at": "cause-2+0.8", "volume": 0.2},
+    {"id": "sfx-edge", "file": "whoosh.mp3", "at": "how-1+0.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DDOS PROTECTION", "lines": ["LET THE EDGE", "TAKE THE |FLOOD.|"], "emblem": "EDGE"}
+}

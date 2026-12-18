@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app lets people set a profile picture from any web address."},
+      {"id": "hook-2", "text": "Someone entered an address inside your cloud, and your server fetched its own secret keys."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Your server sits inside your network. It can reach places outsiders can't, and it went wherever it was told."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is server-side request forgery, SSRF:"},
+      {"id": "name-2", "text": "tricking your server into making a request for the attacker."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Allow only the sites you need. If it must fetch anything, check where the address really points, and refuse internal ones."},
+      {"id": "how-2", "text": "Don't follow redirects. And block internal addresses at the network too, so one missed check isn't enough."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a locked-down network blocked five of six inside paths. One still connected, so check every path."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Anywhere your server fetches an address a user gave it: images, webhooks, link previews."},
+      {"id": "where-2", "text": "And AI agents that browse: treat them as fetching for strangers."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "SSRF. Your server should only go where you allow."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fetch", "file": "whoosh-short.mp3", "at": "hook-2+1.6", "volume": 0.25},
+    {"id": "sfx-keys", "file": "error.mp3", "at": "hook-2+3.8", "volume": 0.2},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-1+4.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SSRF", "lines": ["ONLY WHERE", "YOU |ALLOW.|"], "emblem": "ALLOW"}
+}

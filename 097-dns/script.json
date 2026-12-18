@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You launched shop dot your app dot com, and tested it one minute before the record existed."},
+      {"id": "hook-2", "text": "For the next half hour, it said: not found. The record was there the whole time."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Lookups get remembered for a while, including does not exist. That early not found was cached for thirty minutes."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is DNS:"},
+      {"id": "name-2", "text": "the internet's phone book, turning names into addresses, with every answer cached for a set time."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Before changing a name, lower how long answers are remembered. Wait for the old setting to expire. Then make the change."},
+      {"id": "how-2", "text": "Moving a server works the same way: lower it first, or people keep reaching the old address."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, the new name failed for twenty-nine minutes after it existed. With the shorter setting first, it worked within a minute."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every launch, server move, or new address."},
+      {"id": "where-2", "text": "Plan DNS changes a day ahead, not a minute ahead."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "DNS. Every answer is remembered, so lower the timer before you change."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-nf", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-lower", "file": "click.mp3", "at": "how-1+1.6", "volume": 0.3},
+    {"id": "sfx-ok", "file": "pop.mp3", "at": "how-1+6.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DNS", "lines": ["LOWER THE TIMER", "|BEFORE| YOU CHANGE."], "emblem": "TTL"}
+}

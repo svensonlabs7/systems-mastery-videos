@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Checkout in your app takes eight seconds, and passes through four services along the way."},
+      {"id": "hook-2", "text": "Which one is slow? Each one's logs say it's fine."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every service logs on its own, with nothing tying one customer's checkout together across them."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is distributed tracing:"},
+      {"id": "name-2", "text": "give each request one ID at the front door, and pass it along to every service it touches."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Each step records its start and end with that ID. Put together, they draw a waterfall of the whole request."},
+      {"id": "how-2", "text": "Now the slow step is the long bar. If any service drops the ID, the trail breaks right there."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, one ID joined a run across our app and seven CI checks, and showed one step took over four-fifths of the time."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it once one request crosses several services or machines."},
+      {"id": "where-2", "text": "In a single app, put one request ID in every log line. That's tracing's simplest form."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Distributed tracing. One ID, carried everywhere, shows where the time went."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-slow", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.15},
+    {"id": "sfx-tag", "file": "click.mp3", "at": "name-2+1.6", "volume": 0.3},
+    {"id": "sfx-found", "file": "pop.mp3", "at": "how-2+1.4", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DISTRIBUTED TRACING", "lines": ["ONE ID,", "|EVERYWHERE.|"], "emblem": "ID"}
+}

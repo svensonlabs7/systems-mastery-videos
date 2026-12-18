@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your page gathers results from a hundred small services, each fast ninety-nine times in a hundred."},
+      {"id": "hook-2", "text": "Yet the page was slow most of the time."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The page waits for all hundred. With a hundred chances, at least one is usually slow, and the whole page waits for it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is tail latency:"},
+      {"id": "name-2", "text": "the rare slow requests, which become common when you wait on many at once."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "If an answer runs late, send a backup copy to another server, and take whichever answers first."},
+      {"id": "how-2", "text": "Only for requests that are safe to send twice, and cancel the loser so it doesn't waste work."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our simulation, backup copies cut the slowest responses from a second to under thirty milliseconds, for five percent more requests."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "It matters when one page depends on many services."},
+      {"id": "where-2", "text": "One app talking to one database? Fix the slow requests directly."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Tail latency. Wait on many, and the rare becomes the usual."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-slow", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.15},
+    {"id": "sfx-hedge", "file": "whoosh-short.mp3", "at": "how-1+3.0", "volume": 0.3},
+    {"id": "sfx-first", "file": "pop.mp3", "at": "how-1+4.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "TAIL LATENCY", "lines": ["THE RARE BECOMES", "THE |USUAL.|"], "emblem": "HEDGE"}
+}

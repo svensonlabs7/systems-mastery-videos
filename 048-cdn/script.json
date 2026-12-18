@@ -1,0 +1,30 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app's server is in Virginia, and your newest customers are in Sydney."},
+      {"id": "hook-2", "text": "Every image took them a long trip, and your one server answered the whole world."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every request crossed the ocean and back, even for the same logo, a million times."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a content delivery network, or CDN:"},
+      {"id": "name-2", "text": "copies of your files on servers near your users, all over the world."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Sydney's request stops at a nearby edge. It fetches from you once, then serves everyone nearby from its copy."},
+      {"id": "how-2", "text": "But mark private pages private, or one person's account page can be shown to the next visitor."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, for one popular file, the edges answered ninety-nine and a half percent of the requests."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one for files that are the same for everyone, especially for users far away."},
+      {"id": "where-2", "text": "Pages that differ per person: mark them private, so the edge passes them straight through."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "CDNs. Keep public copies close, and private pages private."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-hit", "file": "pop.mp3", "at": "how-1+4.0", "volume": 0.3},
+    {"id": "sfx-leak", "file": "error.mp3", "at": "how-2+3.4", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CDN", "lines": ["KEEP COPIES", "|CLOSE.|"], "emblem": "EDGE"}
+}

@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app grew into three parts: payments, profiles, and photos."},
+      {"id": "hook-2", "text": "Last night, someone downloaded every photo without logging in."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each part checks its visitors on its own: who are you, what did you send, how often."},
+      {"id": "cause-2", "text": "The newest part forgot the first check. One gap was all it took."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is an API gateway:"},
+      {"id": "name-2", "text": "one gate in front of every part, with one checklist."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Every request is checked once, and only then sent on to the right part."},
+      {"id": "how-2", "text": "The parts can't be reached any other way, so a new part gets every check on day one."}]},
+    {"id": "auth", "gap": 0.8, "phrases": [
+      {"id": "auth-1", "text": "The gate knows who you are. Each part still decides what you may touch."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a bad request was stopped at the gate, before the app did anything."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one once several parts need the same checks."},
+      {"id": "where-2", "text": "One small app whose framework already checks? That framework is your gateway."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "API gateways. One gate, one checklist, for every part of your app."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-leak", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-gap", "file": "glitch-3.mp3", "at": "cause-2+0.6", "volume": 0.2},
+    {"id": "sfx-open", "file": "pop.mp3", "at": "how-1+2.8", "volume": 0.35},
+    {"id": "sfx-stop", "file": "click.mp3", "at": "payoff-1+1.9", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+2.4", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "API GATEWAYS", "lines": ["ONE GATE,", "ONE |CHECKLIST.|"], "emblem": "GATE"}
+}

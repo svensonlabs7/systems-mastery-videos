@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your AI bill doubled this quarter."},
+      {"id": "hook-2", "text": "Someone suggested cutting the safety reviews, since they're expensive. But nobody knew what was actually expensive."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "You only saw one total. Not which step, which feature, or what you got for it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is cost optimization:"},
+      {"id": "name-2", "text": "the same results, for less."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "First, tag every cost with the step that caused it. Then measure cost per useful result, like per shipped feature."},
+      {"id": "how-2", "text": "Cut the work that produces nothing: a design review on a change with no design. Keep the work that prevents bigger bills."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, skipping the design review where nothing visual changed saved thirty-one percent of reviews, with no checks lost."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Start as soon as you get a bill you can't explain."},
+      {"id": "where-2", "text": "And set a spending cap, so a runaway loop can't empty your account."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Cost optimization. Know where every dollar goes, then cut what produces nothing."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-bill", "file": "error.mp3", "at": "hook-1+0.8", "volume": 0.2},
+    {"id": "sfx-tag", "file": "click.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-cut", "file": "whoosh-short.mp3", "at": "how-2+2.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "COST OPTIMIZATION", "lines": ["KNOW WHERE", "EVERY |DOLLAR| GOES."], "emblem": "$"}
+}

@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "To release safely, you start the new version beside the old one, and then switch traffic over."},
+      {"id": "hook-2", "text": "The moment the new copy started, it marked the old copy's running orders as crashed."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Both copies shared one database. The new one's startup cleanup assumed it was alone, so it treated live work as leftover from a crash."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is blue-green deployment:"},
+      {"id": "name-2", "text": "two copies, blue live, green waiting, and a switch that moves all traffic at once."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Test green while blue serves. Flip the switch. If anything looks wrong, flip it back: blue is still running."},
+      {"id": "how-2", "text": "Just make both copies safe side by side: no startup step that assumes it's alone, and let blue finish its work before it stops."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, with shared state, one order was marked crashed while it was still running. With that fixed, nothing collided."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when a rollback must take seconds, not a redeploy."},
+      {"id": "where-2", "text": "Database changes ship first, and must work with both versions."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Blue-green. Two copies, one switch, and a way back."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-start", "file": "pop.mp3", "at": "hook-2+0.3", "volume": 0.25},
+    {"id": "sfx-crashed", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-flip", "file": "click.mp3", "at": "how-1+2.6", "volume": 0.35},
+    {"id": "sfx-back", "file": "click.mp3", "at": "how-1+5.2", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "BLUE-GREEN", "lines": ["TWO COPIES,", "ONE |SWITCH.|"], "emblem": "FLIP"}
+}

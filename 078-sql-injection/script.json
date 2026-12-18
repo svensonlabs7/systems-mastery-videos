@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Someone typed a strange password into your login page: quote, or one equals one."},
+      {"id": "hook-2", "text": "And they were logged in, as your administrator."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Your app pasted the typed text straight into its database question. The text changed the question itself."},
+      {"id": "cause-2", "text": "Now it asked: is the password blank, or is one equal to one? Always yes."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is SQL injection:"},
+      {"id": "name-2", "text": "user input that rewrites your database query."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Send the question and the values separately, using parameters. The database never reads the input as instructions."},
+      {"id": "how-2", "text": "For parts that can't be parameters, like a sort column, only accept names from a fixed list."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the pasted query logged the attacker in. With parameters, it found no one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every query that includes anything a user typed."},
+      {"id": "where-2", "text": "Same rule for shell commands and anything else built from text: keep data out of the instructions."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "SQL injection. Never paste input into a query. Pass it as a value."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-type", "file": "key-press.mp3", "at": "hook-1+1.4", "volume": 0.3},
+    {"id": "sfx-in", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-split", "file": "pop.mp3", "at": "how-1+1.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SQL INJECTION", "lines": ["PASS IT AS", "A |VALUE.|"], "emblem": "?"}
+}

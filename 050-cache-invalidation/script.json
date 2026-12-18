@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You changed a product's price from ten dollars to twelve, and cleared the cached copy, just to be safe."},
+      {"id": "hook-2", "text": "An hour later, the site still showed ten."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "A visitor read the old price a moment before your change. Right after you cleared the cache, their request saved the old price back into it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is cache invalidation:"},
+      {"id": "name-2", "text": "making old copies stop being served once the real data changes."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "On a miss, the cache hands out a numbered ticket. Clearing the entry cancels every ticket."},
+      {"id": "how-2", "text": "So the late visitor's old price arrives with a cancelled ticket, and is refused. Keep an expiry time too, as a safety net."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without tickets, the cache kept ten while the database said twelve. With them, the next read got twelve."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it wherever cached data can change."},
+      {"id": "where-2", "text": "A file named by its own contents never changes, and never needs clearing."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Cache invalidation. Clearing isn't enough. Refuse the late, stale refill."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-clear", "file": "click.mp3", "at": "hook-1+2.6", "volume": 0.3},
+    {"id": "sfx-stale", "file": "error.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-void", "file": "click.mp3", "at": "how-2+1.4", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CACHE INVALIDATION", "lines": ["REFUSE THE", "LATE |REFILL.|"], "emblem": "VOID"}
+}

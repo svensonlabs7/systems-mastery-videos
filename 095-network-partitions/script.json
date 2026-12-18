@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app asked a partner service to create a shipment. No answer came back."},
+      {"id": "hook-2", "text": "So it marked the order failed. But the shipment existed, and the parcel shipped anyway."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The network split for a moment. The request got through, and the reply was lost."},
+      {"id": "cause-2", "text": "Silence can mean never arrived, or done but the answer lost. They look the same."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a network partition:"},
+      {"id": "name-2", "text": "two parts of a system both running, but unable to reach each other."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "When a change gets no answer, don't assume it failed. Ask: does a shipment for this order exist?"},
+      {"id": "how-2", "text": "Retry only if it doesn't. And always put a time limit on waiting, so silence ends."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a blind retry got: already exists. Looking it up found the real one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every call across a network, especially ones that create or charge something."},
+      {"id": "where-2", "text": "Short outages are routine. Plan for them."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Network partitions. Silence isn't failure. Check before you retry."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-cut", "file": "glitch-3.mp3", "at": "hook-1+2.6", "volume": 0.2},
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-look", "file": "ping.mp3", "at": "how-1+3.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "NETWORK PARTITIONS", "lines": ["SILENCE ISN'T", "|FAILURE.|"], "emblem": "?"}
+}

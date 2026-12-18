@@ -1,0 +1,30 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Every time you shipped an update, you restarted your app."},
+      {"id": "hook-2", "text": "And for those seconds, every visitor got an error."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Stopping everything, then starting everything, leaves a gap where nothing is running."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a rolling deployment:"},
+      {"id": "name-2", "text": "replace your servers one at a time, while the rest keep serving."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Take one out of rotation, and let it finish what it's doing. Replace it."},
+      {"id": "how-2", "text": "Then the key step: send it traffic only once it says it's ready. Started isn't ready. Then move to the next one."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a restart failed forty-four requests. Rolling without the ready check still failed twenty-two. With it, none."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it whenever you run two or more copies."},
+      {"id": "where-2", "text": "Just make sure old and new versions can run side by side for a few minutes."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Rolling deployments. One at a time, and only when it's ready."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-down", "file": "glitch-3.mp3", "at": "hook-2+0.2", "volume": 0.2},
+    {"id": "sfx-ready", "file": "pop.mp3", "at": "how-2+2.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ROLLING DEPLOYMENTS", "lines": ["ONE AT A TIME,", "WHEN |READY.|"], "emblem": "READY"}
+}

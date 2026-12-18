@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Say you think of a feature at midnight, and just... ask for it."},
+      {"id": "hook-2", "text": "By morning, it's built, tested, and waiting for a thumbs up."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Normally a whole team has to notice the ask, write the code, test it, and check each other's work."},
+      {"id": "cause-2", "text": "Someone has to babysit every single step."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This factory does all four of those steps itself,"},
+      {"id": "name-2", "text": "end to end, with no human writing the code."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "A request comes in through Intake, which checks it's really allowed to ask."},
+      {"id": "how-2", "text": "Build is one AI coder, locked in a sandbox, who writes the smallest change that works."},
+      {"id": "how-3", "text": "QA is four separate judges who all have to agree before anything ships."}]},
+    {"id": "caveat", "gap": 0.8, "phrases": [
+      {"id": "caveat-1", "text": "Not even the AI can skip a station, or push straight to the real app."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "Every change walks the same four stations, in the same order, every time."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Next up: we open each station, one at a time."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "The Factory. One request in, one inspected PR out."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-type", "file": "key-press.mp3", "at": "hook-1+1.0", "volume": 0.25},
+    {"id": "sfx-ready", "file": "chime.mp3", "at": "hook-2+1.0", "volume": 0.3},
+    {"id": "sfx-whoosh1", "file": "whoosh-short.mp3", "at": "how-1+0.1", "volume": 0.25},
+    {"id": "sfx-whoosh2", "file": "whoosh-short.mp3", "at": "how-2+0.1", "volume": 0.25},
+    {"id": "sfx-whoosh3", "file": "whoosh-short.mp3", "at": "how-3+0.1", "volume": 0.25},
+    {"id": "sfx-pop", "file": "pop.mp3", "at": "payoff-1+0.3", "volume": 0.3}
+  ],
+  "closing": {"kicker": "THE FACTORY", "lines": ["ONE REQUEST IN,", "ONE |PR| OUT."], "emblem": "4 STEPS"}
+}

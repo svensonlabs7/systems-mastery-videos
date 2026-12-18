@@ -1,0 +1,37 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "On Friday, you started three copies of your app."},
+      {"id": "hook-2", "text": "By Monday, all three had crashed, one by one, and nobody noticed."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "You started them once. Nothing was watching to start them again."},
+      {"id": "cause-2", "text": "So every crash was permanent, until a customer told you."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "Kubernetes fixes this with one idea:"},
+      {"id": "name-2", "text": "you write down what you want, and a manager keeps making it true."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "You write: three copies. The manager counts, again and again."},
+      {"id": "how-2", "text": "When one crashes, it sees two, not three, and starts a new one."}]},
+    {"id": "scale", "gap": 0.8, "phrases": [
+      {"id": "scale-1", "text": "Change the note to five, and it starts two more. No one adds them by hand."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, with random crashes, the manager held three running. The one-time start fell to zero."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "It earns its keep with many apps across many machines."},
+      {"id": "where-2", "text": "For one app on one server, a simple restart setting does the same job."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Kubernetes. Write down what you want, and let a loop keep it true."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-crash1", "file": "glitch-3.mp3", "at": "hook-2+0.3", "volume": 0.15},
+    {"id": "sfx-crash2", "file": "glitch-3.mp3", "at": "hook-2+1.0", "volume": 0.15},
+    {"id": "sfx-crash3", "file": "glitch-3.mp3", "at": "hook-2+1.7", "volume": 0.15},
+    {"id": "sfx-crash", "file": "glitch-3.mp3", "at": "how-2+0.3", "volume": 0.2},
+    {"id": "sfx-heal", "file": "pop.mp3", "at": "how-2+2.4", "volume": 0.35},
+    {"id": "sfx-scale", "file": "pop.mp3", "at": "scale-1+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "KUBERNETES", "lines": ["WRITE WHAT", "YOU |WANT.|"], "emblem": "LOOP"}
+}

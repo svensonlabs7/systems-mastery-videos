@@ -1,0 +1,30 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app grew, so you ran two copies of it instead of one."},
+      {"id": "hook-2", "text": "That night, someone tried thirty wrong passwords, and the alarm that fires at twenty stayed silent."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each copy kept its own count in memory. Each saw fifteen, so neither reached twenty."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is horizontal scaling:"},
+      {"id": "name-2", "text": "more copies side by side, instead of one bigger machine."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "It only works if the copies keep nothing private. Put counts, sessions and files in one shared store."},
+      {"id": "how-2", "text": "And watch for one shared bottleneck: if every copy waits on the same lock, more copies can make things slower."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the shared count saw all thirty, and the alarm fired. And a shared lock peaked at two copies, then slowed down."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Scale out when one machine isn't enough, or can't be allowed to go down."},
+      {"id": "where-2", "text": "Until then, one copy, or a bigger machine, is simpler."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Horizontal scaling. More copies, nothing private."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-silent", "file": "error.mp3", "at": "hook-2+5.0", "volume": 0.15},
+    {"id": "sfx-alarm", "file": "notification.mp3", "at": "how-1+4.6", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "HORIZONTAL SCALING", "lines": ["MORE COPIES,", "NOTHING |PRIVATE.|"], "emblem": "SHARE"}
+}

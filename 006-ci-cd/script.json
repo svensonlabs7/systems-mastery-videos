@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Two changes to your app. Both passed every test."},
+      {"id": "hook-2", "text": "You merged them both, and the app broke."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each change was tested on its own copy of yesterday's app."},
+      {"id": "cause-2", "text": "One renamed a step. The other still used the old name. Nobody tested them together."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is continuous integration, done right:"},
+      {"id": "name-2", "text": "test exactly what will land, before it lands."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Each change rides through the tests on top of today's app, with the other change already in."},
+      {"id": "how-2", "text": "And the tests use the same pinned versions as your live app, so green means the same thing everywhere."}]},
+    {"id": "deploy", "gap": 0.8, "phrases": [
+      {"id": "deploy-1", "text": "Then continuous delivery: every green change ships the same way, by script, not by memory."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the broken pair was caught before merge, and the app stayed green."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every shared app needs a test run on each change, required before merge."},
+      {"id": "where-2", "text": "Merge queues and staged rollouts can wait until many changes land each day."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "CI and CD. Test what will land, then ship it the same way every time."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-break", "file": "error.mp3", "at": "hook-2+1.6", "volume": 0.2},
+    {"id": "sfx-pass", "file": "pop.mp3", "at": "how-1+2.5", "volume": 0.3},
+    {"id": "sfx-fail", "file": "glitch-3.mp3", "at": "how-1+7.0", "volume": 0.2},
+    {"id": "sfx-ship", "file": "chime.mp3", "at": "deploy-1+4.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "pop.mp3", "at": "payoff-1+0.5", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CI / CD", "lines": ["TEST WHAT", "WILL |LAND.|"], "emblem": "GREEN"}
+}

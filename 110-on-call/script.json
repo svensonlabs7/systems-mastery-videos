@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your on-call phone buzzed nine times last night. Eight were nothing."},
+      {"id": "hook-2", "text": "The ninth was a real outage, and it took half an hour to get a response."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "After enough false alarms, the person on call stops trusting the phone. The real one gets the same tired glance."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is on-call:"},
+      {"id": "name-2", "text": "someone responsible, right now, for answering when production breaks."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Page only for things a human must fix now, things users feel. Everything else goes to a ticket or a dashboard."},
+      {"id": "how-2", "text": "If nobody acknowledges, escalate to a backup. And give whoever's paged a runbook, and permission to act."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, noisy paging meant nine pages a shift and a twenty-nine minute response. Tuned, under one page, and two minutes."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Any app that needs someone to respond outside working hours."},
+      {"id": "where-2", "text": "Review every page afterwards: if it wasn't worth waking up for, fix the alert."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "On-call. Fewer, truer pages, and a clear way to act."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-b1", "file": "notification.mp3", "at": "hook-1+0.8", "volume": 0.18},
+    {"id": "sfx-b2", "file": "notification.mp3", "at": "hook-1+1.6", "volume": 0.18},
+    {"id": "sfx-b3", "file": "notification.mp3", "at": "hook-1+2.4", "volume": 0.18},
+    {"id": "sfx-real", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-esc", "file": "notification.mp3", "at": "how-2+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ON-CALL", "lines": ["FEWER, TRUER", "|PAGES.|"], "emblem": "PAGE"}
+}

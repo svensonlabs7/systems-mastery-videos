@@ -1,0 +1,30 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app streams live match updates to fans."},
+      {"id": "hook-2", "text": "After a short network blip, their screens were missing a goal."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The stream dropped for a moment. The app reconnected, but whatever was sent while it was gone was lost."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is server-sent events:"},
+      {"id": "name-2", "text": "one open line where the server keeps sending updates, one way."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give every update a number. When the line drops, the browser reconnects and says the last number it saw."},
+      {"id": "how-2", "text": "The server resends everything after that. And a quiet keep-alive every fifteen seconds stops proxies cutting an idle line."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, through three drops, the plain stream missed two updates. With numbers, it missed none."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when only the server talks: live logs, progress, notifications."},
+      {"id": "where-2", "text": "Both sides talking? Use WebSockets."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Server-sent events. Number every update, and pick up where you left off."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-drop", "file": "glitch-3.mp3", "at": "hook-2+0.3", "volume": 0.2},
+    {"id": "sfx-resume", "file": "pop.mp3", "at": "how-1+4.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SERVER-SENT EVENTS", "lines": ["NUMBER EVERY", "|UPDATE.|"], "emblem": "#"}
+}

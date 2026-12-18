@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your phone buzzed every time a single job failed. Eighteen times in two weeks, and none of them mattered."},
+      {"id": "hook-2", "text": "So you muted it. Then the app stopped completely, and nothing buzzed at all."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Normal failures paged you constantly. And a dead app fails nothing, so a rule that waits for failures never fires."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are alerts:"},
+      {"id": "name-2", "text": "monitoring that interrupts a person. So every one must be urgent and real."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Page on what users feel, with a rule that ignores the odd blip: three failures in a row."},
+      {"id": "how-2", "text": "And add a silence rule: no heartbeat for five minutes? Page. That's the one that catches a dead app."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our simulation, paging every failure meant eighteen false alarms. The better rules: zero, and the dead app was caught in five minutes."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app someone depends on needs at least these two alerts."},
+      {"id": "where-2", "text": "Anything that isn't urgent goes on a dashboard, not your phone."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Alerts. Page only when it's real, and when it goes silent."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-buzz1", "file": "notification.mp3", "at": "hook-1+0.8", "volume": 0.2},
+    {"id": "sfx-buzz2", "file": "notification.mp3", "at": "hook-1+2.0", "volume": 0.2},
+    {"id": "sfx-mute", "file": "click.mp3", "at": "hook-2+0.6", "volume": 0.3},
+    {"id": "sfx-dead", "file": "glitch-3.mp3", "at": "hook-2+2.2", "volume": 0.2},
+    {"id": "sfx-silence", "file": "notification.mp3", "at": "how-2+4.6", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ALERTS", "lines": ["PAGE ONLY", "WHEN |REAL.|"], "emblem": "PAGE"}
+}

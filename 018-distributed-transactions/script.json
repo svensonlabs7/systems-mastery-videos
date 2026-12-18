@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A customer moved a hundred dollars from savings to checking in your app."},
+      {"id": "hook-2", "text": "Savings went down. Checking never went up. A hundred dollars vanished."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The two accounts lived in two separate databases, saved one after the other."},
+      {"id": "cause-2", "text": "And the app crashed between the two saves."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "Keeping them in step is a distributed transaction."},
+      {"id": "name-2", "text": "The classic way is a vote: everyone gets ready, then a coordinator says commit."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "But if the coordinator dies after get ready, everyone waits, locked, until someone decides."},
+      {"id": "how-2", "text": "The simpler fix: keep data that must change together in one database, where one save covers both."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, two separate saves lost a hundred dollars in a crash. One save across both kept every dollar."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "If two things must always change together, put them in one place."},
+      {"id": "where-2", "text": "Across separate services, use a chain of steps that each have an undo. That's next."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Distributed transactions. Keep what changes together, together."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-crash", "file": "glitch-3.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-commit", "file": "pop.mp3", "at": "name-2+3.6", "volume": 0.3},
+    {"id": "sfx-dead", "file": "error.mp3", "at": "how-1+2.2", "volume": 0.2},
+    {"id": "sfx-one", "file": "pop.mp3", "at": "how-2+3.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DISTRIBUTED TRANSACTIONS", "lines": ["KEEP IT", "|TOGETHER.|"], "emblem": "ONE"}
+}

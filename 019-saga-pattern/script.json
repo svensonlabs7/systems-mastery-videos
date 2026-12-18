@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your travel app books a trip in three steps: the flight, the hotel, then the card."},
+      {"id": "hook-2", "text": "The card was declined, and the customer was left holding a flight and a hotel room."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each step saved on its own, with no way to take it back."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a saga:"},
+      {"id": "name-2", "text": "a chain of steps where every step comes with its own undo."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "If a later step fails, run the undos backwards: release the hotel, then cancel the flight."},
+      {"id": "how-2", "text": "Write each finished step in a log, so after a crash, you still know what to undo."}]},
+    {"id": "pending", "gap": 0.8, "phrases": [
+      {"id": "pending-1", "text": "And mark the trip pending until the end, so nobody sends a confirmation too early."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a crash after two steps orphaned two bookings without the log. With it, nothing was left behind."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one when a task spans services that can't share one save."},
+      {"id": "where-2", "text": "All your data in one database? Just use one save."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Sagas. Every step gets an undo, and a log remembers how far you got."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-ok1", "file": "pop.mp3", "at": "hook-1+1.2", "volume": 0.25},
+    {"id": "sfx-ok2", "file": "pop.mp3", "at": "hook-1+2.4", "volume": 0.25},
+    {"id": "sfx-declined", "file": "error.mp3", "at": "hook-2+0.3", "volume": 0.2},
+    {"id": "sfx-undo1", "file": "click.mp3", "at": "how-1+2.2", "volume": 0.3},
+    {"id": "sfx-undo2", "file": "click.mp3", "at": "how-1+3.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SAGAS", "lines": ["EVERY STEP", "GETS AN |UNDO.|"], "emblem": "UNDO"}
+}

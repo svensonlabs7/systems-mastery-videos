@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "On Saturday morning, your order queue stopped moving."},
+      {"id": "hook-2", "text": "One broken order failed, went back to the front of the line, and failed again. Forever."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every order behind it waited, while the worker spent two hundred tries on one that could never work."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a dead letter queue:"},
+      {"id": "name-2", "text": "after three failed tries, an order is set aside, and the line keeps moving."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Setting it aside sends an alert, so a person sees it right away."},
+      {"id": "how-2", "text": "Once the bug is fixed, send it back through, and it goes through normally."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without it, two of nineteen good orders got through. With it, all nineteen did."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it for any background work that retries on its own."},
+      {"id": "where-2", "text": "Where order matters, like edits that build on each other, stop and wait instead."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Dead letter queues. Three strikes, set it aside, and tell someone."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+0.4", "volume": 0.15},
+    {"id": "sfx-aside", "file": "whoosh-short.mp3", "at": "name-2+2.8", "volume": 0.3},
+    {"id": "sfx-alert", "file": "notification.mp3", "at": "how-1+0.3", "volume": 0.3},
+    {"id": "sfx-redrive", "file": "pop.mp3", "at": "how-2+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DEAD LETTER QUEUES", "lines": ["THREE STRIKES,", "SET IT |ASIDE.|"], "emblem": "ASIDE"}
+}

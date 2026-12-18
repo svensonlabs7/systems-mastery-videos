@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Every week, the same argument: ship new features, or fix what's flaky?"},
+      {"id": "hook-2", "text": "Features always won, and the app got a little less reliable each time."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "There was no shared number for how much failure was okay, so every decision was an opinion."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is an error budget:"},
+      {"id": "name-2", "text": "the amount of failure your target allows. Aim for eighty percent, and twenty percent is yours to spend."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Every miss spends some of it. While budget is left, ship freely."},
+      {"id": "how-2", "text": "Agree the rules before it runs out: budget gone, features pause and fixes come first. And any one cause eating a fifth of it gets fixed first."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, eight runs at an eighty percent target allowed one and a half misses. There were three, almost double the budget, so features paused."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it once you have a target and enough traffic to measure it."},
+      {"id": "where-2", "text": "It's not a punishment. It's a rule you agreed to before anything broke."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Error budgets. Spend failure on purpose, and let the number settle the argument."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-spend1", "file": "click.mp3", "at": "how-1+0.8", "volume": 0.3},
+    {"id": "sfx-spend2", "file": "click.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-empty", "file": "error.mp3", "at": "how-2+1.6", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ERROR BUDGETS", "lines": ["LET THE NUMBER", "|DECIDE.|"], "emblem": "20%"}
+}

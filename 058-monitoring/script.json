@@ -1,0 +1,34 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app went down on a Saturday morning."},
+      {"id": "hook-2", "text": "You found out four hours later, when a customer emailed you."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "You had a dashboard, but it only helps when someone looks. And your outside check stayed green, because the login page in front answered it, not your app."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is monitoring:"},
+      {"id": "name-2", "text": "something other than your app, watching your app, all the time."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Check from outside, like a customer would, and make sure the check reaches your actual app, not just the door in front."},
+      {"id": "how-2", "text": "Watch from inside too, so you know why. And when something breaks, it should page a person, not wait on a dashboard."}]},
+    {"id": "test", "gap": 0.8, "phrases": [
+      {"id": "test-1", "text": "Then break it on purpose once, to make sure the alert really fires."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the outside check got the exact same answer from a real page and a made-up one. It was never reaching the app at all."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app that someone relies on needs it."},
+      {"id": "where-2", "text": "Start with one outside check and one alert to your phone."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Monitoring. Something should notice before your customers do."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-down", "file": "glitch-3.mp3", "at": "hook-1+1.0", "volume": 0.2},
+    {"id": "sfx-email", "file": "notification.mp3", "at": "hook-2+2.2", "volume": 0.3},
+    {"id": "sfx-page", "file": "notification.mp3", "at": "how-2+5.0", "volume": 0.35},
+    {"id": "sfx-test", "file": "ping.mp3", "at": "test-1+1.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "MONITORING", "lines": ["NOTICE BEFORE", "|CUSTOMERS DO.|"], "emblem": "WATCH"}
+}

@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Checkout went down in March. Then again in May. Then again in July. The same way."},
+      {"id": "hook-2", "text": "Each time, the review said: someone made a mistake. Be more careful."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Blaming a person changes nothing about the system that let the mistake happen. And people start hiding what really went wrong."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a postmortem:"},
+      {"id": "name-2", "text": "a written look back at an incident, to make sure it can't happen again."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Keep it blameless: ask what let it happen, and why nothing caught it, not who did it."},
+      {"id": "how-2", "text": "Then write fixes, each with an owner and a date, and track them until they're done. That's what stops the repeat."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, eight hidden faults caused forty incidents with no fixes. With blameless reviews and finished fixes, eight, each one only once."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Write one after every incident that hurt users."},
+      {"id": "where-2", "text": "Share it, so the whole team learns from it."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Postmortems. Blame the system, not the person, and finish the fixes."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-1", "file": "error.mp3", "at": "hook-1+0.6", "volume": 0.15},
+    {"id": "sfx-2", "file": "error.mp3", "at": "hook-1+2.0", "volume": 0.15},
+    {"id": "sfx-3", "file": "error.mp3", "at": "hook-1+3.4", "volume": 0.15},
+    {"id": "sfx-done", "file": "pop.mp3", "at": "how-2+4.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "POSTMORTEMS", "lines": ["BLAME THE SYSTEM,", "FINISH THE |FIXES.|"], "emblem": "LEARN"}
+}

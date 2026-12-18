@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app saves orders to a database that hiccups now and then."},
+      {"id": "hook-2", "text": "One order in five was lost, just because of a brief blip."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The app tried once. If that one try hit a blip, the order failed."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a retry:"},
+      {"id": "name-2", "text": "when a call fails for a moment, try it again."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Up to three tries, and only for blips: a busy server, a dropped connection."},
+      {"id": "how-2", "text": "A refusal, like bad input, fails the same way every time. Never retry it."}]},
+    {"id": "layer", "gap": 0.8, "phrases": [
+      {"id": "layer-1", "text": "And retry in one place only. Three layers, each trying three times, hit a dead database twenty-seven times."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, three tries lifted saved orders from eighty percent to over ninety-nine."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it for calls across a network that are safe to run twice."},
+      {"id": "where-2", "text": "A charge or an email that must not happen twice? Make it safe to repeat first."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Retries. Try again for blips, never for refusals, and only a few times."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-lost", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.15},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-2+1.2", "volume": 0.3},
+    {"id": "sfx-27", "file": "glitch-3.mp3", "at": "layer-1+4.6", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+1.4", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "RETRIES", "lines": ["BLIPS, YES.", "REFUSALS, |NO.|"], "emblem": "×3"}
+}

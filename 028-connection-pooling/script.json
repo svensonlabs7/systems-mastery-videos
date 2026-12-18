@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Every page in your app talks to the database."},
+      {"id": "hook-2", "text": "And every time, it opened a brand new connection, and the page paid for it."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Opening one takes several round trips: say hello, agree on encryption, log in. Then it's thrown away."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a connection pool:"},
+      {"id": "name-2", "text": "a few connections opened once, and lent to each request in turn."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "A request borrows one, uses it, and gives it back. No handshake."},
+      {"id": "how-2", "text": "Keep the pool small. More connections than the database can serve only makes everyone slower."}]},
+    {"id": "leak", "gap": 0.8, "phrases": [
+      {"id": "leak-1", "text": "And always give it back. In our test, five that were never returned left the next request waiting, then failing."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "Pooled, a request took twenty-three milliseconds instead of eighty-six."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one for repeated calls to the same server: a database, an outside API."},
+      {"id": "where-2", "text": "Most libraries pool for you, if you reuse one client instead of making a new one each time."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Connection pooling. Borrow, use, give back."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-borrow", "file": "click.mp3", "at": "how-1+0.6", "volume": 0.3},
+    {"id": "sfx-fail", "file": "error.mp3", "at": "leak-1+5.2", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CONNECTION POOLING", "lines": ["BORROW, USE,", "GIVE |BACK.|"], "emblem": "POOL"}
+}

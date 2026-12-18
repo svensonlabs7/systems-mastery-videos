@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app lets friends send money to each other."},
+      {"id": "hook-2", "text": "Ana sent Ben ten dollars at the same moment Ben sent Ana five. Both transfers froze, and never finished."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Ana's transfer locked her account, then waited for Ben's. Ben's locked his, then waited for Ana's."},
+      {"id": "cause-2", "text": "Each held what the other needed, and neither would let go."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a deadlock:"},
+      {"id": "name-2", "text": "a circle of waiting, where nobody can move first."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Break the circle: always lock accounts in the same order, lowest number first."},
+      {"id": "how-2", "text": "Now the second transfer waits a moment, then goes. And give every wait a timeout, so a mistake becomes an error, not a freeze."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, opposite orders froze both workers. The same order finished both."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Watch for it whenever one task takes more than one lock."},
+      {"id": "where-2", "text": "One lock at a time? No circle, no deadlock."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Deadlocks. Same order, every time, and never wait forever."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-lock1", "file": "click.mp3", "at": "hook-2+0.8", "volume": 0.3},
+    {"id": "sfx-lock2", "file": "click.mp3", "at": "hook-2+1.0", "volume": 0.3},
+    {"id": "sfx-freeze", "file": "error.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-go", "file": "pop.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DEADLOCKS", "lines": ["SAME ORDER,", "EVERY |TIME.|"], "emblem": "ORDER"}
+}

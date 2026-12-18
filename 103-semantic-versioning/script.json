@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app worked on your laptop for months."},
+      {"id": "hook-2", "text": "Then a fresh install on a new server, and it wouldn't even start."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "One library had jumped from version zero point forty-seven to one point nine. The new version removed a setting your app used."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is semantic versioning:"},
+      {"id": "name-2", "text": "three numbers, major, minor and patch, that promise how risky an upgrade is."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Patch: fixes only. Minor: new features, nothing broken. Major: something will break. And before version one, anything can change."},
+      {"id": "how-2", "text": "So allow automatic patch and minor updates, never majors, and keep a lock file, so every install gets exactly what you tested."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the old version accepted the app's startup setting. The new major version refused it outright."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every dependency your app installs."},
+      {"id": "where-2", "text": "And update on purpose, on a schedule, with your tests running."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Semantic versioning. Trust the numbers, but lock what you tested."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-jump", "file": "glitch-3.mp3", "at": "cause-1+2.6", "volume": 0.2},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "how-2+4.4", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SEMANTIC VERSIONING", "lines": ["LOCK WHAT", "YOU |TESTED.|"], "emblem": "1.2.3"}
+}

@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You run three copies of your app, and each one sends the daily newsletter."},
+      {"id": "hook-2", "text": "So every customer got it three times."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Some jobs must be done by exactly one copy at a time."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is leader election:"},
+      {"id": "name-2", "text": "the copies agree on one leader to do that work. If it goes quiet, the others pick a new one."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "If they all ask for votes at the same moment, the votes split, again and again. So each waits a random moment first, and one asks before the others."},
+      {"id": "how-2", "text": "And a leader checks it's still the leader right before it acts, so an old one that wakes up late can't double the work."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, with identical waits, no leader was chosen in a thousand tries. With random waits, every time."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when you run several copies, and exactly one must do a job."},
+      {"id": "where-2", "text": "Only one copy? It's already the leader."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Leader election. One leader at a time, and a fair, quick handover."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-triple", "file": "notification.mp3", "at": "hook-2+0.2", "volume": 0.25},
+    {"id": "sfx-crown", "file": "pop.mp3", "at": "name-2+0.6", "volume": 0.3},
+    {"id": "sfx-split", "file": "error.mp3", "at": "how-1+2.2", "volume": 0.15},
+    {"id": "sfx-new", "file": "pop.mp3", "at": "how-1+7.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "LEADER ELECTION", "lines": ["ONE AT", "A |TIME.|"], "emblem": "LEAD"}
+}

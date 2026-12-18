@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your orders outgrew one database, so you split them across four machines."},
+      {"id": "hook-2", "text": "But one machine was still on fire, while the other three sat idle."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "You split by date. Every new order has today's date, so every new order landed on the same machine."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is sharding:"},
+      {"id": "name-2", "text": "splitting data across machines by a key, so each one holds and handles only its share."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Choose the key carefully. Mix it through a hash, and new orders spread evenly across all four."},
+      {"id": "how-2", "text": "And put the key in your searches, or every search has to ask every machine."}]},
+    {"id": "grow", "gap": 0.8, "phrases": [
+      {"id": "grow-1", "text": "Plan for growth: with simple division, a fifth machine moves eighty percent of the data. A hash ring moves only twenty."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, ten thousand new orders all hit one machine when split by date. Hashed, each got about a quarter."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Shard only when one database truly can't keep up, after bigger machines, replicas and caching."},
+      {"id": "where-2", "text": "It's a one-way door, and most apps never need it."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Sharding. Split by a key that spreads the load."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-hot", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-spread", "file": "whoosh-short.mp3", "at": "how-1+1.0", "volume": 0.25},
+    {"id": "sfx-ring", "file": "pop.mp3", "at": "grow-1+4.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SHARDING", "lines": ["SPLIT BY A KEY", "THAT |SPREADS.|"], "emblem": "KEY"}
+}

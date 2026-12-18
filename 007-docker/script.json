@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app runs perfectly on your laptop."},
+      {"id": "hook-2", "text": "On the server, it crashes on the very first page."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The server had a different version of one ingredient your app depends on."},
+      {"id": "cause-2", "text": "Your app never ran on its own. It ran with whatever each machine happened to have."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a container, built with Docker:"},
+      {"id": "name-2", "text": "a sealed box with your app and every exact ingredient inside."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The same box runs on your laptop, in the tests, and on the server."},
+      {"id": "how-2", "text": "It's built in layers, and unchanged layers are reused, so put the slow ingredients first and your code last."}]},
+    {"id": "data", "gap": 0.8, "phrases": [
+      {"id": "data-1", "text": "One rule: a box forgets everything when it's replaced, so keep your data outside it."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a small code change rebuilt in a tenth of a second, instead of two point three."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it once your app runs on more than one machine."},
+      {"id": "where-2", "text": "A tiny script that only ever runs in one place doesn't need a box."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Docker. One sealed box, the same everywhere."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-crash", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-seal", "file": "pop.mp3", "at": "name-2+1.6", "volume": 0.3},
+    {"id": "sfx-ship", "file": "whoosh-short.mp3", "at": "how-1+0.3", "volume": 0.25},
+    {"id": "sfx-rebuild", "file": "click.mp3", "at": "how-2+3.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DOCKER", "lines": ["SAME BOX,", "|EVERYWHERE.|"], "emblem": "BOX"}
+}

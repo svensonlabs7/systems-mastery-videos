@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You renamed a column in your database, from task to prompt, as part of a release."},
+      {"id": "hook-2", "text": "For the next few minutes, every save failed, and so did the rollback."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The old version of your app was still running, still writing to task. And task no longer existed."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a database migration:"},
+      {"id": "name-2", "text": "a planned change to the shape of your stored data."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Do it in three steps. Expand: add prompt next to task. Write both, and copy old rows over in small batches."},
+      {"id": "how-2", "text": "Move the readers to prompt. Contract: remove task only once no running version uses it. Every step works with old and new code."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a one-step rename broke the old code. And copying in small batches let all the app's writes through, instead of four failing."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it for any change to data that's already stored, especially with more than one version running."},
+      {"id": "where-2", "text": "Test it on a copy of real data first."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Migrations. Expand, migrate, then contract."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-rename", "file": "click.mp3", "at": "hook-1+2.6", "volume": 0.3},
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-expand", "file": "pop.mp3", "at": "how-1+1.6", "volume": 0.3},
+    {"id": "sfx-contract", "file": "whoosh-short.mp3", "at": "how-2+3.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DATABASE MIGRATIONS", "lines": ["EXPAND, MIGRATE,", "|CONTRACT.|"], "emblem": "STEPS"}
+}

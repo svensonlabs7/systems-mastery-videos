@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Every five minutes, your app runs a job that adds up loyalty points."},
+      {"id": "hook-2", "text": "One busy day, customers lost points, and the totals stopped making sense."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The job took twelve minutes, so the next copy started before the last one finished."},
+      {"id": "cause-2", "text": "Three copies at once wrote over each other's work."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are cron jobs:"},
+      {"id": "name-2", "text": "work your app runs on a schedule, instead of when someone asks."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give the job a lock. If the last run is still going, skip this one."},
+      {"id": "how-2", "text": "Schedule in UTC, so daylight saving can't skip or double a run. And alert when a job didn't run, not only when it failed."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without the lock, five of eight updates were lost. With it, none."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use a schedule for work with no natural trigger: cleanups, reports, renewals."},
+      {"id": "where-2", "text": "If an event already marks the moment, do the work then instead."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Cron jobs. One run at a time, in UTC, and know when one didn't happen."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-clash", "file": "glitch-3.mp3", "at": "cause-2+0.4", "volume": 0.2},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "how-1+0.8", "volume": 0.3},
+    {"id": "sfx-alert", "file": "notification.mp3", "at": "how-2+5.0", "volume": 0.25},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CRON JOBS", "lines": ["ONE RUN", "AT A |TIME.|"], "emblem": "LOCK"}
+}

@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your payment provider went down for a minute, and fifty copies of your app retried."},
+      {"id": "hook-2", "text": "When it came back up, it fell over again. And again."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every copy retried at the same instant, and each wave knocked it back down."},
+      {"id": "cause-2", "text": "Waiting longer didn't help: they all waited the same amount, and arrived together."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is exponential backoff, with jitter:"},
+      {"id": "name-2", "text": "wait twice as long after each failure, up to a limit, plus a random extra."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The doubling gives the service room to recover."},
+      {"id": "how-2", "text": "The randomness spreads everyone out, so they stop arriving in waves."}]},
+    {"id": "told", "gap": 0.8, "phrases": [
+      {"id": "told-1", "text": "And if the service says, come back in sixty seconds, do exactly that."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, fifty clients without jitter never finished. With it, all fifty finished in a third of a second."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it whenever many clients might retry the same service at once."},
+      {"id": "where-2", "text": "One caller with one quick retry? A short fixed wait is fine."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Exponential backoff. Wait longer each time, and never all at once."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-wave1", "file": "glitch-3.mp3", "at": "hook-2+0.5", "volume": 0.15},
+    {"id": "sfx-wave2", "file": "glitch-3.mp3", "at": "cause-2+1.0", "volume": 0.15},
+    {"id": "sfx-spread", "file": "whoosh-short.mp3", "at": "how-2+0.4", "volume": 0.25},
+    {"id": "sfx-told", "file": "ping.mp3", "at": "told-1+0.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+3.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "EXPONENTIAL BACKOFF", "lines": ["WAIT LONGER,", "NOT |TOGETHER.|"], "emblem": "×2"}
+}

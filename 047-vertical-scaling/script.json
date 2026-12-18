@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your monthly report took too long, so you moved your app to a machine with four times the cores."},
+      {"id": "hook-2", "text": "It got a little faster. Nowhere near four times."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Part of the work runs one step after another, and extra cores can't speed that part up."},
+      {"id": "cause-2", "text": "And your app ran in a container still limited to two cores, so it never saw the rest."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is vertical scaling:"},
+      {"id": "name-2", "text": "a bigger machine, with nothing else changed. Usually the simplest first move."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "First find the real bottleneck: processor, memory, disk, or just waiting on something else?"},
+      {"id": "how-2", "text": "Then scale that, and make sure your app can see it: raise the container's limit, and the number of workers."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, eight workers were only two point four times faster. Inside a two-core container, more workers did nothing."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Scale up first. It's simple, and often enough."},
+      {"id": "where-2", "text": "When the biggest machine isn't enough, or one machine can't be allowed to fail, scale out."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Vertical scaling. A bigger machine, if your app can use it."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-move", "file": "whoosh-short.mp3", "at": "hook-1+2.6", "volume": 0.25},
+    {"id": "sfx-meh", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.15},
+    {"id": "sfx-cap", "file": "click.mp3", "at": "cause-2+1.0", "volume": 0.3},
+    {"id": "sfx-open", "file": "pop.mp3", "at": "how-2+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "VERTICAL SCALING", "lines": ["BIGGER, IF YOU", "CAN |USE IT.|"], "emblem": "UP"}
+}

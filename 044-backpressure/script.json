@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "During a promotion, orders arrived a little faster than your app could process them."},
+      {"id": "hook-2", "text": "Nothing failed. But customers waited longer and longer."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every extra order joined an endless line. A line never errors, so nobody noticed it growing."},
+      {"id": "cause-2", "text": "And when the rush ended, the long line was still there, making everyone wait."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is backpressure:"},
+      {"id": "name-2", "text": "when the worker is full, tell the sender to slow down."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give the line a limit, say twenty. When it's full, reply: busy, try again shortly."},
+      {"id": "how-2", "text": "Now nobody waits more than a couple of seconds, and the overload shows up where you can see it."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, an endless line made the slowest orders wait almost twelve seconds. Capped at twenty, two."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it anywhere work can arrive faster than you finish it: queues, uploads, background jobs."},
+      {"id": "where-2", "text": "And watch how long things wait, not just whether they fail."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Backpressure. A full line says slow down, instead of growing forever."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-full", "file": "click.mp3", "at": "how-1+2.6", "volume": 0.3},
+    {"id": "sfx-busy", "file": "pop.mp3", "at": "how-1+3.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "BACKPRESSURE", "lines": ["WHEN FULL, SAY", "|SLOW DOWN.|"], "emblem": "FULL"}
+}

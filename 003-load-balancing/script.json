@@ -1,0 +1,36 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Launch day. Your app is busy, so you run three copies of it."},
+      {"id": "hook-2", "text": "But customers still say it's slow."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "At the front, requests are handed out in turns: one, two, three."},
+      {"id": "cause-2", "text": "Copy one is stuck on a huge job, and it keeps getting its turn anyway."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is smarter load balancing:"},
+      {"id": "name-2", "text": "send each request to the copy that's least busy."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The balancer counts the open work on each copy,"},
+      {"id": "how-2", "text": "and picks the shortest line, so one slow job holds nobody up."}]},
+    {"id": "health", "gap": 0.8, "phrases": [
+      {"id": "health-1", "text": "It also checks each copy's health every few seconds."},
+      {"id": "health-2", "text": "When copy two stops answering, it stops sending work there."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the slowest waits got four times shorter."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "You only need this once you run more than one copy."},
+      {"id": "where-2", "text": "Until then, one copy and a limit at the door is enough."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Load balancing. Send work to whoever is free, and only to healthy copies."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-turns", "file": "click.mp3", "at": "cause-1+0.6", "volume": 0.25},
+    {"id": "sfx-stuck", "file": "error.mp3", "at": "cause-2+0.6", "volume": 0.2},
+    {"id": "sfx-pick", "file": "pop.mp3", "at": "how-2+0.4", "volume": 0.35},
+    {"id": "sfx-down", "file": "glitch-3.mp3", "at": "health-2+0.3", "volume": 0.25},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.35},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "LOAD BALANCING", "lines": ["SEND WORK TO", "WHOEVER IS |FREE.|"], "emblem": "FREE"}
+}

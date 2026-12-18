@@ -1,0 +1,30 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You let your app add servers when it's busy, and remove them when it's quiet."},
+      {"id": "hook-2", "text": "It added and removed servers fifty-six times in twenty minutes, and every new one started cold."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Traffic wobbles a little all the time, and the system chased every wobble."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is autoscaling:"},
+      {"id": "name-2", "text": "capacity that follows demand, on its own."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Calm it down: ignore small changes, and wait five quiet minutes before removing anything."},
+      {"id": "how-2", "text": "New servers take a minute to get ready, so keep some spare room. And set a maximum, so a bug can't buy a hundred servers."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, waiting before scaling down cut fifty-six changes to four."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when traffic swings a lot over the day, and your app can run as many copies as it needs."},
+      {"id": "where-2", "text": "Steady traffic? A fixed number of servers is simpler."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Autoscaling. Follow the trend, not the wobble."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-flap", "file": "glitch-3.mp3", "at": "hook-2+1.4", "volume": 0.15},
+    {"id": "sfx-calm", "file": "pop.mp3", "at": "how-1+3.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "AUTOSCALING", "lines": ["FOLLOW THE TREND,", "NOT THE |WOBBLE.|"], "emblem": "AUTO"}
+}

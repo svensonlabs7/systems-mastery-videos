@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app looks up an order by its number. With a thousand orders, it was instant."},
+      {"id": "hook-2", "text": "At a million orders, every lookup paused, and the database was running flat out."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "To find one order, the database read every single row, top to bottom."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is an index:"},
+      {"id": "name-2", "text": "a sorted list of order numbers, each pointing to its row, like the index at the back of a book."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Because it's sorted, the database halves the list again and again, and lands on the right row in about twenty steps, not a million."},
+      {"id": "how-2", "text": "Index what you search by. But every save updates every index, so skip the ones nobody uses."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, one lookup in a million rows went from nineteen milliseconds to two hundredths of one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Add one when a frequent search gets slow, and check that the database actually uses it."},
+      {"id": "where-2", "text": "A few thousand rows? Reading them all is fine."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Indexes. Search a sorted list, not every row."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-slow", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.15},
+    {"id": "sfx-step1", "file": "click.mp3", "at": "how-1+1.0", "volume": 0.3},
+    {"id": "sfx-step2", "file": "click.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-found", "file": "pop.mp3", "at": "how-1+3.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DATABASE INDEXING", "lines": ["SEARCH THE", "|INDEX.|"], "emblem": "SORT"}
+}

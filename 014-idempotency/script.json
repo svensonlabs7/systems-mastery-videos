@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A customer tapped Pay in your app, and the spinner kept spinning."},
+      {"id": "hook-2", "text": "So they tapped again, and were charged twice."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The first charge went through. Only the reply got lost on the way back."},
+      {"id": "cause-2", "text": "The second tap looked like a brand new payment, so the bank charged again."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is idempotency:"},
+      {"id": "name-2", "text": "making the same request safe to send twice."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Each payment gets a unique ticket before it's sent, and the bank writes it down with the result."},
+      {"id": "how-2", "text": "When the same ticket arrives again, the bank just returns the first result. No second charge."}]},
+    {"id": "reuse", "gap": 0.8, "phrases": [
+      {"id": "reuse-1", "text": "A new purchase gets a new ticket. Never reuse one for something different."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, five copies of one request arrived at once, and exactly one was carried out."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it for anything that charges, sends, or creates, and might be retried."},
+      {"id": "where-2", "text": "Reading data is already safe to repeat."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Idempotency. One ticket, one charge, however many tries."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-lost", "file": "glitch-3.mp3", "at": "hook-1+2.3", "volume": 0.15},
+    {"id": "sfx-tap", "file": "click.mp3", "at": "hook-2+0.3", "volume": 0.3},
+    {"id": "sfx-twice", "file": "error.mp3", "at": "hook-2+2.8", "volume": 0.2},
+    {"id": "sfx-same", "file": "pop.mp3", "at": "how-2+1.3", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "IDEMPOTENCY", "lines": ["ONE TICKET,", "ONE |CHARGE.|"], "emblem": "ONCE"}
+}

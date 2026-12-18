@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app builds features on request, and reports how many builds completed."},
+      {"id": "hook-2", "text": "It said six of eight. But one completed build never reached the user, and two failed ones did."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The app was grading itself: did my job finish? Not: did the user get what they asked for?"}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a service level indicator, an SLI:"},
+      {"id": "name-2", "text": "a number that measures how well things are going, from the user's side."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Write it as good events out of valid events: requests that ended up shipped, out of requests made."},
+      {"id": "how-2", "text": "Measure as close to the user as you can, and decide up front what counts: retries, tests, rejected input."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the app's own count said seventy-five percent. What users actually got: eighty-eight, and not the same eight."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Pick one or two, for what users care about most."},
+      {"id": "where-2", "text": "An SLO is just a target for one of these."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "SLIs. Measure what the user got, not what the server did."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-count", "file": "click.mp3", "at": "hook-2+0.6", "volume": 0.3},
+    {"id": "sfx-wrong", "file": "error.mp3", "at": "hook-2+2.2", "volume": 0.2},
+    {"id": "sfx-flip", "file": "pop.mp3", "at": "how-1+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SLIs", "lines": ["WHAT THE USER", "|GOT.|"], "emblem": "GOOD"}
+}

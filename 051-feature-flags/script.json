@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "In twenty twelve, a trading firm flipped one switch on eight servers."},
+      {"id": "hook-2", "text": "Forty-five minutes later, it had lost four hundred and sixty million dollars."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The switch reused the name of an old one. Seven servers had the new code. The eighth missed the update, and the switch woke up old, dead code there."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are feature flags:"},
+      {"id": "name-2", "text": "switches that turn new behavior on or off, without shipping new code."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give every flag a new name, never a reused one. Test both on and off."},
+      {"id": "how-2", "text": "And once a feature is fully on, delete the flag, and the old code behind it. Every flag is a path that can still be switched."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, two hundred twelve orders became twenty-six thousand with the reused flag. With a fresh name, two hundred twelve."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use flags to ship unfinished work safely, or to switch off a risky feature fast."},
+      {"id": "where-2", "text": "Give each one an owner and a removal date."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Feature flags. Fresh names, both paths tested, and delete them when done."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-flip", "file": "click.mp3", "at": "hook-1+2.2", "volume": 0.35},
+    {"id": "sfx-storm", "file": "glitch-3.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-fresh", "file": "pop.mp3", "at": "how-1+1.6", "volume": 0.3},
+    {"id": "sfx-delete", "file": "whoosh-short.mp3", "at": "how-2+2.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "FEATURE FLAGS", "lines": ["FRESH NAMES,", "DELETE WHEN |DONE.|"], "emblem": "FLAG"}
+}

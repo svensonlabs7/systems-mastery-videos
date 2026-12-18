@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app ran fine on Monday."},
+      {"id": "hook-2", "text": "By Friday it was slow, and at three in the morning it crashed. It restarted, and the week repeated."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "It kept a little note in memory for every visitor, and never threw any away."},
+      {"id": "cause-2", "text": "The notes were still in use, as far as the app could tell, so nothing could clean them up."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a memory leak:"},
+      {"id": "name-2", "text": "memory your app holds onto forever, but will never use again."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give everything that grows a limit: keep the most recent few hundred, and drop the oldest."},
+      {"id": "how-2", "text": "Then check it: repeat the same work again and again. Memory should level off, not keep climbing."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the unlimited notes grew by ten megabytes over five thousand visitors. Capped, under one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Check any list, cache or registry that lives as long as your app."},
+      {"id": "where-2", "text": "Notes that vanish when the request ends can't leak."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Memory leaks. Everything that grows needs a limit."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-crash", "file": "glitch-3.mp3", "at": "hook-2+3.0", "volume": 0.25},
+    {"id": "sfx-cap", "file": "click.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "MEMORY LEAKS", "lines": ["GIVE IT A", "|LIMIT.|"], "emblem": "CAP"}
+}

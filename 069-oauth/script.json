@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app lets people connect their calendar, without ever giving you their password."},
+      {"id": "hook-2", "text": "But someone grabbed a user's one-time sign-in code on the way back, and used it first."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The calendar service would trade that code for access, to anyone who showed it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is OAuth:"},
+      {"id": "name-2", "text": "a way to grant an app limited access to an account, without sharing the password."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Use the protected version, called PKCE. Your app makes a secret before it starts, and must show it to trade in the code."},
+      {"id": "how-2", "text": "A stolen code is now useless. And register your exact return address, so codes can't be sent to a look-alike."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without PKCE, the stolen code got a token. With it, refused. And the look-alike address got a code only when matching was loose."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it whenever your app connects to someone's account somewhere else."},
+      {"id": "where-2", "text": "Ask for only the access you need, and keep tokens out of links and logs."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "OAuth. Borrow access, never passwords, and protect the code."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-grab", "file": "glitch-3.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-given", "file": "error.mp3", "at": "cause-1+1.6", "volume": 0.2},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-2+1.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "OAUTH", "lines": ["BORROW ACCESS,", "NEVER |PASSWORDS.|"], "emblem": "CODE"}
+}

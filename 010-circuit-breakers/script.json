@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app shows a weather widget from another company's service."},
+      {"id": "hook-2", "text": "That service hung, and your whole app froze with it."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every page waited two full seconds on the weather call, then failed."},
+      {"id": "cause-2", "text": "Waiting visitors piled up until nothing else could load."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a circuit breaker:"},
+      {"id": "name-2", "text": "a switch that stops calling a service that keeps failing."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "After five failures in a row, it flips open. Calls fail instantly, and the page just says weather unavailable."},
+      {"id": "how-2", "text": "After a pause, it lets one test call through. If that works, it closes again."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, during the outage, it cut the waiting thirty times."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one when many visitors share a service that can fail for minutes, and you have a fallback to show."},
+      {"id": "where-2", "text": "One job at a time? A timeout and a retry are enough."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Circuit breakers. When a service keeps failing, stop calling, and check back later."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-hang", "file": "error.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-open", "file": "click.mp3", "at": "how-1+2.5", "volume": 0.4},
+    {"id": "sfx-test", "file": "ping.mp3", "at": "how-2+1.6", "volume": 0.25},
+    {"id": "sfx-close", "file": "click.mp3", "at": "how-2+3.6", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CIRCUIT BREAKERS", "lines": ["STOP CALLING,", "CHECK |LATER.|"], "emblem": "OPEN"}
+}

@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your two services talk to each other inside your cloud network, in plain text. It's internal, so it felt safe."},
+      {"id": "hook-2", "text": "Then one neighbor on that network was hacked, and it read every login token passing by."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Anything on the path of a plain connection can read it, and change it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is encryption in transit:"},
+      {"id": "name-2", "text": "scrambling data on every network hop that anyone else shares."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Use TLS between services too, not just for visitors. Plain text is fine only inside one machine."},
+      {"id": "how-2", "text": "Know what still shows: who talks to whom, when, and the server's name. The content is what's hidden."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, an observer on a plain connection saw the secret in the first hundred and seventy bytes. Over TLS, it saw only the server's name."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Encrypt every hop that leaves the machine, including internal ones."},
+      {"id": "where-2", "text": "And never fall back to plain text when encryption fails."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Encryption in transit. Internal isn't private. Encrypt every hop."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-hack", "file": "glitch-3.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-read", "file": "error.mp3", "at": "hook-2+2.6", "volume": 0.2},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "how-1+1.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ENCRYPTION IN TRANSIT", "lines": ["INTERNAL ISN'T", "|PRIVATE.|"], "emblem": "HOP"}
+}

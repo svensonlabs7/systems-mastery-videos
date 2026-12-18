@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app's dashboard lists a hundred recent orders, each with its items."},
+      {"id": "hook-2", "text": "On your laptop it was instant. In production, it crawled."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The code asked for the list of orders: one trip to the database. Then, for each order, one more trip for its items."},
+      {"id": "cause-2", "text": "A hundred and one trips, each paying the full travel time."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is the N plus one problem:"},
+      {"id": "name-2", "text": "one query for the list, plus one for every item in it."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The fix is to fetch in bulk: ask once for the items of all hundred orders together."},
+      {"id": "how-2", "text": "Two trips instead of a hundred and one. And count queries in your tests, so it can't sneak back."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the page went from a hundred and one queries and a hundred and fifty milliseconds, to two queries and four."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Watch for it in any loop that fetches over a network, from a database or an outside service."},
+      {"id": "where-2", "text": "Three or four items? A few small lookups are fine."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "N plus one. One trip with a list, not a trip per item."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-many", "file": "glitch-3.mp3", "at": "cause-2+0.2", "volume": 0.15},
+    {"id": "sfx-bulk", "file": "pop.mp3", "at": "how-1+2.6", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "N+1 QUERIES", "lines": ["ONE TRIP,", "NOT |101.|"], "emblem": "N+1"}
+}

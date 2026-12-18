@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Two servers take turns writing your app's daily report, using a shared lock that expires after ten seconds."},
+      {"id": "hook-2", "text": "One morning, the report showed yesterday's numbers."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Server one took the lock, then froze. The lock expired, and server two took it and wrote the report. Then server one woke up, and wrote its stale copy over the top."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a distributed lock:"},
+      {"id": "name-2", "text": "one lock shared by many machines, so only one at a time does a job."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give every grant a number that only goes up: thirty-three, then thirty-four."},
+      {"id": "how-2", "text": "The storage remembers the highest number it has seen, and refuses any write with a lower one."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without numbers, the stale write won. With them, it was refused, and the fresh report stayed."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Just avoiding duplicate work? A simple lock is enough."},
+      {"id": "where-2", "text": "Protecting data from corruption? The storage itself must check the number."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Distributed locks. Locks expire, so number them, and let the storage check."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-freeze", "file": "glitch-3.mp3", "at": "hook-1+1.6", "volume": 0.15},
+    {"id": "sfx-stale", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-refused", "file": "click.mp3", "at": "how-2+3.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DISTRIBUTED LOCKS", "lines": ["NUMBER EVERY", "|LOCK.|"], "emblem": "34"}
+}

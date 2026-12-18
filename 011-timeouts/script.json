@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app sends each order to a print shop's service, one at a time."},
+      {"id": "hook-2", "text": "One morning, the line of orders had not moved in six hours."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "One call never got an answer, and your app waited for it. Forever."},
+      {"id": "cause-2", "text": "Every order behind it waited too."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a timeout:"},
+      {"id": "name-2", "text": "a timer on every call that leaves your app."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "When the timer runs out, stop waiting, report what timed out, and move on to the next order."},
+      {"id": "how-2", "text": "Then stop the work itself, not just the waiting. A job you stopped watching can keep running, and keep costing."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the hung call ended at one second, instead of never."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Put one on every call to another machine or program. It costs one setting."},
+      {"id": "where-2", "text": "Make it generous: too short, and normal slow work fails."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Timeouts. Every call gets a timer, and when it rings, stop the work."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-stuck", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-ring", "file": "ping.mp3", "at": "how-1+1.7", "volume": 0.35},
+    {"id": "sfx-next", "file": "pop.mp3", "at": "how-1+3.4", "volume": 0.3},
+    {"id": "sfx-stop", "file": "click.mp3", "at": "how-2+4.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "TIMEOUTS", "lines": ["EVERY CALL", "GETS A |TIMER.|"], "emblem": "TIMER"}
+}

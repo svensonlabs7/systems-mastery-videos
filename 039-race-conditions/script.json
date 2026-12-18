@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app gives a free gift to the first hundred customers."},
+      {"id": "hook-2", "text": "A hundred and one people got one."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Two requests arrived together. Both read ninety-nine claimed, both said yes, and both wrote one hundred."},
+      {"id": "cause-2", "text": "Checking, then acting, as two separate steps, left a gap, and the other request slipped through it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a race condition:"},
+      {"id": "name-2", "text": "the result depends on who gets there first, by a fraction of a second."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Close the gap with one step the database does at once: claim only if fewer than a hundred are taken."},
+      {"id": "how-2", "text": "Or hold a lock around the read and the write, so only one request is inside at a time."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, eight workers adding to one counter four hundred times ended at fifty-one. With a lock, exactly four hundred."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Look for it anywhere two requests can touch the same thing: counters, stock, limits, files."},
+      {"id": "where-2", "text": "A quiet test won't show it. Ask: what if two arrive at once?"}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Race conditions. Never check, then act. Do both in one step."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-double", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-ok", "file": "pop.mp3", "at": "how-1+4.0", "volume": 0.3},
+    {"id": "sfx-no", "file": "click.mp3", "at": "how-1+4.6", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "RACE CONDITIONS", "lines": ["CHECK AND CLAIM", "IN |ONE STEP.|"], "emblem": "RACE"}
+}

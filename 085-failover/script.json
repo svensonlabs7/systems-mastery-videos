@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your database has a standby, ready to take over if the main one dies."},
+      {"id": "hook-2", "text": "A cable blipped. The standby took over, but the main one was still running. Now both accepted orders, and they disagreed."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The standby couldn't tell dead from just can't reach it. Both look like silence."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is failover:"},
+      {"id": "name-2", "text": "switching to a standby automatically when the main one fails."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give the main one a lease, a permission that expires unless it keeps renewing it."},
+      {"id": "how-2", "text": "The standby takes over only once the lease has run out, when the old main can no longer act. A blip changes nothing. A real crash switches cleanly."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, simple failover made two mains on a network blip. With a lease, one main, every time."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when the main going down must not take you down."},
+      {"id": "where-2", "text": "And practise it, so the switch is proven before you need it."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Failover. Take over only when the old main truly can't act."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-blip", "file": "glitch-3.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-two", "file": "error.mp3", "at": "hook-2+4.4", "volume": 0.2},
+    {"id": "sfx-expire", "file": "click.mp3", "at": "how-2+4.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "FAILOVER", "lines": ["ONLY WHEN THE", "OLD ONE |CAN'T.|"], "emblem": "LEASE"}
+}

@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app counts votes for a contest, in two regions at once."},
+      {"id": "hook-2", "text": "Each region counted five votes. When they synced, the total said five, not ten."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each region sent its total, and the newest total simply replaced the other. They agreed, and they were both wrong."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is eventual consistency:"},
+      {"id": "name-2", "text": "copies may disagree for a moment, but settle on the same answer once updates stop."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Settling isn't enough. Merge so nothing is lost: each region keeps its own tally, and the total is the sum."},
+      {"id": "how-2", "text": "And right after a write, a read from one copy may miss it. Ask enough copies that one is sure to have it."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, replacing totals kept five of ten votes. Adding tallies kept all ten."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "It's fine for likes, feeds and view counts, where a moment's delay doesn't matter."},
+      {"id": "where-2", "text": "Usernames and balances? Check against one source of truth."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Eventual consistency. Copies agree in the end, so make sure the end is right."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-sync", "file": "whoosh-short.mp3", "at": "hook-2+2.0", "volume": 0.25},
+    {"id": "sfx-wrong", "file": "error.mp3", "at": "hook-2+3.2", "volume": 0.2},
+    {"id": "sfx-sum", "file": "pop.mp3", "at": "how-1+4.4", "volume": 0.3},
+    {"id": "sfx-miss", "file": "click.mp3", "at": "how-2+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "EVENTUAL CONSISTENCY", "lines": ["AGREE IN", "THE |END.|"], "emblem": "SUM"}
+}

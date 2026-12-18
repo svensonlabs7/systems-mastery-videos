@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Eight workers tally your app's sales at once, and the total was right for months."},
+      {"id": "hook-2", "text": "Then someone tidied the code into a helper, and most sales vanished from the total."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each worker reads the total, adds one, and writes it back. Two workers read the same number, and one sale is lost."},
+      {"id": "cause-2", "text": "Before, that gap was just never hit. The helper made it easy to hit."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is thread safety:"},
+      {"id": "name-2", "text": "code that stays correct while several workers run it at once."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Don't rely on luck. Put a lock around the read, the add, and the write, so one worker updates at a time."},
+      {"id": "how-2", "text": "Or don't share at all: give each worker its own tally, and add them up at the end."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the tidy-up lost three of every four updates. With a lock, none."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Watch any data that several workers or requests change: counters, caches, lists."},
+      {"id": "where-2", "text": "Data that's only read, or owned by one worker, is already safe."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Thread safety. It never failed isn't proof. Lock it, or don't share it."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-tidy", "file": "key-press.mp3", "at": "hook-2+1.0", "volume": 0.3},
+    {"id": "sfx-lost", "file": "error.mp3", "at": "cause-1+3.6", "volume": 0.2},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "how-1+1.0", "volume": 0.3},
+    {"id": "sfx-sum", "file": "pop.mp3", "at": "how-2+3.8", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "THREAD SAFETY", "lines": ["DON'T SHARE,", "OR |LOCK.|"], "emblem": "SAFE"}
+}

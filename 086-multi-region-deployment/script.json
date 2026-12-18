@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app runs in two regions, Virginia and Frankfurt, so a whole region can fail."},
+      {"id": "hook-2", "text": "Virginia went down, Frankfurt took over, and the last few orders were missing."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Copying across an ocean takes time, so changes travel a little behind. Whatever was still in transit was lost."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is multi-region deployment:"},
+      {"id": "name-2", "text": "running your app in more than one part of the world at once."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The copy delay is the data you can lose. Measure it, and keep it within what you can accept."},
+      {"id": "how-2", "text": "If both regions take edits, one record can change in two places. Merge both, instead of letting the later one win."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a three-step delay lost exactly three writes. Last-one-wins dropped an edit. A merge kept both."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Worth it for global users, or when one region failing can't stop you."},
+      {"id": "where-2", "text": "Most apps don't need it. One region with good backups is enough for a long time."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Multi-region. The copy delay is your data loss. Plan for it."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-down", "file": "glitch-3.mp3", "at": "hook-2+0.4", "volume": 0.25},
+    {"id": "sfx-lost", "file": "error.mp3", "at": "hook-2+3.2", "volume": 0.2},
+    {"id": "sfx-merge", "file": "pop.mp3", "at": "how-2+5.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "MULTI-REGION", "lines": ["THE DELAY IS", "YOUR |DATA LOSS.|"], "emblem": "LAG"}
+}

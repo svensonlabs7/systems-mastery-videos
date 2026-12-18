@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your homepage is cached at the edge, near your visitors, fresh for one minute."},
+      {"id": "hook-2", "text": "During a server restart, every visitor got an error page, while the edge held a perfectly good copy."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The copy had expired, so the edge asked your server, and passed its error straight through."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "Edge caching has rules for that moment:"},
+      {"id": "name-2", "text": "what to do once a copy goes stale."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Serve while refreshing: hand out the old copy instantly, and fetch a new one in the background. Nobody waits."},
+      {"id": "how-2", "text": "Serve on error: when your server fails, keep showing the last good copy. And if a page differs by language, put language in the key."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the first visitor after expiry waited three hundred milliseconds without it, and one with it. The outage showed the saved page, not an error."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use these for public pages where a minute-old copy is fine."},
+      {"id": "where-2", "text": "And cap how stale, so a dead server can't hide for days."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Edge caching. When a copy goes stale, keep serving it while you fix things."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-down", "file": "glitch-3.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-error", "file": "error.mp3", "at": "hook-2+3.4", "volume": 0.2},
+    {"id": "sfx-instant", "file": "pop.mp3", "at": "how-1+1.2", "volume": 0.3},
+    {"id": "sfx-saved", "file": "pop.mp3", "at": "how-2+2.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "EDGE CACHING", "lines": ["STALE BEATS", "|BROKEN.|"], "emblem": "STALE"}
+}

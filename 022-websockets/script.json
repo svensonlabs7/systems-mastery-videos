@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app has a live chat, and messages arrive instantly."},
+      {"id": "hook-2", "text": "Then a stranger's website quietly read your users' private messages."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The chat runs over a WebSocket: an open line that stays connected, both ways."},
+      {"id": "cause-2", "text": "Any website can open one to your server, the browser brings your user's login along, and your server never asked who was calling."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "WebSockets are made for live, two-way apps:"},
+      {"id": "name-2", "text": "chat, games, editing together."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "When a line opens, check its origin, the website that's calling. Only your own gets through."},
+      {"id": "how-2", "text": "And send a small ping every few seconds. No answer? Hang up, so dead lines don't pile up."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the stranger's page read a private message, until the origin check refused it."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use them when both sides talk often, and fast."},
+      {"id": "where-2", "text": "If only the server sends updates, server-sent events are simpler."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "WebSockets. Check who's calling, and hang up on silence."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-leak", "file": "error.mp3", "at": "hook-2+1.6", "volume": 0.2},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-1+2.6", "volume": 0.35},
+    {"id": "sfx-hangup", "file": "glitch-3.mp3", "at": "how-2+5.6", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "WEBSOCKETS", "lines": ["CHECK WHO'S", "|CALLING.|"], "emblem": "PING"}
+}

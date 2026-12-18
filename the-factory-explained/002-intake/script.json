@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "What if anyone on the internet could just message your factory and say, build me this,"},
+      {"id": "hook-2", "text": "and it believed them?"}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "That's exactly the door a stranger would try first."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "So every request has to prove it's genuine:"},
+      {"id": "name-2", "text": "a signed webhook, like a letter sealed with a stamp only the real sender owns."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The request carries a signature made with a secret key."},
+      {"id": "how-2", "text": "The adapter recomputes that signature itself, and the two have to match exactly."},
+      {"id": "how-3", "text": "No match, no entry: the request is rejected before anything runs."}]},
+    {"id": "caveat", "gap": 0.8, "phrases": [
+      {"id": "caveat-1", "text": "It also remembers every signature it's already seen, so the same request can't be replayed to trigger a second run."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "The adapter only listens on the Mac itself; a tunnel, not an open port, is the only road in from outside."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Today a human operator signs each request; an automatic sender is wired in, but not plugged in yet."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Intake. No signature, no entry."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-knock", "file": "click.mp3", "at": "hook-1+0.3", "volume": 0.25},
+    {"id": "sfx-seal", "file": "ping.mp3", "at": "name-2+0.9", "volume": 0.3},
+    {"id": "sfx-reject", "file": "error.mp3", "at": "how-3+0.3", "volume": 0.3},
+    {"id": "sfx-replay", "file": "pop.mp3", "at": "caveat-1+1.2", "volume": 0.3}
+  ],
+  "closing": {"kicker": "INTAKE", "lines": ["NO SIGNATURE,", "NO |ENTRY|."], "emblem": "HMAC"}
+}

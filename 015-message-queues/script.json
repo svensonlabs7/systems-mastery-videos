@@ -1,0 +1,35 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app resizes every photo people upload, while they wait."},
+      {"id": "hook-2", "text": "On launch day, uploads timed out, and a restart lost every photo still waiting."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The page did the slow work itself, so a burst jammed it."},
+      {"id": "cause-2", "text": "And the waiting work lived only in memory."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a message queue:"},
+      {"id": "name-2", "text": "like a kitchen's ticket rail. The front pins orders, and the cook takes them when ready."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The upload page pins a ticket and answers right away. A burst just makes the rail longer."},
+      {"id": "how-2", "text": "The rail is kept on disk, and a ticket comes down only when the work is done. If the cook crashes, it's still there."}]},
+    {"id": "dup", "gap": 0.8, "phrases": [
+      {"id": "dup-1", "text": "So a ticket can be cooked twice. Make the work safe to repeat."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a restart left two jobs never started. Put back on the rail, both finished."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one when work is slow, or arrives in bursts."},
+      {"id": "where-2", "text": "A few jobs in one program? A list saved to disk is already a queue."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Message queues. Pin the ticket, answer fast, and take it down only when it's done."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-timeout", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-restart", "file": "glitch-3.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-pin", "file": "click.mp3", "at": "how-1+0.9", "volume": 0.3},
+    {"id": "sfx-crash", "file": "glitch-3.mp3", "at": "how-2+3.0", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "MESSAGE QUEUES", "lines": ["PIN IT,", "THEN |COOK IT.|"], "emblem": "RAIL"}
+}

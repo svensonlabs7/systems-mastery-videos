@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You deploy your app to Kubernetes with a Helm chart, and changed one template."},
+      {"id": "hook-2", "text": "The deploy said success. But no traffic reached the app, because its labels were gone."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The labels were pasted in two spaces too far left. In this file format, spaces decide what belongs to what, so the labels fell off."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are Helm charts:"},
+      {"id": "name-2", "text": "templates for Kubernetes, filled in with your own settings for each place you deploy."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Before installing, render the templates and check them locally. A misplaced block shows up right there."},
+      {"id": "how-2", "text": "Keep each environment's settings in a file, not typed on the command line, and keep secrets out of them."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the correct template gave the app its labels. Two spaces short, the labels came out empty. Rendering first caught it."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Worth it when you deploy the same app to several Kubernetes environments."},
+      {"id": "where-2", "text": "No Kubernetes? You don't need Helm at all."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Helm charts. Render and check, before you install."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-ok", "file": "ping.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-gone", "file": "error.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-shift", "file": "click.mp3", "at": "cause-1+2.0", "volume": 0.3},
+    {"id": "sfx-catch", "file": "pop.mp3", "at": "how-1+3.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "HELM CHARTS", "lines": ["RENDER AND", "|CHECK| FIRST."], "emblem": "LINT"}
+}

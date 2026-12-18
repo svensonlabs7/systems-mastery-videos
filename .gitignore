@@ -1,0 +1,8 @@
+# Video engine build cache: regenerable from script.json (local Kokoro TTS)
+*/voice/
+the-factory-explained/*/voice/
+*/stills/
+the-factory-explained/*/stills/
+*/mix.f32
+the-factory-explained/*/mix.f32
+.DS_Store

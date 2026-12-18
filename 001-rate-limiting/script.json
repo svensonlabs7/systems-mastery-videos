@@ -1,0 +1,191 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.6,
+  "phraseGap": 0.25,
+  "tail": 3.2,
+  "scenes": [
+    {
+      "id": "hook",
+      "gap": 0.6,
+      "phrases": [
+        {
+          "id": "hook-1",
+          "text": "It's seven a.m., and your app's AI bill says"
+        },
+        {
+          "id": "hook-2",
+          "text": "four thousand, eight hundred dollars."
+        }
+      ]
+    },
+    {
+      "id": "cause",
+      "gap": 0.9,
+      "phrases": [
+        {
+          "id": "cause-1",
+          "text": "Overnight, one runaway script hit your app"
+        },
+        {
+          "id": "cause-2",
+          "text": "ten thousand times a minute."
+        },
+        {
+          "id": "cause-3",
+          "text": "And every request cost you money."
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "gap": 0.7,
+      "phrases": [
+        {
+          "id": "name-1",
+          "text": "The fix is called rate limiting:"
+        },
+        {
+          "id": "name-2",
+          "text": "a speed limit for each caller."
+        }
+      ]
+    },
+    {
+      "id": "bucket",
+      "gap": 1.0,
+      "phrases": [
+        {
+          "id": "bucket-1",
+          "text": "Picture a bucket of five tokens at your door."
+        },
+        {
+          "id": "bucket-2",
+          "text": "Each request spends one."
+        },
+        {
+          "id": "bucket-3",
+          "text": "And a new token drips in every second."
+        }
+      ]
+    },
+    {
+      "id": "replay",
+      "gap": 0.6,
+      "phrases": [
+        {
+          "id": "replay-1",
+          "text": "Now, replay last night."
+        },
+        {
+          "id": "replay-2",
+          "text": "The script drains the bucket in a blink,"
+        },
+        {
+          "id": "replay-3",
+          "text": "and every extra request hears: too many, try again in a second."
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "gap": 0.9,
+      "phrases": [
+        {
+          "id": "payoff-1",
+          "text": "Your real users still get in,"
+        },
+        {
+          "id": "payoff-2",
+          "text": "because every caller has their own bucket."
+        },
+        {
+          "id": "payoff-3",
+          "text": "And last night's bill? Twenty-eight dollars."
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "gap": 1.4,
+      "phrases": [
+        {
+          "id": "where-1",
+          "text": "Put a speed limit on anything public or paid:"
+        },
+        {
+          "id": "where-2",
+          "text": "log-ins, sign-ups, and every AI call."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "gap": 0,
+      "phrases": [
+        {
+          "id": "close-1",
+          "text": "Rate limiting. Every caller gets a speed limit."
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "id": "sfx-notify",
+      "file": "notification.mp3",
+      "at": "hook-1+0.35",
+      "volume": 0.35
+    },
+    {
+      "id": "sfx-amount",
+      "file": "pop.mp3",
+      "at": "hook-2+0.55",
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-pullback",
+      "file": "whoosh-short.mp3",
+      "at": "cause-1+0.05",
+      "volume": 0.3
+    },
+    {
+      "id": "sfx-flood",
+      "file": "whoosh.mp3",
+      "at": "cause-2+0.0",
+      "volume": 0.3
+    },
+    {
+      "id": "sfx-tokens",
+      "file": "pop.mp3",
+      "at": "bucket-1+0.75",
+      "volume": 0.3
+    },
+    {
+      "id": "sfx-blocked",
+      "file": "error.mp3",
+      "at": "replay-2+0.95",
+      "volume": 0.25
+    },
+    {
+      "id": "sfx-bill",
+      "file": "chime.mp3",
+      "at": "payoff-3+0.9",
+      "volume": 0.35
+    },
+    {
+      "id": "sfx-erase",
+      "file": "whoosh-short.mp3",
+      "at": "close-1-0.9",
+      "volume": 0.3
+    }
+  ],
+  "closing": {
+    "kicker": "RATE LIMITING",
+    "lines": [
+      "EVERY CALLER GETS",
+      "A |SPEED LIMIT.|"
+    ],
+    "emblem": "1/SEC"
+  }
+}

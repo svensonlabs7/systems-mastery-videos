@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "The one machine running your app died. Disk gone."},
+      {"id": "hook-2", "text": "You had backups of the data. But the rebuild stopped halfway, for days."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The app's secret keys and settings lived only on that disk. Nobody had written down where they came from."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is disaster recovery:"},
+      {"id": "name-2", "text": "getting everything running again after losing the whole machine."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Decide two numbers. How much recent data you can afford to lose. And how long you can afford to be down."},
+      {"id": "how-2", "text": "Write every rebuild step down, back up every input, including keys, kept somewhere else. Then practise the rebuild for real."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the written steps took forty minutes, then hit two steps no one could do. With the keys backed up, about fifty minutes, start to finish."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app someone depends on needs a plan you've actually tried."},
+      {"id": "where-2", "text": "An untested plan has an unknown recovery time."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Disaster recovery. Write it down, back up every input, and practise."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-dead", "file": "glitch-3.mp3", "at": "hook-1+0.8", "volume": 0.25},
+    {"id": "sfx-stuck", "file": "error.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-backup", "file": "pop.mp3", "at": "how-2+3.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "DISASTER RECOVERY", "lines": ["WRITE IT DOWN,", "AND |PRACTISE.|"], "emblem": "DRILL"}
+}

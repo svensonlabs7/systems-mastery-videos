@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your chat app sent three messages: hi, bye, ok."},
+      {"id": "hook-2", "text": "The other side received one: hi bye ok, all glued together, and the reader broke."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "TCP delivers every byte, in order, but as one continuous stream. It never promised where one message ends."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is TCP versus UDP:"},
+      {"id": "name-2", "text": "the two basic ways to send data across a network."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "With TCP, mark each message's length in front of it, so the reader knows where to cut."},
+      {"id": "how-2", "text": "UDP keeps messages separate, but some vanish and nothing resends them. Use it only where loss is fine, like a live game position."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, three TCP sends arrived as one read. Over a lossy link, UDP lost four of ten for good."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Most apps use TCP through the web, and the web adds message framing for you."},
+      {"id": "where-2", "text": "Only if you write raw sockets, frame your messages yourself."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "TCP versus UDP. A stream needs framing. Datagrams can vanish."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-glue", "file": "glitch-3.mp3", "at": "hook-2+1.6", "volume": 0.2},
+    {"id": "sfx-frame", "file": "click.mp3", "at": "how-1+1.6", "volume": 0.3},
+    {"id": "sfx-lost", "file": "error.mp3", "at": "how-2+2.4", "volume": 0.15},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "TCP VS UDP", "lines": ["A STREAM NEEDS", "|FRAMING.|"], "emblem": "BYTES"}
+}

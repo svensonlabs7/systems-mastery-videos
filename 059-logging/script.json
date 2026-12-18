@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "An order went wrong last night, and you opened your app's log to find out when."},
+      {"id": "hook-2", "text": "Five thousand lines, and not a single time stamp."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Worse, one line said: order forty-two, refunded. It never was."},
+      {"id": "cause-2", "text": "A customer typed a line break into their name, and wrote that line into your log themselves."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is logging:"},
+      {"id": "name-2", "text": "the diary your app keeps, of everything that happens."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Write one structured line per event: when, which order, what happened, and the result. The customer's line break is just a character inside a field."},
+      {"id": "how-2", "text": "Never log passwords or tokens. And rotate old logs, so they can't fill your disk."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the plain log showed a forged refund. The structured log kept it as one event, with the line break inside."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app needs this from day one. It's how you answer what happened, and when."},
+      {"id": "where-2", "text": "Keep logs only as long as you need them."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Logging. One event, one line, with a time and an ID."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-scroll", "file": "whoosh-short.mp3", "at": "hook-2+0.3", "volume": 0.25},
+    {"id": "sfx-forged", "file": "error.mp3", "at": "cause-1+0.6", "volume": 0.2},
+    {"id": "sfx-json", "file": "pop.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "LOGGING", "lines": ["ONE EVENT,", "ONE |LINE.|"], "emblem": "LOG"}
+}

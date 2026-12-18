@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app sells concert seats. To stop two people buying the same seat, checkout locks the seats while it works."},
+      {"id": "hook-2", "text": "On sale day, the whole site waited in a single line."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The lock covered every seat, not just one, and it was held through the slowest step: charging the card."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is pessimistic locking:"},
+      {"id": "name-2", "text": "take a lock before touching shared data, so nobody else can change it until you let go."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Lock only the one seat, only long enough to mark it reserved. Charge the card after letting go."},
+      {"id": "how-2", "text": "And never wait forever. Give up after a short timeout, and offer the next free seat."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, with a timeout, the second checkout gave up after half a second, instead of hanging behind a two-second hold."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when collisions are common, or redoing the work is expensive."},
+      {"id": "where-2", "text": "Rare collisions? Check at save time instead, with optimistic locking."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Pessimistic locking. Lock little, briefly, and never wait forever."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-jam", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-snap", "file": "click.mp3", "at": "how-1+0.6", "volume": 0.3},
+    {"id": "sfx-timeout", "file": "glitch-3.mp3", "at": "how-2+2.2", "volume": 0.15},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "PESSIMISTIC LOCKING", "lines": ["LOCK LITTLE,", "|BRIEFLY.|"], "emblem": "BRIEF"}
+}

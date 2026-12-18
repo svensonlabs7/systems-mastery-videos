@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A small helper in your app resizes photos. It only needs to save images."},
+      {"id": "hook-2", "text": "But it held the admin key, and when the helper was hacked, the attacker could delete everything."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The admin key was handy, so every part of the app used it. One leak handed over every power at once."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is identity and access management:"},
+      {"id": "name-2", "text": "who may do what, in your app and your accounts."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Give each part its own key, allowed only what its job needs: the photo helper may save images, nothing else."},
+      {"id": "how-2", "text": "Then a stolen key opens one door, not all of them. And remove permissions nobody uses anymore."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, both keys did the job equally well. Stolen, the admin key allowed seven actions. The narrow one, just one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it everywhere: every service, script, and teammate."},
+      {"id": "where-2", "text": "Start by replacing any shared admin key with narrow keys, one per job."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Access management. Each key does one job, so a leak opens one door."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-hack", "file": "glitch-3.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-doors", "file": "error.mp3", "at": "cause-1+3.4", "volume": 0.2},
+    {"id": "sfx-narrow", "file": "click.mp3", "at": "how-1+3.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ACCESS MANAGEMENT", "lines": ["ONE KEY,", "ONE |JOB.|"], "emblem": "LEAST"}
+}

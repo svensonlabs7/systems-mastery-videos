@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You fixed a bug and rebuilt your app. The build said: done, from cache, fast."},
+      {"id": "hook-2", "text": "The bug was still there. The build had reused last week's output."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The cache decided by the file's date and size. Your restored file had the same date and size, but different contents."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is build caching:"},
+      {"id": "name-2", "text": "saving the result of slow build steps, and reusing it when nothing has changed."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Decide nothing has changed by fingerprinting the contents: the code, the tool versions, the settings. Any change, new fingerprint."},
+      {"id": "how-2", "text": "Never put secrets in a cache, and don't let untrusted jobs write to one that trusted jobs read."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the date-based cache ran the old version one. The content fingerprint caught the change, and ran version two."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Worth it once builds are slow enough to wait on."},
+      {"id": "where-2", "text": "And make sure a build still works from an empty cache."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Build caching. Reuse only when the contents truly match."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fast", "file": "ping.mp3", "at": "hook-1+2.6", "volume": 0.2},
+    {"id": "sfx-stale", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-print", "file": "pop.mp3", "at": "how-1+3.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "BUILD CACHING", "lines": ["REUSE ONLY WHEN", "CONTENTS |MATCH.|"], "emblem": "HASH"}
+}

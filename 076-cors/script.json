@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app's data page showed a browser error, so someone added a setting that made it go away."},
+      {"id": "hook-2", "text": "Now any website a logged-in user visits can quietly read that user's data from your app."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The setting copied back whatever website was asking, and allowed it to read, with the user's login attached."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is CORS:"},
+      {"id": "name-2", "text": "the rules for when the browser lets one website read another site's responses."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "By default, the browser blocks it. That's the safe setting. CORS only loosens it."},
+      {"id": "how-2", "text": "If another site truly needs access, list it by exact name. Never echo back any origin, and never use a wildcard with logins."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, with no CORS settings, a stranger's page was blocked. With the copied-back setting, it read the private data."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Only add CORS when a different website must read your app's responses."},
+      {"id": "where-2", "text": "And remember: the request still reaches your server. CORS only hides the answer."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "CORS. Blocked is the safe default. Open it only by exact name."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fix", "file": "click.mp3", "at": "hook-1+3.4", "volume": 0.3},
+    {"id": "sfx-read", "file": "error.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-block", "file": "click.mp3", "at": "how-1+1.2", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CORS", "lines": ["BLOCKED IS", "THE SAFE |DEFAULT.|"], "emblem": "CORS"}
+}

@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app got popular, so you added two copies of the database to share the reading."},
+      {"id": "hook-2", "text": "Then people watched their like count go up, then down, then up again."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each copy lags a little behind the main database, each by a different amount."},
+      {"id": "cause-2", "text": "Refresh, land on the other copy, and you see an older moment."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are read replicas:"},
+      {"id": "name-2", "text": "read-only copies that share the reading, while every write still goes to the main one."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Keep each visitor on the same copy, so time never runs backwards for them."},
+      {"id": "how-2", "text": "And send reads that must be fresh, like your own new post, to the main database."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, bouncing between copies sent time backwards twenty times in forty reads. Sticking to one: zero."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Add replicas when reading is the bottleneck, and slightly old data is fine."},
+      {"id": "where-2", "text": "Fix slow queries and add caching first. They're cheaper."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Read replicas. Share the reading, and keep each reader on one copy."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-back", "file": "error.mp3", "at": "hook-2+1.2", "volume": 0.15},
+    {"id": "sfx-stick", "file": "click.mp3", "at": "how-1+0.6", "volume": 0.3},
+    {"id": "sfx-fresh", "file": "pop.mp3", "at": "how-2+2.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "READ REPLICAS", "lines": ["SHARE THE", "|READING.|"], "emblem": "COPY"}
+}

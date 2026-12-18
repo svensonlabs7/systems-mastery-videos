@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Everyone on the team believed it: if the recommendations service dies, the shop just hides that box."},
+      {"id": "hook-2", "text": "It died on Black Friday. The whole shop went down with it."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The fallback had never actually been tried. It didn't work, and nobody knew."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is chaos engineering:"},
+      {"id": "name-2", "text": "breaking things on purpose, carefully, to check that your safety nets really work."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Write down what healthy looks like: ninety-nine percent of pages load. Then switch the service off, for real."},
+      {"id": "how-2", "text": "Do it to five percent of traffic, on a weekday, with people watching and an off switch ready. If the number drops, you've found a weakness cheaply."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without a working fallback, success fell to zero. On a five percent slice, the worst case was capped at five."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Worth it once you have safety nets to test, and the monitoring to see the result."},
+      {"id": "where-2", "text": "Start small: turn one thing off in a test environment, and watch."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Chaos engineering. Break it on purpose, small, before it breaks for real."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-down", "file": "glitch-3.mp3", "at": "hook-2+0.4", "volume": 0.25},
+    {"id": "sfx-all", "file": "error.mp3", "at": "hook-2+1.6", "volume": 0.2},
+    {"id": "sfx-switch", "file": "click.mp3", "at": "how-1+4.4", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CHAOS ENGINEERING", "lines": ["BREAK IT SMALL,", "ON |PURPOSE.|"], "emblem": "5%"}
+}

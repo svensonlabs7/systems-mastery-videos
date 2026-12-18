@@ -1,0 +1,36 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app has an admin page that only opens for your office."},
+      {"id": "hook-2", "text": "This morning, a stranger opened it from home."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every request reaches your app through a front desk, with a note saying who sent it."},
+      {"id": "cause-2", "text": "The stranger simply wrote \"the office\" on their own note, and the desk passed it along."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "That desk is a reverse proxy:"},
+      {"id": "name-2", "text": "one front door that every request walks through first."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "A good one never trusts the visitor's note."},
+      {"id": "how-2", "text": "It crosses it out, and writes down who really knocked."}]},
+    {"id": "door", "gap": 0.8, "phrases": [
+      {"id": "door-1", "text": "And your app locks its back door, so nobody can skip the desk."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the same forged note went from let in, to turned away."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use one when every request needs the same rules: one lock, one limit, one secure door."},
+      {"id": "where-2", "text": "One small app on a private line doesn't need another desk."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Reverse proxies. One front door. Trust the desk, not the visitor's note."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-open", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-forge", "file": "key-press.mp3", "at": "cause-2+0.9", "volume": 0.3},
+    {"id": "sfx-strike", "file": "click.mp3", "at": "how-1+0.6", "volume": 0.3},
+    {"id": "sfx-away", "file": "pop.mp3", "at": "how-2+2.6", "volume": 0.35},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "door-1+1.9", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.35},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "REVERSE PROXIES", "lines": ["TRUST THE DESK,", "NOT THE |NOTE.|"], "emblem": "DOOR"}
+}

@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A release broke checkout. Nobody noticed for three hours."},
+      {"id": "hook-2", "text": "Once someone did, the team spent another hour hunting for the cause, while customers still couldn't pay."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Customers are hurt until the problem stops, not until you understand it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is incident response:"},
+      {"id": "name-2", "text": "a calm, practiced routine for when something breaks for real."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Detect it fast, with alerts. Name one person in charge. Then stop the harm first: roll back, switch over, or turn the feature off."},
+      {"id": "how-2", "text": "Only then find the root cause, with customers already safe. And keep a timeline as you go, for the review afterwards."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, the same bug hurt customers for two hundred forty-five minutes undetected, sixty-seven when found but diagnosed first, and seven when rolled back first."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app with real users. Write the routine down before you need it."},
+      {"id": "where-2", "text": "Know your rollback button, and practise pressing it."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Incidents. Detect fast, stop the harm first, then find the cause."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-break", "file": "glitch-3.mp3", "at": "hook-1+0.6", "volume": 0.2},
+    {"id": "sfx-alert", "file": "notification.mp3", "at": "how-1+0.8", "volume": 0.3},
+    {"id": "sfx-roll", "file": "whoosh-short.mp3", "at": "how-1+6.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "PRODUCTION INCIDENTS", "lines": ["STOP THE HARM", "|FIRST.|"], "emblem": "UNDO"}
+}

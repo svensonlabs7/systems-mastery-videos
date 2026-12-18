@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Imagine handing a brand-new coder your app's real password, and the keys to the internet,"},
+      {"id": "hook-2", "text": "at two in the morning, unsupervised."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "One wrong command, and they could delete everything, or ship something nobody asked for."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "So the factory's builder works inside a locked sandbox:"},
+      {"id": "name-2", "text": "one AI coder, one disposable box, one run at a time."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Inside the box there's no GitHub key to misuse, and the only way out to the network is locked down."},
+      {"id": "how-2", "text": "When it's done, the box hands over a branch, never itself, and only the adapter is allowed to turn that into a pull request."}]},
+    {"id": "caveat", "gap": 0.8, "phrases": [
+      {"id": "caveat-1", "text": "A second rule keeps it honest: write the smallest change that solves the ask, nothing extra, no guessed-at features."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "The result lands as an ordinary, reviewable pull request, never a direct push to the real app."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "The same discipline that keeps a junior engineer's first PR small is what keeps an AI's first PR safe."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Build. One coder, one box, the smallest diff that works."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-risk", "file": "glitch-3.mp3", "at": "cause-1+0.3", "volume": 0.2},
+    {"id": "sfx-seal", "file": "click.mp3", "at": "name-2+0.2", "volume": 0.3},
+    {"id": "sfx-branch", "file": "whoosh.mp3", "at": "how-2+0.1", "volume": 0.25},
+    {"id": "sfx-review", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3}
+  ],
+  "closing": {"kicker": "BUILD", "lines": ["ONE BOX,", "THE |SMALLEST| DIFF."], "emblem": "ONE AT A TIME"}
+}

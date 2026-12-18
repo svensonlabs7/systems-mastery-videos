@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your load test said: ninety-nine percent of requests answer within one millisecond."},
+      {"id": "hook-2", "text": "Real users, during a short freeze, waited almost a full second."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The test waited for each answer before sending the next. When the server froze, so did the test: one slow sample."},
+      {"id": "cause-2", "text": "Real users don't wait their turn. Hundreds piled up."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is p ninety-nine latency:"},
+      {"id": "name-2", "text": "the time ninety-nine percent of requests come in under."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Test at a steady pace, like real users, even when the server slows down."},
+      {"id": "how-2", "text": "Never average percentiles from different servers: combine the raw counts first. And gather enough samples."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our simulation, the wait-your-turn test reported one millisecond. The steady-pace test: nine hundred."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use p ninety-nine for anything users wait on."},
+      {"id": "where-2", "text": "A handful of requests? It's just noise. Gather more first."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "P ninety-nine. Measure it like real users arrive."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-good", "file": "ping.mp3", "at": "hook-1+0.8", "volume": 0.2},
+    {"id": "sfx-freeze", "file": "glitch-3.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-pile", "file": "error.mp3", "at": "cause-2+1.0", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "P99 LATENCY", "lines": ["MEASURE LIKE", "USERS |ARRIVE.|"], "emblem": "P99"}
+}

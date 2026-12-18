@@ -1,0 +1,38 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your recipe app's most popular page takes three seconds to load."},
+      {"id": "hook-2", "text": "And every visitor waits."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each visit asks the database the very same question,"},
+      {"id": "cause-2", "text": "and the database answers every one of them, slowly."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is called caching:"},
+      {"id": "name-2", "text": "keep a copy of the answer close by."}]},
+    {"id": "copy", "gap": 0.8, "phrases": [
+      {"id": "copy-1", "text": "The first visitor still waits while your app asks the database."},
+      {"id": "copy-2", "text": "Then it writes the answer on a note, fresh for one minute."},
+      {"id": "copy-3", "text": "Everyone after that just reads the note."}]},
+    {"id": "stale", "gap": 0.8, "phrases": [
+      {"id": "stale-1", "text": "When the minute is up, one request refreshes the note,"},
+      {"id": "stale-2", "text": "while everyone else keeps reading the old copy."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "The page now loads in a twentieth of a second,"},
+      {"id": "payoff-2", "text": "and the database answers once a minute, not thousands of times."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Cache what many people ask for and what changes slowly:"},
+      {"id": "where-2", "text": "popular pages, product lists, repeated AI answers. Never one person's private data."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Caching. Keep a copy, and decide when it goes stale."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-pullback", "file": "whoosh-short.mp3", "at": "cause-1+0.05", "volume": 0.3},
+    {"id": "sfx-note", "file": "pop.mp3", "at": "name-2+0.4", "volume": 0.35},
+    {"id": "sfx-write", "file": "key-press.mp3", "at": "copy-2+0.3", "volume": 0.3},
+    {"id": "sfx-stale", "file": "click.mp3", "at": "stale-1+0.1", "volume": 0.3},
+    {"id": "sfx-fast", "file": "chime.mp3", "at": "payoff-1+0.5", "volume": 0.35},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CACHING", "lines": ["KEEP A COPY,", "DECIDE WHEN IT", "GOES |STALE.|"], "emblem": "60s"}
+}

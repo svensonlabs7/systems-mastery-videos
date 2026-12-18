@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app takes ninety seconds to start. The platform checks it after thirty."},
+      {"id": "hook-2", "text": "Not answering? Restart it. Eleven restarts later, it had never served a single visitor."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The check couldn't tell still starting from stuck. And on another day, a database blip failed the same check on every copy, so they all restarted at once."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are probes:"},
+      {"id": "name-2", "text": "health checks with an automatic action attached."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "A startup probe waits for a slow start. A liveness probe asks only: is the app itself stuck? If so, restart it."},
+      {"id": "how-2", "text": "A readiness probe asks: can it take visitors right now? If not, stop sending them, but don't restart. Database problems belong here."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our simulation, the early check served zero seconds. With a startup probe, three hundred thirty."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use them when a platform runs your app for you."},
+      {"id": "where-2", "text": "An app that simply crashes and exits? Any restart setting already handles that."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Probes. Restart only what's stuck, and wait for what's starting."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-kill", "file": "glitch-3.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-ready", "file": "pop.mp3", "at": "how-1+3.0", "volume": 0.3},
+    {"id": "sfx-out", "file": "click.mp3", "at": "how-2+2.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "PROBES", "lines": ["RESTART ONLY", "WHAT'S |STUCK.|"], "emblem": "ALIVE"}
+}

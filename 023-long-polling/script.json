@@ -1,0 +1,33 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app tells customers when their driver has arrived."},
+      {"id": "hook-2", "text": "They saw it up to fifteen seconds late, because the app only asked every fifteen seconds."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Ask often, and you waste requests. Ask rarely, and the news arrives late."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "Long polling fixes this:"},
+      {"id": "name-2", "text": "the app asks once, and the server holds the question open until there's news."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The moment something changes, the answer goes back, and the app asks again right away."},
+      {"id": "how-2", "text": "Answer nothing yet after about thirty seconds, before a proxy gives up. And say what you saw last, so nothing slips between questions."}]},
+    {"id": "trap", "gap": 0.8, "phrases": [
+      {"id": "trap-1", "text": "Just don't make a worker sit and wait, or forty waiting customers freeze every other page."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, news arrived in about one millisecond instead of three hundred seventy-five, with fewer requests."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when updates are rare, but should arrive fast."},
+      {"id": "where-2", "text": "A few users who can wait a little? Plain polling is simpler."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Long polling. Ask once, and let the server answer when there's news."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-late", "file": "notification.mp3", "at": "hook-2+3.4", "volume": 0.2},
+    {"id": "sfx-instant", "file": "notification.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-freeze", "file": "error.mp3", "at": "trap-1+2.4", "volume": 0.15},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "LONG POLLING", "lines": ["ASK ONCE,", "WAIT FOR |NEWS.|"], "emblem": "HOLD"}
+}

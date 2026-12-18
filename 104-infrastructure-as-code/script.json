@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your server was set up by hand, click by click, over a year."},
+      {"id": "hook-2", "text": "When you needed a second one, nobody could remember all the steps."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Someone wrote a setup script instead. It worked once. Run again after a hiccup, it created everything twice."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is infrastructure as code:"},
+      {"id": "name-2", "text": "describing your servers and settings in files, kept with your code."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Write down the end state you want, not the steps. A tool compares it with what exists, and changes only the difference."},
+      {"id": "how-2", "text": "Run it twice, nothing happens the second time. And if someone changes something by hand, the next run puts it back."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, the script run twice made two copies. The end-state tool, run twice, made one, and the second run changed nothing."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Worth it for anything you'd need to rebuild: servers, DNS, networks, settings."},
+      {"id": "where-2", "text": "Review the planned changes before applying, like any code."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Infrastructure as code. Describe the end state, and let the tool close the gap."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-dup", "file": "error.mp3", "at": "cause-1+4.4", "volume": 0.2},
+    {"id": "sfx-apply", "file": "pop.mp3", "at": "how-1+4.0", "volume": 0.3},
+    {"id": "sfx-noop", "file": "ping.mp3", "at": "how-2+1.0", "volume": 0.25},
+    {"id": "sfx-fix", "file": "click.mp3", "at": "how-2+4.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "INFRASTRUCTURE AS CODE", "lines": ["DESCRIBE THE", "END |STATE.|"], "emblem": "FILE"}
+}

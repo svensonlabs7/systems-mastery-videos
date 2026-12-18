@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your mobile app and three partners all read your API."},
+      {"id": "hook-2", "text": "You renamed one field, from price to amount. All of them broke at once."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Their code still looked for price. It wasn't there anymore, and you can't update other people's apps."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is API versioning:"},
+      {"id": "name-2", "text": "changing your API without breaking the people already using it."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Prefer adding over changing: add amount, and keep sending price. Old readers ignore the new field."},
+      {"id": "how-2", "text": "When a change truly breaks things, put it in version two, keep version one running, and announce a date before you retire it."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, adding a field kept every client working. Renaming one broke them, with no warning."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Any API someone else's code depends on."},
+      {"id": "where-2", "text": "If you control every client and ship them together, a version number is overkill."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "API versioning. Add, don't rename, and give notice before you retire."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-break", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-add", "file": "pop.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-v2", "file": "click.mp3", "at": "how-2+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "API VERSIONING", "lines": ["ADD, DON'T", "|RENAME.|"], "emblem": "V2"}
+}

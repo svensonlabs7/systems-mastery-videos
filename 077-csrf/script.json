@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A customer, logged in to your app, opened a funny post on some forum."},
+      {"id": "hook-2", "text": "Hidden on that page, a form quietly sent your app: transfer a hundred dollars. And it worked."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The browser attaches your app's login cookie to every request to your app, no matter which page started it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is cross-site request forgery, CSRF:"},
+      {"id": "name-2", "text": "another site making a logged-in user's browser act on your app."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Put a secret token in your own forms, and reject any change that arrives without it. The other site can't know it."},
+      {"id": "how-2", "text": "Mark login cookies same-site, so other sites' forms don't carry them. And never change anything on a simple link click."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a cookie without the same-site mark rode along on the forged form. A marked one did not."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Needed whenever logins live in cookies and requests change something."},
+      {"id": "where-2", "text": "Apps that send a token in a header on every request are already safe from this."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "CSRF. If it changes something, it needs a token the other site can't know."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-submit", "file": "click.mp3", "at": "hook-2+1.4", "volume": 0.3},
+    {"id": "sfx-done", "file": "error.mp3", "at": "hook-2+3.6", "volume": 0.2},
+    {"id": "sfx-reject", "file": "click.mp3", "at": "how-1+3.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CSRF", "lines": ["CHANGES NEED", "A |TOKEN.|"], "emblem": "TOKEN"}
+}

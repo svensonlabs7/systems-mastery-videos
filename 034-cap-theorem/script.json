@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app runs in two cities, each with its own copy of the data."},
+      {"id": "hook-2", "text": "The link between them broke for a minute, and both cities sold the last concert ticket, to two different people."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Neither side could see the other, so each said yes. When the link came back, one sale was silently erased."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is the CAP theorem:"},
+      {"id": "name-2", "text": "when copies can't talk, each request must either refuse, to stay correct, or answer, and risk disagreeing."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Choose per action. Selling the last ticket? The side that can't reach the majority refuses. Correct beats fast."},
+      {"id": "how-2", "text": "Showing the event page? Answer from the local copy, marked possibly out of date."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, answering on both sides erased a confirmed order. Refusing on the smaller side lost nothing."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "This matters whenever your data lives on more than one machine."},
+      {"id": "where-2", "text": "And while the link is up, you get both."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "CAP. When the link breaks, choose correct or answering, one action at a time."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-cut", "file": "glitch-3.mp3", "at": "hook-2+0.5", "volume": 0.2},
+    {"id": "sfx-erased", "file": "error.mp3", "at": "cause-1+3.2", "volume": 0.2},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-1+3.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CAP THEOREM", "lines": ["CORRECT, OR", "|ANSWERING?|"], "emblem": "CAP"}
+}

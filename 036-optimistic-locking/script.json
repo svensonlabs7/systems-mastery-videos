@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Two teammates open the same product page in your app's editor."},
+      {"id": "hook-2", "text": "Alice adds a paragraph and saves. Bob saves a minute later, and Alice's paragraph is gone."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Bob's copy was from before Alice's change, and his save simply overwrote the page."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is optimistic locking:"},
+      {"id": "name-2", "text": "anyone can edit freely, and conflicts are checked only at the moment of saving."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "The page carries a version number. A save says: only if it's still version one."},
+      {"id": "how-2", "text": "Alice's save makes it version two, so Bob's is refused. He reloads, and adds his edit on top."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without the check, Bob erased Alice's paragraph. With it, his save was refused, and nothing was lost."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when edits rarely collide: documents, settings, profiles."},
+      {"id": "where-2", "text": "If many people fight over one record all day, take turns with a lock instead."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Optimistic locking. Save only if nothing changed since you looked."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-gone", "file": "error.mp3", "at": "hook-2+3.4", "volume": 0.2},
+    {"id": "sfx-refused", "file": "click.mp3", "at": "how-2+2.6", "volume": 0.35},
+    {"id": "sfx-merged", "file": "pop.mp3", "at": "how-2+5.8", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "OPTIMISTIC LOCKING", "lines": ["SAVE ONLY IF", "|UNCHANGED.|"], "emblem": "SAVE"}
+}

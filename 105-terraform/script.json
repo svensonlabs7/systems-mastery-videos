@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Two teammates ran Terraform at the same moment. One added a tunnel, the other a firewall."},
+      {"id": "hook-2", "text": "Both finished fine. But Terraform's record now only knew about the tunnel."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Both read the same shared record, each added their part, and the last one to save overwrote the other."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is Terraform:"},
+      {"id": "name-2", "text": "a tool that builds your infrastructure from files, and keeps a record of what it made, called the state."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Keep the state in a shared place that locks: while one person applies, the other waits."},
+      {"id": "how-2", "text": "Always read the plan before applying. A small edit can quietly mean destroy and recreate the database."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, without a lock, one of the two changes vanished from the record. With a lock, both were kept."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it once your infrastructure lives at providers with APIs: cloud, DNS, code hosting."},
+      {"id": "where-2", "text": "Protect the state like data: back it up, and keep secrets out of it."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Terraform. Lock the state, and read the plan."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-overwrite", "file": "error.mp3", "at": "cause-1+4.0", "volume": 0.2},
+    {"id": "sfx-lock", "file": "click.mp3", "at": "how-1+2.4", "volume": 0.35},
+    {"id": "sfx-destroy", "file": "glitch-3.mp3", "at": "how-2+3.6", "volume": 0.2},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "TERRAFORM", "lines": ["LOCK THE STATE,", "READ THE |PLAN.|"], "emblem": "PLAN"}
+}

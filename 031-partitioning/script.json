@@ -1,0 +1,34 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app logs every order event, in one table that only grows."},
+      {"id": "hook-2", "text": "Now, show this month crawls, and clearing out last year takes forever."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Every question searches the whole year, and every cleanup deletes rows one by one."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is partitioning:"},
+      {"id": "name-2", "text": "the same table, split into drawers by month, inside the same database."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Ask about this month, and the database opens only this month's drawer."},
+      {"id": "how-2", "text": "Retire old data by removing a whole drawer at once. And make next month's drawer before you need it."}]},
+    {"id": "trap", "gap": 0.8, "phrases": [
+      {"id": "trap-1", "text": "Don't just cap the size instead. A full log that stops writing keeps the old entries and drops the new ones, right when you're busiest."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, counting one month took under a millisecond instead of thirty-six, and clearing one took one instead of forty-six."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Partition when a table outgrows your server's memory, and your questions follow time."},
+      {"id": "where-2", "text": "Smaller than that? One table and an index are fine."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Partitioning. One drawer per month, and throw out whole drawers."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-slow", "file": "error.mp3", "at": "hook-2+1.4", "volume": 0.15},
+    {"id": "sfx-open", "file": "click.mp3", "at": "how-1+1.2", "volume": 0.3},
+    {"id": "sfx-drop", "file": "whoosh-short.mp3", "at": "how-2+0.8", "volume": 0.3},
+    {"id": "sfx-full", "file": "glitch-3.mp3", "at": "trap-1+3.0", "volume": 0.15},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "PARTITIONING", "lines": ["ONE DRAWER", "PER |MONTH.|"], "emblem": "MONTH"}
+}

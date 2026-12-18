@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "The code compiles. It runs. Ship it, right?"}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "\"Works on my machine\" has shipped some of the worst bugs in software history."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "So before anything merges, four separate judges all have to agree:"},
+      {"id": "name-2", "text": "the QA gate."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Thermo-Nuclear hunts for sloppy, overgrown code."},
+      {"id": "how-2", "text": "Ponytail-review checks the change is really the smallest fix, not a rewrite in disguise."},
+      {"id": "how-3", "text": "Tests run the real test suite."},
+      {"id": "how-4", "text": "UX-Laws steps in only when the change touches something a person actually sees or clicks."}]},
+    {"id": "caveat", "gap": 0.8, "phrases": [
+      {"id": "caveat-1", "text": "These checks run from the main branch's own copy of the workflow, not the pull request's, so a PR can't quietly edit the referee that's grading it."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "All four green, and GitHub's branch protection does the rest: the merge button won't work until every one of them passes."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "A gate a pull request can't talk its way past. That's the whole point."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "QA. Four green checks, or it doesn't ship."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-slide", "file": "click.mp3", "at": "hook-1+0.6", "volume": 0.25},
+    {"id": "sfx-break", "file": "glitch-3.mp3", "at": "cause-1+1.0", "volume": 0.2},
+    {"id": "sfx-check1", "file": "pop.mp3", "at": "how-1+0.5", "volume": 0.3},
+    {"id": "sfx-merge", "file": "chime.mp3", "at": "payoff-1+0.3", "volume": 0.3}
+  ],
+  "closing": {"kicker": "QA", "lines": ["FOUR GREEN CHECKS,", "OR IT |DOESN'T SHIP|."], "emblem": "4/4"}
+}

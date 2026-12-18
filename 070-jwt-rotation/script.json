@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app's login hands out signed passes, called tokens, that say who you are."},
+      {"id": "hook-2", "text": "Someone wrote their own pass: role, admin. Signature: none needed. Your app let them in."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The checker read the pass's own note about how to check it. The pass said: don't bother."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are JSON Web Tokens, and their keys:"},
+      {"id": "name-2", "text": "signed passes that any server can check, without calling the login service."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Decide the signing method yourself, never from the pass. Check the signature, who it's for, and when it expires."},
+      {"id": "how-2", "text": "And change signing keys regularly, with an overlap: trust both old and new until old passes expire, then retire the old key."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the naive checker accepted the forged admin pass. A strict one refused it. A key swapped with no overlap logged everyone out at once."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use a well-tested library, and pin its settings."},
+      {"id": "where-2", "text": "Keep passes short-lived, so a stolen one doesn't work for long."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Tokens. Check them strictly, and rotate keys with overlap."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-forge", "file": "key-press.mp3", "at": "hook-2+0.6", "volume": 0.3},
+    {"id": "sfx-in", "file": "error.mp3", "at": "hook-2+4.4", "volume": 0.2},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-1+1.4", "volume": 0.35},
+    {"id": "sfx-rotate", "file": "pop.mp3", "at": "how-2+3.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "JWT ROTATION", "lines": ["CHECK STRICTLY,", "ROTATE WITH |OVERLAP.|"], "emblem": "KEYS"}
+}

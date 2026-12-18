@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A customer left a review on your shop: great product. Plus a little hidden code."},
+      {"id": "hook-2", "text": "Everyone who opened that page ran the code, in their own logged-in browser."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Your page inserted the review as page code, not as plain text. So the browser ran it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is cross-site scripting, XSS:"},
+      {"id": "name-2", "text": "someone's text becoming a script in another person's browser."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Insert anything a user wrote as text, never as page code. Then a tag is just characters on the screen."},
+      {"id": "how-2", "text": "Check links start with https. And add a content security policy, so stray scripts are blocked even if one slips through."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the same hostile text inserted as code ran the script. Inserted as text, it ran nothing."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Anywhere your pages show something a user typed: names, reviews, comments, titles."},
+      {"id": "where-2", "text": "Modern templates escape text by default. Don't switch it off."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "XSS. Show user text as text, never as code."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-run", "file": "glitch-3.mp3", "at": "hook-2+1.4", "volume": 0.2},
+    {"id": "sfx-safe", "file": "pop.mp3", "at": "how-1+2.4", "volume": 0.3},
+    {"id": "sfx-csp", "file": "click.mp3", "at": "how-2+4.6", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "XSS", "lines": ["TEXT AS TEXT,", "NEVER AS |CODE.|"], "emblem": "TEXT"}
+}

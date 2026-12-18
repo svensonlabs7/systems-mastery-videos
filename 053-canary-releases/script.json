@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "You shipped an update to everyone at once."},
+      {"id": "hook-2", "text": "It had a bug, and for six minutes every customer hit it, more than a thousand failed requests."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "By the time the alarm went off and the rollback finished, everyone had already seen it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "The fix is a canary release:"},
+      {"id": "name-2", "text": "send the update to a small slice first, say five percent, and watch."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Compare the canary with the other ninety-five percent, running at the same moment, not with yesterday. Busy hours make everything look worse."},
+      {"id": "how-2", "text": "Errors higher? Roll back, and only the small slice ever saw it. Looks good? Widen to everyone."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, shipping to everyone caused about twelve hundred failures. The canary caught it at eight."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when you have enough traffic to compare in minutes."},
+      {"id": "where-2", "text": "A few users a day? The canary needs weeks to say anything. Test well, and keep rollback fast."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Canary releases. A small slice first, compared side by side."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-ship", "file": "whoosh-short.mp3", "at": "hook-1+0.6", "volume": 0.25},
+    {"id": "sfx-bug", "file": "error.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-canary", "file": "pop.mp3", "at": "name-2+1.4", "volume": 0.3},
+    {"id": "sfx-back", "file": "click.mp3", "at": "how-2+1.0", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "CANARY RELEASES", "lines": ["A SMALL SLICE", "|FIRST.|"], "emblem": "5%"}
+}

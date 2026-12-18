@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your dashboard said the AI usage limit was hit three times this week, so you were about to buy a bigger plan."},
+      {"id": "hook-2", "text": "It had really been hit once."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The number came from searching logs for the error message. Two of the matches were tests and notes that only mentioned it."},
+      {"id": "cause-2", "text": "Meanwhile, the charts showed processor and memory, never the limit that actually ran out."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are metrics:"},
+      {"id": "name-2", "text": "numbers your app records over time, for graphs and alerts."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Count an event at the moment it happens, in the code, not later by searching text."},
+      {"id": "how-2", "text": "Track four signals: traffic, errors out of total, how long things take, and how full your tightest limit is."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, searching the text over-counted three times. Counting at the source got the true number, one."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Start with the four signals for the one thing your users do most."},
+      {"id": "where-2", "text": "And always show failures next to the total."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Metrics. Count it where it happens, and measure the limit that really runs out."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-buy", "file": "click.mp3", "at": "hook-1+3.4", "volume": 0.3},
+    {"id": "sfx-wrong", "file": "error.mp3", "at": "hook-2+0.4", "volume": 0.2},
+    {"id": "sfx-count", "file": "pop.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "METRICS", "lines": ["COUNT IT WHERE", "IT |HAPPENS.|"], "emblem": "COUNT"}
+}

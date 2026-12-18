@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your server can handle a hundred requests a second. One evening, a hundred and fifty arrived."},
+      {"id": "hook-2", "text": "It stayed a hundred percent busy, and almost nobody got an answer in time."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The line grew until requests waited longer than their users would. The server kept working on requests nobody wanted anymore."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is throughput:"},
+      {"id": "name-2", "text": "how much work gets done per second. What matters is the useful part, answered in time."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "When the line is already too long to answer in time, turn new requests away at the door, instantly."},
+      {"id": "how-2", "text": "Now every second goes to requests someone still wants. And find your slowest part: it sets the limit."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, at one and a half times capacity, useful work fell to five percent. Turning extras away kept a hundred."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Know your app's capacity before a busy day finds it for you."},
+      {"id": "where-2", "text": "And count answers delivered in time, not just work done."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Throughput. Busy isn't useful. Turn extras away, and serve the rest in time."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-surge", "file": "whoosh.mp3", "at": "hook-1+3.0", "volume": 0.25},
+    {"id": "sfx-late", "file": "error.mp3", "at": "hook-2+1.6", "volume": 0.2},
+    {"id": "sfx-shed", "file": "click.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "THROUGHPUT", "lines": ["BUSY ISN'T", "|USEFUL.|"], "emblem": "IN TIME"}
+}

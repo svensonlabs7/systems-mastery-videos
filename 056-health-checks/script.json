@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your status page said everything was healthy, all morning."},
+      {"id": "hook-2", "text": "Meanwhile, every single order failed at the payment step."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The health check only asked: is the app running? It was. Its login to the payment service had expired."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is a health check:"},
+      {"id": "name-2", "text": "a quick question that asks whether your app can actually do its job."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Check what the job needs: logins, disk space, the services you depend on. And include the version, so stale code stands out."},
+      {"id": "how-2", "text": "But when a shared service fails, don't pull every server automatically. That turns a partial problem into a full outage. Alert a person instead."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the simple check said ok the whole time the work was failing. And pulling servers on a deep check served zero percent, instead of seventy."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every service needs one. Keep the automatic one simple."},
+      {"id": "where-2", "text": "Put the deep checks on a dashboard and an alert."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Health checks. Running isn't working. Check what the job needs."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-red", "file": "click.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-alert", "file": "notification.mp3", "at": "how-2+6.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "HEALTH CHECKS", "lines": ["RUNNING ISN'T", "|WORKING.|"], "emblem": "OK?"}
+}

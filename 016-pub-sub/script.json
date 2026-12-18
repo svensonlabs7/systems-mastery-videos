@@ -1,0 +1,34 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "When an order ships, your app announces it, and three helpers react: email, invoices, and the warehouse."},
+      {"id": "hook-2", "text": "The invoice helper restarted for a few seconds, and two orders never got an invoice."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The announcement was like a loudspeaker: whoever wasn't listening at that moment missed it."},
+      {"id": "cause-2", "text": "Nothing was written down, so nothing could be caught up."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is publish and subscribe:"},
+      {"id": "name-2", "text": "announce once, and every subscriber gets its own copy."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "For anything that matters, post the announcements on a board that keeps them, in order."},
+      {"id": "how-2", "text": "Each helper keeps a bookmark. Back from a restart, it reads on from where it stopped."}]},
+    {"id": "dup", "gap": 0.8, "phrases": [
+      {"id": "dup-1", "text": "It may read one twice on the way back, so its work must be safe to repeat."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the helper that missed two of four by loudspeaker caught up on every one from the board."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use it when several parts react to the same events."},
+      {"id": "where-2", "text": "One reader in no hurry? Just check the current state now and then."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Pub sub. Announce once, keep it on the board, and let everyone read at their own pace."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-miss", "file": "error.mp3", "at": "hook-2+0.9", "volume": 0.15},
+    {"id": "sfx-post", "file": "click.mp3", "at": "how-1+0.6", "volume": 0.3},
+    {"id": "sfx-back", "file": "pop.mp3", "at": "how-2+2.2", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "PUB / SUB", "lines": ["ANNOUNCE ONCE,", "KEEP THE |BOARD.|"], "emblem": "BOARD"}
+}

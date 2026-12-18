@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your dashboard shows how long each order took."},
+      {"id": "hook-2", "text": "After an update, every older order said: N a N hours. Not a number."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The field started at used to hold a date as text. The update kept the name, but stored a number instead."},
+      {"id": "cause-2", "text": "Old records still had text, and the new code did math on it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is schema versioning:"},
+      {"id": "name-2", "text": "changing the shape of your data without breaking old records or old code."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Adding a new optional field is safe. Changing what an existing field means is not: give the new meaning a new name."},
+      {"id": "how-2", "text": "Stamp each record with a version, and convert old ones when you read them. And let readers keep fields they don't know."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the new code crashed on an old record. With a version stamp and a converter, it read its age: eight days."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Anywhere data outlives the code that wrote it: saved records, messages, files, APIs."},
+      {"id": "where-2", "text": "Same name, same meaning, forever."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Schema versioning. Add, don't redefine, and stamp the version."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-nan", "file": "error.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-new", "file": "pop.mp3", "at": "how-1+3.4", "volume": 0.3},
+    {"id": "sfx-convert", "file": "click.mp3", "at": "how-2+2.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SCHEMA VERSIONING", "lines": ["ADD, DON'T", "|REDEFINE.|"], "emblem": "V2"}
+}

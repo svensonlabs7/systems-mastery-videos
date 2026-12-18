@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A debug file in your project held your AI service key, and it was pushed to your public code repository."},
+      {"id": "hook-2", "text": "Within minutes, someone else was spending your money with it."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Your leak scanner did run. After the push, when the key was already public."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is secrets management:"},
+      {"id": "name-2", "text": "keeping keys and passwords out of code and logs, and limiting the damage if one escapes."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Scan before anything leaves your machine, and block the push if a key is found."},
+      {"id": "how-2", "text": "Give each part of your app only the keys it needs. And if one leaks: cancel it first, then replace it, then clean up."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a fake key rode a push straight to the public repository. The same scanner, run before the push, would have stopped it."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every app with a key needs this from day one."},
+      {"id": "where-2", "text": "Keep keys in a settings file that's never committed, or a secrets manager."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Secrets management. Scan before you share, and cancel first."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-push", "file": "whoosh-short.mp3", "at": "hook-1+3.6", "volume": 0.25},
+    {"id": "sfx-spend", "file": "error.mp3", "at": "hook-2+0.8", "volume": 0.2},
+    {"id": "sfx-late", "file": "glitch-3.mp3", "at": "cause-1+1.6", "volume": 0.15},
+    {"id": "sfx-block", "file": "click.mp3", "at": "how-1+2.2", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SECRETS MANAGEMENT", "lines": ["SCAN BEFORE", "YOU |SHARE.|"], "emblem": "KEY"}
+}

@@ -1,0 +1,34 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "When someone signs up, your app builds a profile, sends a welcome, and adds them to the newsletter."},
+      {"id": "hook-2", "text": "One day, the welcome emails stopped. Nothing reported an error."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Each step listened for the one before it, like dominoes, and one listener was lost in an update."},
+      {"id": "cause-2", "text": "The chain stopped halfway, and no single piece knew the whole flow."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is event-driven design:"},
+      {"id": "name-2", "text": "parts announce what happened, and others react, without calling each other."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "It shines when many separate parts react to the same facts."},
+      {"id": "how-2", "text": "But for one flow you own, a conductor calling each step in order shows the whole flow, and fails loudly."}]},
+    {"id": "outbox", "gap": 0.8, "phrases": [
+      {"id": "outbox-1", "text": "When you do use events, save each one together with its change, so a crash can't split them."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the dominoes stopped silently. The conductor named the missing step at once."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Use events when many separate parts react to the same things."},
+      {"id": "where-2", "text": "One pipeline you own? Use a conductor."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Event-driven design. Dominoes for many listeners, a conductor for one flow."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fall1", "file": "click.mp3", "at": "hook-2+0.4", "volume": 0.3},
+    {"id": "sfx-fall2", "file": "click.mp3", "at": "hook-2+1.5", "volume": 0.3},
+    {"id": "sfx-loud", "file": "error.mp3", "at": "how-2+5.0", "volume": 0.25},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "EVENT-DRIVEN DESIGN", "lines": ["DOMINOES, OR", "A |CONDUCTOR.|"], "emblem": "FLOW"}
+}

@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "During an outage, a third of your checkouts failed."},
+      {"id": "hook-2", "text": "Your dashboard said the app had just gotten faster: average response, a hundred twenty milliseconds down to eighty-five."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Errors come back fast. Mixed into one average, they made everything look quicker."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is latency:"},
+      {"id": "name-2", "text": "how long one request takes, from asking to answer."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Time successes and failures separately, and look at the slow ones, not just the average."},
+      {"id": "how-2", "text": "Then find where the time goes. Reading memory takes a fraction of a millisecond. One trip across the ocean takes a hundred fifty. Cut the slow trips first."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a local health check took under half a millisecond. One new secure connection to the edge took a hundred forty-seven."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Measure it for anything a user waits on."},
+      {"id": "where-2", "text": "Reuse connections, and batch calls, before tuning code."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Latency. Split good from bad, and cut the slowest trip first."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fail", "file": "error.mp3", "at": "hook-1+0.6", "volume": 0.2},
+    {"id": "sfx-faster", "file": "ping.mp3", "at": "hook-2+3.0", "volume": 0.25},
+    {"id": "sfx-split", "file": "pop.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "LATENCY", "lines": ["CUT THE SLOWEST", "TRIP |FIRST.|"], "emblem": "MS"}
+}

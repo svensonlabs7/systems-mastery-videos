@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your payment provider calls your app's web address whenever an order is paid. That call is a webhook."},
+      {"id": "hook-2", "text": "Someone found the address, sent their own order paid message, and got free goods."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The address is public. Your app believed any message that arrived there."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are webhooks:"},
+      {"id": "name-2", "text": "another service calling you when something happens, instead of you asking."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Check three things. A signature made with a shared secret, so it's genuine. A recent timestamp, so an old copy can't be replayed."},
+      {"id": "how-2", "text": "And a delivery number you remember, so a retry isn't processed twice. Then reply quickly, and do the work afterwards."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a tampered message was refused, a stale one too, and the real one was answered in two milliseconds."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every webhook your app receives: payments, code pushes, forms."},
+      {"id": "where-2", "text": "Use the sender's official checking library if it has one."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Webhooks. Genuine, fresh, and new, or it's refused."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-fake", "file": "error.mp3", "at": "hook-2+2.4", "volume": 0.2},
+    {"id": "sfx-sig", "file": "click.mp3", "at": "how-1+2.0", "volume": 0.3},
+    {"id": "sfx-old", "file": "click.mp3", "at": "how-1+5.4", "volume": 0.3},
+    {"id": "sfx-dup", "file": "click.mp3", "at": "how-2+2.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "WEBHOOKS", "lines": ["GENUINE, FRESH,", "AND |NEW.|"], "emblem": "SIGNED"}
+}

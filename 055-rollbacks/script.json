@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your new version had a bug, so you rolled back to yesterday's version, the safe one."},
+      {"id": "hook-2", "text": "It crashed immediately. Now nothing worked."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "In its short life, the new version saved records in a new format. Yesterday's version had never seen that format, and couldn't read it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "A rollback goes back to the last version that worked."},
+      {"id": "name-2", "text": "It's the fastest fix, but only if the old version can handle what the new one left behind."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Ship format changes in two steps. First, a version that reads both formats, but still writes the old one."},
+      {"id": "how-2", "text": "Once that's everywhere, switch to writing the new format. Rolling back now lands on a version that reads both."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, a one-step change crashed on rollback. The two-step version read the new record fine."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Do this whenever a release changes what's saved, sent, or stored."},
+      {"id": "where-2", "text": "And practise rolling back before you need to."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Rollbacks. Make sure the way back can read the way forward."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-back", "file": "whoosh-short.mp3", "at": "hook-1+2.6", "volume": 0.25},
+    {"id": "sfx-crash", "file": "glitch-3.mp3", "at": "hook-2+0.3", "volume": 0.25},
+    {"id": "sfx-step1", "file": "pop.mp3", "at": "how-1+1.6", "volume": 0.3},
+    {"id": "sfx-step2", "file": "pop.mp3", "at": "how-2+1.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "ROLLBACKS", "lines": ["THE WAY BACK", "MUST |READ IT.|"], "emblem": "BACK"}
+}

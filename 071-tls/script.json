@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "A certificate error appeared, so someone switched certificate checking off."},
+      {"id": "hook-2", "text": "Later, on café wifi, a fake server answered, and your app sent it a password."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "With checking off, your app can't tell the real server from anyone pretending to be it."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is TLS, the lock in https:"},
+      {"id": "name-2", "text": "it encrypts the connection, and proves you're talking to the real server."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Never switch checking off. Fix the certificate instead: expired, wrong name, or not trusted."},
+      {"id": "how-2", "text": "On your server, allow only modern versions, and tell browsers to always use https."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, checking on refused three broken certificates. Checking off connected to all three."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Every connection that crosses a network needs it."},
+      {"id": "where-2", "text": "Free certificates renew automatically. Just alert if renewal ever fails."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "TLS. Encrypt every connection, and never stop checking who's on the other end."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-off", "file": "click.mp3", "at": "hook-1+2.6", "volume": 0.3},
+    {"id": "sfx-fake", "file": "error.mp3", "at": "hook-2+3.4", "volume": 0.2},
+    {"id": "sfx-refuse", "file": "click.mp3", "at": "how-1+0.8", "volume": 0.35},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "TLS", "lines": ["NEVER STOP", "|CHECKING.|"], "emblem": "HTTPS"}
+}

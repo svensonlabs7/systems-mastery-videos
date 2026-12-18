@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Someone turned off your app's memory cleanup, to make it a little faster."},
+      {"id": "hook-2", "text": "An hour later, memory had grown by almost two hundred megabytes."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "Most memory is freed the instant nothing uses it. But some things only point at each other, in a loop, and that alone never frees them."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is garbage collection:"},
+      {"id": "name-2", "text": "the cleanup that finds memory nothing can reach anymore, and gives it back."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Every so often, a sweep finds loops that nothing else points to, and frees them all at once."},
+      {"id": "how-2", "text": "Each sweep briefly pauses your app, and the pause grows with how much long-lived data it has to walk."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, with cleanup off, two thousand loops held a hundred and ninety megabytes. One sweep freed them all."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "You rarely touch it. Just leave it on, and close files and connections yourself."},
+      {"id": "where-2", "text": "Tune it only after measuring the pauses."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Garbage collection. Let the sweep run, and close what you open."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-off", "file": "click.mp3", "at": "hook-1+1.6", "volume": 0.3},
+    {"id": "sfx-free", "file": "pop.mp3", "at": "cause-1+1.2", "volume": 0.3},
+    {"id": "sfx-sweep", "file": "whoosh.mp3", "at": "how-1+1.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "GARBAGE COLLECTION", "lines": ["LET THE", "SWEEP |RUN.|"], "emblem": "SWEEP"}
+}

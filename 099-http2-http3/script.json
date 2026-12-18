@@ -1,0 +1,31 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "On a shaky phone connection, your product page loads three photos at once."},
+      {"id": "hook-2", "text": "One tiny piece of the first photo got lost, and all three froze until it was resent."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "With HTTP two, all three share one ordered pipe. Nothing behind the missing piece can be handed over until it arrives."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "This is HTTP two and HTTP three:"},
+      {"id": "name-2", "text": "the newer ways browsers fetch many things over one connection."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "HTTP three gives each photo its own lane. A lost piece only delays its own photo. The others finish."},
+      {"id": "how-2", "text": "Some networks block it, so always keep HTTP two as a fallback."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our model, one lost piece held back all three photos under HTTP two. Under HTTP three, only its own."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "You rarely build this yourself. Your hosting or CDN usually switches it on."},
+      {"id": "where-2", "text": "It helps most for mobile users on lossy networks."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "HTTP three. Each download in its own lane, so one loss doesn't stall the rest."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-lost", "file": "glitch-3.mp3", "at": "hook-2+0.6", "volume": 0.2},
+    {"id": "sfx-lanes", "file": "whoosh-short.mp3", "at": "how-1+1.4", "volume": 0.3},
+    {"id": "sfx-done", "file": "pop.mp3", "at": "how-1+4.0", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "HTTP/2 & HTTP/3", "lines": ["EACH IN ITS", "OWN |LANE.|"], "emblem": "H3"}
+}

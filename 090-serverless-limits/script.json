@@ -1,0 +1,32 @@
+{
+  "voice": "af_heart", "speed": 0.95, "lead": 0.6, "phraseGap": 0.25, "tail": 3.2,
+  "scenes": [
+    {"id": "hook", "gap": 0.6, "phrases": [
+      {"id": "hook-1", "text": "Your app exports a customer's data with a serverless function. Small exports finish in seconds."},
+      {"id": "hook-2", "text": "A big customer's export takes twenty minutes. It was cut off at fifteen, again and again, and never finished."}]},
+    {"id": "cause", "gap": 0.8, "phrases": [
+      {"id": "cause-1", "text": "The platform stops every run at its time limit. All the work held in memory is thrown away, and each retry starts from zero."}]},
+    {"id": "name", "gap": 0.7, "phrases": [
+      {"id": "name-1", "text": "These are serverless limits:"},
+      {"id": "name-2", "text": "the hard ceilings on time, memory and size that come with code that runs on demand."}]},
+    {"id": "how", "gap": 0.8, "phrases": [
+      {"id": "how-1", "text": "Split long work into steps that save their progress. Each run picks up from the last checkpoint."},
+      {"id": "how-2", "text": "Check the other ceilings too: memory, request size, and how many can run at once."}]},
+    {"id": "payoff", "gap": 0.8, "phrases": [
+      {"id": "payoff-1", "text": "In our test, the straight-through job ran four times and kept nothing. With checkpoints, it finished in two runs."}]},
+    {"id": "where", "gap": 1.4, "phrases": [
+      {"id": "where-1", "text": "Serverless is great for short, bursty work."},
+      {"id": "where-2", "text": "For long jobs, or work that needs special tools, a small always-on server is simpler."}]},
+    {"id": "close", "gap": 0, "phrases": [
+      {"id": "close-1", "text": "Serverless limits. Design for the ceiling, and save your progress."}]}
+  ],
+  "sfx": [
+    {"id": "sfx-cut1", "file": "glitch-3.mp3", "at": "hook-2+3.4", "volume": 0.2},
+    {"id": "sfx-cut2", "file": "glitch-3.mp3", "at": "cause-1+1.6", "volume": 0.2},
+    {"id": "sfx-save", "file": "click.mp3", "at": "how-1+1.8", "volume": 0.3},
+    {"id": "sfx-done", "file": "pop.mp3", "at": "how-1+5.4", "volume": 0.3},
+    {"id": "sfx-win", "file": "chime.mp3", "at": "payoff-1+0.6", "volume": 0.3},
+    {"id": "sfx-erase", "file": "whoosh-short.mp3", "at": "close-1-0.9", "volume": 0.3}
+  ],
+  "closing": {"kicker": "SERVERLESS LIMITS", "lines": ["DESIGN FOR", "THE |CEILING.|"], "emblem": "15 MIN"}
+}
